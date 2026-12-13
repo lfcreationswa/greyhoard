@@ -7,7 +7,7 @@ var GH_KIT_PRICES={"grey-knights-castellan-crowe-gw-57-12":[["Noble Knight",43.9
   if (standalone) return;
   var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   var deferred = null;
-  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; show(); });
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; show(); footerBtn(); });
   window.addEventListener('appinstalled', function(){ hide(); });
   var css = '.gh-a2hs{position:fixed;left:12px;right:12px;bottom:12px;z-index:999;background:#171a20;color:#f2f0ea;border:1px solid #343a45;border-radius:14px;padding:12px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);font-family:inherit}'
     + '.gh-a2hs img{width:44px;height:44px;border-radius:10px;flex:none}'
