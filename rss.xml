@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GreyHoard</title>
+    <link>https://greyhoard.com/</link>
+    <description>GreyHoard decodes Warhammer 40,000 boxes: full contents, model counts, total points, cost per model, points per dollar, retailer price comparison and an honest value verdict. Is this Combat Patrol worth it? Look inside. Know the value.</description>
+    <language>en-us</language>
+    <managingEditor>ambrose@greyhoard.com (Ambrose Vail)</managingEditor>
+    <atom:link href="https://greyhoard.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Is a Combat Patrol worth it?</title>
+      <link>https://greyhoard.com/#blog</link>
+      <guid isPermaLink="false">greyhoard-blog-is-a-combat-patrol-worth-it</guid>
+      <description>What a patrol should give you (a legal force, roughly 500 points, and a saving over separate kits), and the numbers that separate the strong patrols from the weak ones, drawn from all 63 Combat Patrols in the catalogue.</description>
+      <author>ambrose@greyhoard.com (Ambrose Vail)</author>
+    </item>
+    <item>
+      <title>Combat Patrol vs Battleforce</title>
+      <link>https://greyhoard.com/#blog</link>
+      <guid isPermaLink="false">greyhoard-blog-combat-patrol-vs-battleforce</guid>
+      <description>Patrols start armies; Battleforces grow them. Points per dollar favours Battleforces, playability out of the box favours patrols. Here is the gap, measured across the catalogue.</description>
+      <author>ambrose@greyhoard.com (Ambrose Vail)</author>
+    </item>
+    <item>
+      <title>The cheapest way to start each faction</title>
+      <link>https://greyhoard.com/#blog</link>
+      <guid isPermaLink="false">greyhoard-blog-the-cheapest-way-to-start-each-faction</guid>
+      <description>The cheapest scored box for the thirty largest factions in the catalogue, what "cheapest" does and does not promise, and why the honest answer is sometimes a blank.</description>
+      <author>ambrose@greyhoard.com (Ambrose Vail)</author>
+    </item>
+    <item>
+      <title>Points per dollar, explained</title>
+      <link>https://greyhoard.com/#blog</link>
+      <guid isPermaLink="false">greyhoard-blog-points-per-dollar-explained</guid>
+      <description>Why the headline metric helps, where it misleads, the exact bands it feeds, and why GreyHoard never verdicts on it alone.</description>
+      <author>ambrose@greyhoard.com (Ambrose Vail)</author>
+    </item>
+    <item>
+      <title>New player? Start here</title>
+      <link>https://greyhoard.com/#blog</link>
+      <guid isPermaLink="false">greyhoard-blog-new-player-start-here</guid>
+      <description>The lowest-risk first boxes in the catalogue, how to read a verdict before you trust it, and the three clicks that get you from curiosity to a playable force.</description>
+      <author>ambrose@greyhoard.com (Ambrose Vail)</author>
+    </item>
+    <item>
+      <title>Already own half the box?</title>
+      <link>https://greyhoard.com/#blog</link>
+      <guid isPermaLink="false">greyhoard-blog-already-own-half-the-box</guid>
+      <description>How to value a bundle when you only need two of its five units: the duplicate test every existing player should run, with the arithmetic shown.</description>
+      <author>ambrose@greyhoard.com (Ambrose Vail)</author>
+    </item>
+  </channel>
+</rss>

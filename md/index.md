@@ -1,0 +1,222 @@
+# GreyHoard
+
+LOOK INSIDE. KNOW THE VALUE. GreyHoard decodes what is inside 816 Warhammer boxed sets across 171 factions and 13 games, with 879 books and guides indexed. Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/
+
+GreyHoard is independent and unofficial, not affiliated with or endorsed by Games Workshop. It is a lookup, not a store. Markdown versions of head pages live at /index.md, /faction/<faction-id>.md for every faction, and /box/<box-id>.md for the top 50 boxes.
+
+## Catalog at a glance
+
+- Boxes decoded: 816
+- Factions: 171
+- Books and guides: 879
+- Boxes with a tracked best price: 305
+- GREAT VALUE: 71
+- GOOD VALUE: 128
+- FAIR VALUE: 82
+- POOR VALUE: 24
+- NOT SCORED: 511
+
+## Main sections
+
+- [Browse Boxes](https://greyhoard.com/browse)
+- [Best Value](https://greyhoard.com/best-value)
+- [The GreyHoard Value Index](https://greyhoard.com/value-index): what a Warhammer point costs by game and faction, December 2026 edition.
+- [Factions](https://greyhoard.com/factions)
+- [Books/Guides](https://greyhoard.com/books)
+- [Blog](https://greyhoard.com/blog) by Ambrose Vail, contributing writer
+- [How We Calculate Value](https://greyhoard.com/methodology)
+- [Corrections Log](https://greyhoard.com/corrections)
+- [About](https://greyhoard.com/about)
+
+## Top boxes by verdict and internal links
+
+1. [Battleforce: Cult of Destruction](https://greyhoard.com/box/bf-cult-of-destruction.md) (Chaos Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $216.99 vs MSRP $255.00
+2. [Battleforce: Disciples of the Nekrosor](https://greyhoard.com/box/bf-disciples-of-the-nekrosor.md) (Necrons, Warhammer 40,000): GREAT VALUE, best tracked $216.75 vs MSRP $255.00
+3. [Combat Patrol: Grey Knights](https://greyhoard.com/box/cp-grey-knights.md) (Grey Knights, Warhammer 40,000): GREAT VALUE, best tracked $144.51 vs MSRP $177.00
+4. [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) (Blood Angels, Warhammer 40,000): GREAT VALUE, best tracked $145.95 vs MSRP $177.00
+5. [Warcry: Rotmire Creed](https://greyhoard.com/box/warcry-rotmire-creed.md) (Rotmire Creed, Warcry): GREAT VALUE, best tracked $41.60 vs MSRP $62.50
+6. [Battleforce: Null Myriad Phalanx](https://greyhoard.com/box/battleforce-null-myriad-phalanx.md) (Ossiarch Bonereapers, Warhammer Age of Sigmar): GREAT VALUE, best tracked $212.50 vs MSRP $250.00
+7. [Battleforce: Court of the Undying King](https://greyhoard.com/box/battleforce-court-of-the-undying-king.md) (Nighthaunt, Warhammer Age of Sigmar): GREAT VALUE, best tracked $216.99 vs MSRP $255.00
+8. [The Blacktalons](https://greyhoard.com/box/warcry-the-blacktalons.md) (The Blacktalons, Warcry): GREAT VALUE, best tracked $69.70 vs MSRP $82.00
+9. [Warhammer 40,000: Armageddon (11th Edition Launch Box)](https://greyhoard.com/box/armageddon-11e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $250.75 vs MSRP $295.00
+10. [Warhammer 40,000: Ultimate Starter Set (10th Edition)](https://greyhoard.com/box/ultimate-starter-10e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $187.00 vs MSRP $220.00
+
+## Factions (markdown)
+
+- [Adepta Sororitas](https://greyhoard.com/faction/sororitas.md) (15 boxes)
+- [Adeptus Custodes](https://greyhoard.com/faction/adeptus-custodes.md) (8 boxes)
+- [Adeptus Mechanicus](https://greyhoard.com/faction/admech.md) (15 boxes)
+- [Aeldari](https://greyhoard.com/faction/aeldari.md) (10 boxes)
+- [Aeldari Corsairs](https://greyhoard.com/faction/aeldari-corsairs.md) (4 boxes)
+- [Aeldari Exodites](https://greyhoard.com/faction/aeldari-exodites.md) (2 boxes)
+- [Ash Waste Nomads](https://greyhoard.com/faction/ash-waste-nomads.md) (5 boxes)
+- [Askurgan Trueblades](https://greyhoard.com/faction/askurgan-trueblades.md) (2 boxes)
+- [Astra Militarum](https://greyhoard.com/faction/astra.md) (24 boxes)
+- [Athelorn Avengers (Wood Elf)](https://greyhoard.com/faction/athelorn-avengers.md) (1 boxes)
+- [Beastmen Brayherds](https://greyhoard.com/faction/beastmen-brayherds.md) (2 boxes)
+- [Beasts of Chaos](https://greyhoard.com/faction/beasts-of-chaos.md) (2 boxes)
+- [Black Templars](https://greyhoard.com/faction/black-templars.md) (3 boxes)
+- [Blades of Khorne](https://greyhoard.com/faction/blades-of-khorne.md) (10 boxes)
+- [Blood Angels](https://greyhoard.com/faction/blood-angels.md) (6 boxes)
+- [Bögenhafen Barons (Imperial Nobility)](https://greyhoard.com/faction/bogenhafen-barons.md) (2 boxes)
+- [Bonesplitterz](https://greyhoard.com/faction/bonesplitterz.md) (1 boxes)
+- [Bright Crusaders (Human)](https://greyhoard.com/faction/bright-crusaders.md) (1 boxes)
+- [Brionne Barons (Bretonnian)](https://greyhoard.com/faction/brionne-barons.md) (2 boxes)
+- [Caledor Dragons (High Elf)](https://greyhoard.com/faction/caledor-dragons.md) (1 boxes)
+- [Champions of Death (Shambling Undead)](https://greyhoard.com/faction/champions-of-death.md) (1 boxes)
+- [Chaos Daemons](https://greyhoard.com/faction/chaos-daemons.md) (6 boxes)
+- [Chaos Knights](https://greyhoard.com/faction/chaos-knights.md) (3 boxes)
+- [Chaos Legionnaires](https://greyhoard.com/faction/chaos-legionnaires.md) (1 boxes)
+- [Chaos Space Marines](https://greyhoard.com/faction/chaos.md) (18 boxes)
+- [Cities of Sigmar](https://greyhoard.com/faction/cities-of-sigmar.md) (15 boxes)
+- [Claws of Karanak](https://greyhoard.com/faction/claws-of-karanak.md) (1 boxes)
+- [College of Fire (Dungeon Bowl)](https://greyhoard.com/faction/college-of-fire.md) (1 boxes)
+- [College of Life (Dungeon Bowl)](https://greyhoard.com/faction/college-of-life.md) (1 boxes)
+- [Collegia Titanica](https://greyhoard.com/faction/collegia-titanica.md) (4 boxes)
+- [Corpse Grinder Cults](https://greyhoard.com/faction/corpse-grinder-cults.md) (2 boxes)
+- [Corvus Cabal](https://greyhoard.com/faction/corvus-cabal.md) (1 boxes)
+- [Crud Creek Nosepickers (Snotling)](https://greyhoard.com/faction/crud-creek-nosepickers.md) (1 boxes)
+- [Cypher Lords](https://greyhoard.com/faction/cypher-lords.md) (1 boxes)
+- [Dark Angels](https://greyhoard.com/faction/dark-angels.md) (4 boxes)
+- [Darkoath Savagers](https://greyhoard.com/faction/darkoath-savagers.md) (1 boxes)
+- [Daughters of Khaine](https://greyhoard.com/faction/daughters-of-khaine.md) (15 boxes)
+- [Death Guard](https://greyhoard.com/faction/death-guard.md) (9 boxes)
+- [Deathwatch](https://greyhoard.com/faction/deathwatch.md) (5 boxes)
+- [Disciples of Tzeentch](https://greyhoard.com/faction/disciples-of-tzeentch.md) (8 boxes)
+- [Dol Guldur](https://greyhoard.com/faction/dol-guldur.md) (1 boxes)
+- [Doom Lords (Chaos Chosen)](https://greyhoard.com/faction/doom-lords.md) (1 boxes)
+- [Drakfang Thirsters (Vampire)](https://greyhoard.com/faction/drakfang-thirsters.md) (1 boxes)
+- [Drukhari](https://greyhoard.com/faction/drukhari.md) (12 boxes)
+- [Dwarf Giants (Dwarf)](https://greyhoard.com/faction/dwarf-giants.md) (1 boxes)
+- [Dwarfen Mountain Holds](https://greyhoard.com/faction/dwarfen-mountain-holds.md) (1 boxes)
+- [Eight Peaks Loonatics (Night Goblin)](https://greyhoard.com/faction/eight-peaks-loonatics.md) (1 boxes)
+- [Elfheim Eagles (Elven Union)](https://greyhoard.com/faction/elfheim-eagles.md) (1 boxes)
+- [Emperor's Children](https://greyhoard.com/faction/emperors-children.md) (4 boxes)
+- [Empire of Man](https://greyhoard.com/faction/empire-of-man.md) (2 boxes)
+- [Fire Mountain Gut Busters (Ogre)](https://greyhoard.com/faction/fire-mountain-gut-busters.md) (1 boxes)
+- [Flesh-eater Courts](https://greyhoard.com/faction/flesh-eater-courts.md) (10 boxes)
+- [Fyreslayers](https://greyhoard.com/faction/fyreslayers.md) (5 boxes)
+- [Genestealer Cults](https://greyhoard.com/faction/genestealer-cults.md) (8 boxes)
+- [Glimdwarrow Groundhogs (Gnome)](https://greyhoard.com/faction/glimdwarrow-groundhogs.md) (1 boxes)
+- [Gloomspite Gitz](https://greyhoard.com/faction/gloomspite-gitz.md) (20 boxes)
+- [Gorger Mawpack](https://greyhoard.com/faction/gorger-mawpack.md) (2 boxes)
+- [Gouged Eye (Orc)](https://greyhoard.com/faction/gouged-eye.md) (1 boxes)
+- [Grand Cathay](https://greyhoard.com/faction/grand-cathay.md) (3 boxes)
+- [Greenfield Grasshuggers (Halfling)](https://greyhoard.com/faction/greenfield-grasshuggers.md) (1 boxes)
+- [Grey Knights](https://greyhoard.com/faction/grey-knights.md) (5 boxes)
+- [Gwaka'moli Crater Gators (Lizardmen)](https://greyhoard.com/faction/gwakamoli-crater-gators.md) (1 boxes)
+- [Harlequins](https://greyhoard.com/faction/harlequins.md) (1 boxes)
+- [Hedonites of Slaanesh](https://greyhoard.com/faction/hedonites-of-slaanesh.md) (6 boxes)
+- [Helsmiths of Hashut](https://greyhoard.com/faction/helsmiths-of-hashut.md) (2 boxes)
+- [High Elf Realms](https://greyhoard.com/faction/high-elf-realms.md) (2 boxes)
+- [Horns of Hashut](https://greyhoard.com/faction/horns-of-hashut.md) (2 boxes)
+- [House Cawdor](https://greyhoard.com/faction/house-cawdor.md) (4 boxes)
+- [House Delaque](https://greyhoard.com/faction/house-delaque.md) (3 boxes)
+- [House Escher](https://greyhoard.com/faction/house-escher.md) (9 boxes)
+- [House Goliath](https://greyhoard.com/faction/house-goliath.md) (6 boxes)
+- [House Orlock](https://greyhoard.com/faction/house-orlock.md) (7 boxes)
+- [House Van Saar](https://greyhoard.com/faction/house-van-saar.md) (6 boxes)
+- [Hunters of Huanchi](https://greyhoard.com/faction/hunters-of-huanchi.md) (2 boxes)
+- [Idoneth Deepkin](https://greyhoard.com/faction/idoneth-deepkin.md) (7 boxes)
+- [Imperial Agents](https://greyhoard.com/faction/imperial-agents.md) (13 boxes)
+- [Imperial Fists](https://greyhoard.com/faction/imperial-fists.md) (4 boxes)
+- [Imperial Knights](https://greyhoard.com/faction/imperial-knights.md) (4 boxes)
+- [Imperial Navy](https://greyhoard.com/faction/imperial-navy.md) (2 boxes)
+- [Iron Golems](https://greyhoard.com/faction/iron-golems.md) (2 boxes)
+- [Iron Hands](https://greyhoard.com/faction/iron-hands.md) (2 boxes)
+- [Iron Warriors](https://greyhoard.com/faction/iron-warriors.md) (1 boxes)
+- [Ironhead Squat Prospectors](https://greyhoard.com/faction/ironhead-squat-prospectors.md) (4 boxes)
+- [Ironjawz](https://greyhoard.com/faction/ironjawz.md) (7 boxes)
+- [Isengard](https://greyhoard.com/faction/isengard.md) (1 boxes)
+- [Kara Temple Harpies (Amazon)](https://greyhoard.com/faction/kara-temple-harpies.md) (1 boxes)
+- [Khainite Shadowstalkers](https://greyhoard.com/faction/khainite-shadowstalkers.md) (1 boxes)
+- [Kharadron Overlords](https://greyhoard.com/faction/kharadron.md) (7 boxes)
+- [Khazalite Holds](https://greyhoard.com/faction/khazalite-holds.md) (1 boxes)
+- [Kingdom of Bretonnia](https://greyhoard.com/faction/kingdom-of-bretonnia.md) (1 boxes)
+- [Knight Households](https://greyhoard.com/faction/knight-households.md) (2 boxes)
+- [Kruleboyz](https://greyhoard.com/faction/kruleboyz.md) (5 boxes)
+- [Kruleboyz Monsta-Killaz](https://greyhoard.com/faction/kruleboyz-monsta-killaz.md) (1 boxes)
+- [Leagues of Votann](https://greyhoard.com/faction/votann.md) (11 boxes)
+- [Legio Custodes](https://greyhoard.com/faction/legio-custodes.md) (2 boxes)
+- [Legiones Astartes](https://greyhoard.com/faction/legiones-astartes.md) (19 boxes)
+- [Legions of Nagash](https://greyhoard.com/faction/legions-of-nagash.md) (1 boxes)
+- [Lumineth Realm-lords](https://greyhoard.com/faction/lumineth.md) (7 boxes)
+- [Maggotkin of Nurgle](https://greyhoard.com/faction/maggotkin-of-nurgle.md) (7 boxes)
+- [Malstrain](https://greyhoard.com/faction/malstrain.md) (1 boxes)
+- [Mechanicum](https://greyhoard.com/faction/mechanicum-hh.md) (4 boxes)
+- [Mechanicum](https://greyhoard.com/faction/mechanicum.md) (4 boxes)
+- [Middenheim Maulers (Old World Alliance)](https://greyhoard.com/faction/middenheim-maulers.md) (1 boxes)
+- [Minas Tirith](https://greyhoard.com/faction/minas-tirith.md) (2 boxes)
+- [Mirkwood](https://greyhoard.com/faction/mirkwood.md) (1 boxes)
+- [Mordor](https://greyhoard.com/faction/mordor.md) (1 boxes)
+- [Naggaroth Nightmares (Dark Elf)](https://greyhoard.com/faction/naggaroth-nightmares.md) (1 boxes)
+- [Necrons](https://greyhoard.com/faction/necrons.md) (18 boxes)
+- [Nehekhara Nightmares (Tomb Kings)](https://greyhoard.com/faction/nehekhara-nightmares.md) (1 boxes)
+- [Night Lords](https://greyhoard.com/faction/night-lords.md) (4 boxes)
+- [Nighthaunt](https://greyhoard.com/faction/nighthaunt.md) (8 boxes)
+- [Norsca Rampagers (Norse)](https://greyhoard.com/faction/norsca-rampagers.md) (1 boxes)
+- [Nurgle's Rotters (Nurgle)](https://greyhoard.com/faction/nurgles-rotters.md) (1 boxes)
+- [Ogor Mawtribes](https://greyhoard.com/faction/ogor-mawtribes.md) (8 boxes)
+- [Orc & Goblin Tribes](https://greyhoard.com/faction/orc-and-goblin-tribes.md) (2 boxes)
+- [Orks](https://greyhoard.com/faction/orks.md) (18 boxes)
+- [Ossiarch Bonereapers](https://greyhoard.com/faction/ossiarch-bonereapers.md) (9 boxes)
+- [Outcasts](https://greyhoard.com/faction/outcasts.md) (2 boxes)
+- [Palanite Enforcers](https://greyhoard.com/faction/palanite-enforcers.md) (5 boxes)
+- [Pyregheists](https://greyhoard.com/faction/pyregheists.md) (2 boxes)
+- [Questor Soulsworn](https://greyhoard.com/faction/questor-soulsworn.md) (2 boxes)
+- [Raven Guard](https://greyhoard.com/faction/raven-guard.md) (2 boxes)
+- [Red Corsairs](https://greyhoard.com/faction/red-corsairs.md) (2 boxes)
+- [Reikland Reavers (Human)](https://greyhoard.com/faction/reikland-reavers.md) (2 boxes)
+- [Rohan](https://greyhoard.com/faction/rohan.md) (4 boxes)
+- [Rotmire Creed](https://greyhoard.com/faction/rotmire-creed.md) (1 boxes)
+- [Royal Beastflayers](https://greyhoard.com/faction/royal-beastflayers.md) (1 boxes)
+- [Salamanders](https://greyhoard.com/faction/salamanders.md) (2 boxes)
+- [Scarcrag Snivellers (Goblin)](https://greyhoard.com/faction/scarcrag-snivellers.md) (1 boxes)
+- [Scions of the Flame](https://greyhoard.com/faction/scions-of-the-flame.md) (2 boxes)
+- [Seraphon](https://greyhoard.com/faction/seraphon.md) (10 boxes)
+- [Skaven](https://greyhoard.com/faction/skaven.md) (9 boxes)
+- [Skavenblight Scramblers (Skaven)](https://greyhoard.com/faction/skavenblight-scramblers.md) (1 boxes)
+- [Skull-tribe Slaughterers (Khorne)](https://greyhoard.com/faction/skull-tribe-slaughterers.md) (1 boxes)
+- [Slaves to Darkness](https://greyhoard.com/faction/slaves-to-darkness.md) (17 boxes)
+- [Solar Auxilia](https://greyhoard.com/faction/solar-auxilia.md) (7 boxes)
+- [Sons of Behemat](https://greyhoard.com/faction/sons-of-behemat.md) (3 boxes)
+- [Soulblight Gravelords](https://greyhoard.com/faction/soulblight-gravelords.md) (14 boxes)
+- [Space Marines](https://greyhoard.com/faction/space-marines.md) (40 boxes)
+- [Space Wolves](https://greyhoard.com/faction/space-wolves.md) (12 boxes)
+- [Spire Tyrants](https://greyhoard.com/faction/spire-tyrants.md) (1 boxes)
+- [Splintered Fang](https://greyhoard.com/faction/splintered-fang.md) (1 boxes)
+- [Spyre Hunters](https://greyhoard.com/faction/spyre-hunters.md) (2 boxes)
+- [Stormcast Eternals](https://greyhoard.com/faction/stormcast-eternals.md) (33 boxes)
+- [Sylvaneth](https://greyhoard.com/faction/sylvaneth.md) (12 boxes)
+- [T'au Empire](https://greyhoard.com/faction/tau.md) (18 boxes)
+- [Tarantulos Brood](https://greyhoard.com/faction/tarantulos-brood.md) (2 boxes)
+- [Teratic Cohort](https://greyhoard.com/faction/teratic-cohort.md) (1 boxes)
+- [The Blacktalons](https://greyhoard.com/faction/the-blacktalons.md) (1 boxes)
+- [The Jade Obelisk](https://greyhoard.com/faction/the-jade-obelisk.md) (1 boxes)
+- [The Twistweald](https://greyhoard.com/faction/twistweald.md) (2 boxes)
+- [The Unmade](https://greyhoard.com/faction/the-unmade.md) (1 boxes)
+- [Thousand Sons](https://greyhoard.com/faction/thousand-sons.md) (8 boxes)
+- [Thunder Valley Greenskins (Black Orc)](https://greyhoard.com/faction/thunder-valley-greenskins.md) (1 boxes)
+- [Tomb Kings of Khemri](https://greyhoard.com/faction/tomb-kings-of-khemri.md) (3 boxes)
+- [Tyranids](https://greyhoard.com/faction/tyranids.md) (15 boxes)
+- [Ultramarines](https://greyhoard.com/faction/ultramarines.md) (2 boxes)
+- [Underhive Brutes](https://greyhoard.com/faction/underhive-brutes.md) (2 boxes)
+- [Underhive Hangers-on](https://greyhoard.com/faction/underhive-hangers-on.md) (1 boxes)
+- [Underworld Creepers (Underworld Denizens)](https://greyhoard.com/faction/underworld-creepers.md) (1 boxes)
+- [Untamed Beasts](https://greyhoard.com/faction/untamed-beasts.md) (1 boxes)
+- [Vulkyn Flameseekers](https://greyhoard.com/faction/vulkyn-flameseekers.md) (1 boxes)
+- [Warriors of Chaos](https://greyhoard.com/faction/warriors-of-chaos.md) (4 boxes)
+- [White Scars](https://greyhoard.com/faction/white-scars.md) (2 boxes)
+- [Wildercorps Hunters](https://greyhoard.com/faction/wildercorps-hunters.md) (1 boxes)
+- [Wolfenburg Crypt-stealers (Necromantic Horror)](https://greyhoard.com/faction/wolfenburg-crypt-stealers.md) (1 boxes)
+- [Wood Elf Realms](https://greyhoard.com/faction/wood-elf-realms.md) (2 boxes)
+- [World Eaters](https://greyhoard.com/faction/world-eaters.md) (6 boxes)
+- [Xandire's Truthseekers](https://greyhoard.com/faction/xandires-truthseekers.md) (1 boxes)
+- [Ydrilan Riverblades](https://greyhoard.com/faction/ydrilan-riverblades.md) (1 boxes)
+- [Zharr-Naggrund Ziggurats (Chaos Dwarf)](https://greyhoard.com/faction/zharr-naggrund-ziggurats.md) (1 boxes)
+
+## How value works
+
+Verdicts weigh points per dollar where the game uses points, cost per model, discount versus Games Workshop MSRP, separate-kit savings, and whether the units form a usable force. Never points per dollar alone. Where a game has no points system, no points total is invented. Method: https://greyhoard.com/methodology
+
+Some outbound retailer links may be affiliate links. As an Amazon Associate I earn from qualifying purchases. Amazon listings are linked for price checking only and are never folded into value math. Full disclosure: https://greyhoard.com/affiliate

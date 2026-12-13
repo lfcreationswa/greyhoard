@@ -1,0 +1,23 @@
+# House Orlock
+
+House Orlock of Necromunda, road-gang miners and Outrider Quad crews. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
+
+Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-orlock
+
+7 decoded boxes across Necromunda. 7 with a tracked best price.
+
+## Boxes
+
+| Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
+|---|---|---|---|---|---|---|---|
+| [Necromunda: Orlock Arms Masters & Wreckers](https://greyhoard.com/box/necromunda-orlock-arms-masters-wreckers) | Reinforcement Box | Current | 8 | n/a | $55.00 | $46.35 | GOOD VALUE |
+| [Necromunda: Orlock Gang](https://greyhoard.com/box/necromunda-orlock-gang) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Orlock Ogryn Minders](https://greyhoard.com/box/necromunda-orlock-ogryn-minders) | Reinforcement Box | Current | 2 | n/a | $45.00 | $40.95 | FAIR VALUE |
+| [Necromunda: Orlock Outrider Quads](https://greyhoard.com/box/necromunda-orlock-outrider-quads) | Vehicle Box | Current | 2 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Orlock Road Sergeants & Cyber-mastiffs](https://greyhoard.com/box/necromunda-orlock-road-sergeants-cyber-mastiffs) | Reinforcement Box | Current | 8 | n/a | $55.00 | $46.99 | FAIR VALUE |
+| [Necromunda: Orlock Road Warriors](https://greyhoard.com/box/necromunda-orlock-road-warriors) | Gang Box | Current | 8 | n/a | $55.00 | $46.99 | FAIR VALUE |
+| [Necromunda: Orlock Underhive Crew](https://greyhoard.com/box/necromunda-orlock-underhive-crew) | Gang Box | Current | 18 | n/a | $97.50 | $82.88 | FAIR VALUE |
+
+Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
+
+As an Amazon Associate I earn from qualifying purchases. Amazon listings are check-price links on box pages and are never folded into value math.

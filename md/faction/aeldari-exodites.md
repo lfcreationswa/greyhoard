@@ -1,0 +1,18 @@
+# Aeldari Exodites
+
+The Aeldari who rejected the Craftworlds for maiden worlds and dinosaur mounts. Their first plastic release is the Exodite Dragon Masters, a five-operative mounted Kill Team, dual-use as Dragon Knights in 40K, judged on cost per model, because Kill Team has no army points.
+
+Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari-exodites
+
+2 decoded boxes across Kill Team. 1 with a tracked best price.
+
+## Boxes
+
+| Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
+|---|---|---|---|---|---|---|---|
+| [Kill Team: Exodite](https://greyhoard.com/box/kill-team-exodite) | Kill Team | Discontinued | 20 | n/a | $165.00 | not tracked | NOT SCORED |
+| [Kill Team: Exodite Dragon Masters](https://greyhoard.com/box/kill-team-exodite-dragon-masters) | Kill Team | Pre-order | 5 | n/a | $81.00 | $68.99 | FAIR VALUE |
+
+Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
+
+As an Amazon Associate I earn from qualifying purchases. Amazon listings are check-price links on box pages and are never folded into value math.

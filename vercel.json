@@ -1,0 +1,100 @@
+{
+  "rewrites": [
+    {
+      "source": "/index.md",
+      "destination": "/md/index.md"
+    },
+    {
+      "source": "/faction/:id.md",
+      "destination": "/md/faction/:id.md"
+    },
+    {
+      "source": "/box/:id.md",
+      "destination": "/md/box/:id.md"
+    },
+    {
+      "source": "/box/:id",
+      "destination": "/snap/box/:id.html"
+    },
+    {
+      "source": "/faction/:id",
+      "destination": "/snap/faction/:id.html"
+    },
+    {
+      "source": "/game/:id",
+      "destination": "/snap/game/:id.html"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/snap/blog/:slug.html"
+    },
+    {
+      "source": "/browse",
+      "destination": "/snap/browse.html"
+    },
+    {
+      "source": "/factions",
+      "destination": "/snap/factions.html"
+    },
+    {
+      "source": "/best-value",
+      "destination": "/snap/best-value.html"
+    },
+    {
+      "source": "/books",
+      "destination": "/snap/books.html"
+    },
+    {
+      "source": "/guides",
+      "destination": "/snap/guides.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/snap/blog.html"
+    },
+    {
+      "source": "/value-index",
+      "destination": "/snap/value-index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/snap/about.html"
+    },
+    {
+      "source": "/author",
+      "destination": "/snap/author.html"
+    },
+    {
+      "source": "/methodology",
+      "destination": "/snap/methodology.html"
+    },
+    {
+      "source": "/affiliate",
+      "destination": "/snap/affiliate.html"
+    },
+    {
+      "source": "/correction",
+      "destination": "/snap/correction.html"
+    },
+    {
+      "source": "/corrections",
+      "destination": "/snap/corrections.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/snap/contact.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/snap/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/snap/terms.html"
+    },
+    {
+      "source": "/((?!api/|assets/|js/|css/|snap/|robots\\.txt|sitemap\\.xml|llms\\.txt|rss\\.xml|ads\\.txt|favicon\\.ico|.*\\.[a-zA-Z0-9]+$).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

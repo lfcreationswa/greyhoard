@@ -1,0 +1,17 @@
+# Malstrain
+
+The Malstrain, Genestealer-corrupted horrors of Hive Secundus, an arbitrator/opposition force rather than a standard founding gang. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
+
+Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/malstrain
+
+1 decoded boxes across Necromunda. 1 with a tracked best price.
+
+## Boxes
+
+| Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
+|---|---|---|---|---|---|---|---|
+| [Necromunda: Malstrain Genestealer Abomination Gang](https://greyhoard.com/box/necromunda-malstrain-genestealer-abomination-gang) | Gang Box | Current | 10 | n/a | $55.00 | $55.00 | FAIR VALUE |
+
+Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
+
+As an Amazon Associate I earn from qualifying purchases. Amazon listings are check-price links on box pages and are never folded into value math.

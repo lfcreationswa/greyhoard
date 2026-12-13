@@ -1,0 +1,20 @@
+# Ironhead Squat Prospectors
+
+The Ironhead Squat Prospectors of Necromunda, Squat mining gangs working the underhive seams. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
+
+Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ironhead-squat-prospectors
+
+4 decoded boxes across Necromunda. 4 with a tracked best price.
+
+## Boxes
+
+| Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
+|---|---|---|---|---|---|---|---|
+| [Necromunda: Ironhead Squat Charter Masters & Drill Masters](https://greyhoard.com/box/necromunda-ironhead-squat-charter-masters-drill-masters) | Reinforcement Box | Current | 8 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Ironhead Squat Prospectors Exo-kyn](https://greyhoard.com/box/necromunda-ironhead-squat-prospectors-exo-kyn) | Reinforcement Box | Current | 6 | n/a | $55.00 | $41.95 | GOOD VALUE |
+| [Necromunda: Ironhead Squat Prospectors Gang](https://greyhoard.com/box/necromunda-ironhead-squat-prospectors-gang) | Gang Box | Current | 8 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Ironhead Squat Svenotar Scout Trikes](https://greyhoard.com/box/necromunda-ironhead-squat-svenotar-scout-trikes) | Vehicle Box | Current | 4 | n/a | $55.00 | $45.95 | GOOD VALUE |
+
+Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
+
+As an Amazon Associate I earn from qualifying purchases. Amazon listings are check-price links on box pages and are never folded into value math.

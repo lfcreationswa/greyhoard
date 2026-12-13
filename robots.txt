@@ -1,0 +1,28 @@
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: meta-externalagent
+User-Agent: CCBot
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: Bytespider
+User-Agent: Amazonbot
+User-Agent: Diffbot
+Disallow: /
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://greyhoard.com/sitemap.xml

@@ -1,0 +1,48 @@
+# GreyHoard
+
+[GreyHoard](https://greyhoard.com/) is a free miniature-wargaming box-contents and value lookup published by L & F Creations in Tacoma, WA. It is not a store: it does not sell miniatures or books, stock anything, or ship anything. It decodes what is inside 816 Warhammer boxed sets: Warhammer 40,000, Age of Sigmar, Kill Team, Warhammer Underworlds, Necromunda, Warcry, Blood Bowl, Warhammer: The Old World, Legions Imperialis, Warhammer: The Horus Heresy, Middle-earth Strategy Battle Game, Adeptus Titanicus, and Aeronautica Imperialis, and answers the question a price list alone cannot: is this box worth it? GreyHoard is independent and unofficial, and it is not affiliated with or endorsed by Games Workshop.
+
+## How results work
+
+- A box page lists the contents by unit and the model count, gives points where the game or mode uses them, and compares the tracked retailer listings for that box with the Games Workshop MSRP baseline.
+- Value measures include cost per model, points per dollar where applicable, savings versus MSRP, and the box price against buying the contents separately where the separate kits can be priced. The verdict also weighs whether the units form a usable force together; it is never points per dollar alone.
+- Where a game or mode does not use army points, points-based measures are marked not applicable rather than invented. Where points do apply, they reflect the rules basis cited on the box page and can change when the game updates.
+- Retailer comparisons use tracked listings from independent hobby retailers and marketplaces. Marketplace sellers are labelled as such, non-USD prices are not folded into USD value math, and Games Workshop is shown only as the MSRP baseline.
+- Prices and stock are snapshots, not offers to sell, and both change. Check the live GreyHoard page and the retailer before relying on a price or buying a box.
+- The method is published at [How We Calculate Value](https://greyhoard.com/methodology), and data mistakes are corrected in a public [Corrections Log](https://greyhoard.com/corrections).
+- GreyHoard uses clean paths. Individual box pages live at `https://greyhoard.com/box/<box-id>`, faction pages at `https://greyhoard.com/faction/<faction-id>`, and game pages at `https://greyhoard.com/game/<game-id>`. The full catalog is 816 boxes across 171 factions, plus 879 books and guides. Current verdict spread: 71 GREAT VALUE, 128 GOOD VALUE, 82 FAIR VALUE, 24 POOR VALUE, and 511 NOT SCORED. The sitemap at https://greyhoard.com/sitemap.xml lists 1,025 URLs.
+
+## Main sections
+
+- [Home and search](https://greyhoard.com/): search for a box and start from factions, box types, and value rankings.
+- [Browse Boxes](https://greyhoard.com/browse): search the decoded-box database and filter by faction, box type, price, value rating, model count, release year, retailer, and status, in card or table view.
+- [Best Value](https://greyhoard.com/best-value): the value-ranked view of the decoded boxes, led by points per dollar where that measure applies and cross-checked against cost per model and separate-kit savings.
+- [The GreyHoard Value Index](https://greyhoard.com/value-index): what a Warhammer point costs by game and faction, computed from 816 decoded boxes and 305 tracked prices, December 2026 edition by Ambrose Vail, contributing writer.
+- [Factions](https://greyhoard.com/factions): pages for the 171 factions in the database, each at `https://greyhoard.com/faction/<faction-id>` and gathering that faction's decoded boxes, value highlights, newest releases, and a sortable comparison table.
+- [Books/Guides](https://greyhoard.com/books): 879 searchable Warhammer game books, novels, series, audio-only books, and audio dramas, organized by game and series. Print books generally open their LookupABook page; audio-only titles are badged as audio only and link to Audible.
+- [Blog](https://greyhoard.com/blog): buying advice and value guides by contributing writer [Ambrose Vail](https://greyhoard.com/author), on how to read the numbers before a box earns your money.
+- [How We Calculate Value](https://greyhoard.com/methodology): the measures and judgment behind a GreyHoard verdict.
+- [Corrections Log](https://greyhoard.com/corrections): a public record of data corrections; readers can also [submit a data correction](https://greyhoard.com/correction).
+- [About](https://greyhoard.com/about): why "cheapest" and "worth it" are different questions, who publishes GreyHoard, and its sister lookup sites.
+- [Contact](https://greyhoard.com/contact): questions and retailer inquiries.
+
+## Distinctive features
+
+- Inside the box first: GreyHoard starts with the units, models, and points where they apply, then asks whether the price makes sense. A cheap box full of units a player will not field is not treated as good value merely because the discount is deep.
+- New-player and existing-player reads: a box can be a strong start to an army and a poor duplicate for someone who already owns part of its contents, so box pages address both cases.
+- Not-applicable honesty: games and modes without army points do not get an invented points total or a points-per-dollar figure just to fill a table.
+- Public corrections: wrong model counts, stale points, and moved prices can be reported, and corrections are logged publicly.
+- Boxes and books together: the same site connects miniature boxes with the game books, fiction series, and audio titles that go with them.
+
+## How GreyHoard makes money
+
+Some outbound retailer and book links may be affiliate links; if a visitor buys through one, GreyHoard may earn a commission at no extra cost to the visitor. Games Workshop is not an affiliate partner and is listed only as the MSRP baseline. Commissions never change a verdict. The full disclosure is at [Affiliate Disclosure](https://greyhoard.com/affiliate).
+
+## Markdown versions
+
+Head pages are also published as plain markdown, regenerated with every data update:
+
+- [Homepage markdown](https://greyhoard.com/index.md): catalog summary, verdict spread, best value boxes, and every faction.
+- Faction markdown at `https://greyhoard.com/faction/<faction-id>.md` for all 171 factions, for example [Space Marines](https://greyhoard.com/faction/space-marines.md).
+- Box markdown at `https://greyhoard.com/box/<box-id>.md` for the top 50 boxes by verdict and internal links, for example [Battleforce: Cult of Destruction](https://greyhoard.com/box/bf-cult-of-destruction.md).
+- Prices in markdown are the same tracked snapshots as the HTML pages. Amazon appears only as a check-price link, never with a price.

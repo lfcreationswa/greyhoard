@@ -1,0 +1,18 @@
+# Underhive Brutes
+
+The Underhive Brutes of Necromunda, Ambots, Servitor Ogryns and other hired muscle any gang can field. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
+
+Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underhive-brutes
+
+2 decoded boxes across Necromunda. 2 with a tracked best price.
+
+## Boxes
+
+| Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
+|---|---|---|---|---|---|---|---|
+| [Necromunda: Jotunn H-Grade Servitor Ogryns](https://greyhoard.com/box/necromunda-jotunn-h-grade-servitor-ogryns) | Reinforcement Box | Current | 2 | n/a | $50.00 | $50.00 | FAIR VALUE |
+| [Necromunda: Luther Pattern Excavation Automata "Ambot"](https://greyhoard.com/box/necromunda-luther-pattern-excavation-automata-ambot) | Reinforcement Box | Current | 2 | n/a | $55.00 | $46.75 | GOOD VALUE |
+
+Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
+
+As an Amazon Associate I earn from qualifying purchases. Amazon listings are check-price links on box pages and are never folded into value math.

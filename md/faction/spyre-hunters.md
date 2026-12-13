@@ -1,0 +1,18 @@
+# Spyre Hunters
+
+The Spyre Hunters of Necromunda, aristocratic hunting parties in powered warsuits, descending from the spire to hunt in the underhive. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
+
+Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/spyre-hunters
+
+2 decoded boxes across Necromunda. 2 with a tracked best price.
+
+## Boxes
+
+| Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
+|---|---|---|---|---|---|---|---|
+| [Necromunda: Malcadon, Yeld & Jakara Spyre Hunters](https://greyhoard.com/box/necromunda-malcadon-yeld-jakara-spyre-hunters) | Reinforcement Box | Current | 4 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Orrus Spyre Hunters](https://greyhoard.com/box/necromunda-orrus-spyre-hunters) | Reinforcement Box | Current | 3 | n/a | $55.00 | $46.75 | GOOD VALUE |
+
+Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
+
+As an Amazon Associate I earn from qualifying purchases. Amazon listings are check-price links on box pages and are never folded into value math.
