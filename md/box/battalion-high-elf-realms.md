@@ -49,6 +49,6 @@ GREAT VALUE: 4.19 points per dollar at $165.75, 15% under MSRP, and 41.2% under 
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, High Elf Battle March Army and separate kits only |
 | Frontline Gaming | $165.75 | In stock, product page checked Dec 13, 2026 [Listing](https://store.frontlinegaming.org/products/battalion-high-elf-realms) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DWN2DPVN?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DWN2DPVN?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

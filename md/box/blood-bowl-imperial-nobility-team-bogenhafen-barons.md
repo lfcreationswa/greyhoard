@@ -49,6 +49,6 @@ GREAT VALUE: $39.97 is 31.1% under MSRP ($58.00). Numbers this strong are rare; 
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $39.97 | In stock Dec 12, 2026 (Walmart Marketplace Seller) Steelspire Trading, checked Dec 12, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/224896441) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0924V88VR?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0924V88VR?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

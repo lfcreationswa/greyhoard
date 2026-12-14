@@ -50,6 +50,6 @@ GREAT VALUE: 49.6% under buying the contents separately ($132.60 against $263.00
 | Walmart | $132.60 | In stock (Walmart Marketplace Seller): Flipside Gaming, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/5375388229) |
 | Flipside Gaming | $132.60 | In stock, product page checked Dec 13, 2026 [Listing](https://flipsidegaming.com/products/spearhead-stormcast-eternals) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HQ93NZMB?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HQ93NZMB?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

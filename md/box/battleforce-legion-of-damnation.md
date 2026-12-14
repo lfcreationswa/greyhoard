@@ -50,6 +50,6 @@ GREAT VALUE: 5.03 points per dollar at $216.75, 15% under MSRP, and 43.2% under 
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
 | Brookhurst Hobbies | $216.75 | In stock, product page checked Dec 13, 2026 [Listing](https://brookhursthobbies.com/gw71-832-slaves-to-darkness-battleforce-legion-of-damnation/) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR35H3ZT?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR35H3ZT?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

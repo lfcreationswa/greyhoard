@@ -53,6 +53,6 @@ GREAT VALUE: 11.72 points per dollar at $36.00, 32.1% under MSRP. Numbers this s
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
 | Walmart | $36.00 | In stock, Rapid Productz (Walmart Marketplace Seller), checked Dec 12, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/14914919394) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DRTD76LB?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DRTD76LB?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

@@ -47,6 +47,6 @@ GREAT VALUE: 47.8% under buying the contents separately ($128.95 against $247.00
 | Element Games (UK) | £80.75 | Stock on the way, dispatch due Dec 18, 2026; UK price in GBP, checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/forces-of-order-/spearhead-lumineth-realm-lords-hurakan-vanguard) |
 | Walmart | $132.60 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/19622215178) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GL3BLZ86?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GL3BLZ86?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

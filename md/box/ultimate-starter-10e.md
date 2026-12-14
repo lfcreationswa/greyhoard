@@ -53,6 +53,6 @@ GREAT VALUE: 4.73 points per dollar at $187.00, 15% under MSRP. Numbers this str
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | - | Not listed, Element lists only the old 10th Ed. Introductory/Starter as no longer distributed |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CBKJVLFB?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CBKJVLFB?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

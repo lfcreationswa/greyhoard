@@ -48,6 +48,6 @@ GREAT VALUE: 6.68 points per dollar at $216.99, 14.9% under MSRP, and 41.2% unde
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR2WD1JD?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR2WD1JD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

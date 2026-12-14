@@ -48,6 +48,6 @@ GREAT VALUE: 3.70 points per dollar at $145.95, 17.5% under MSRP, and 22.8% unde
 | Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-blood-angels-new-) |
 | Walmart | $150.45 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/13412009051) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DK3T1QSG?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DK3T1QSG?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

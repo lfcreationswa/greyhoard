@@ -148,7 +148,7 @@ BOXES.forEach(function(b){
   if(gw)gw[4]=GH_GWLINKS[b.id];else b.retailers.unshift(["Games Workshop",b.msrp==null?"—":"$"+b.msrp.toFixed(2),"— baseline","US MSRP baseline, no affiliate program",GH_GWLINKS[b.id]])}
  if(GH_ASINS[b.id]){touched=true;if(!b.retailers)b.retailers=[];var am=null;
   for(var i=0;i<b.retailers.length;i++)if(b.retailers[i][0]==="Amazon")am=b.retailers[i];
-  var aurl="https://www.amazon.com/dp/"+GH_ASINS[b.id]+"?tag=lookupabook-20";
+  var aurl="https://www.amazon.com/dp/"+GH_ASINS[b.id]+"?tag=greyhoard-20";
   if(am)am[4]=aurl;else b.retailers.splice(1,0,["Amazon","—","—","Check price on Amazon",aurl])}
  if(GH_IMAGES[b.id]){b.img=GH_IMAGES[b.id];touched=true}
  if(GH_NOTES[b.id]){b.note=GH_NOTES[b.id];touched=true}

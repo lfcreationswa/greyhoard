@@ -50,6 +50,6 @@ GREAT VALUE: 4.26 points per dollar at $216.99, 14.9% under MSRP, and 48.3% unde
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £136.00 | No longer distributed to Element Games, Games Workshop direct only; UK price in GBP, checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/wargames-and-miniatures/sci-fi-miniatures-games/warhammer-40k/chaos-space-marines-cult-of-destruction) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR3NCNT7?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR3NCNT7?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

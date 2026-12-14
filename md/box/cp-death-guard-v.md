@@ -49,6 +49,6 @@ GREAT VALUE: 3.44 points per dollar at $150.99, 14.7% under MSRP, and 33.7% unde
 | Noble Knight Games | - | Listing ambiguous (new/used split unverified), not used as a price |
 | Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-death-guard) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F5X9MJ5B?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F5X9MJ5B?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

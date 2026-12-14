@@ -50,6 +50,6 @@ GREAT VALUE: 3.50 points per dollar at $216.99, 14.9% under MSRP, and 42.9% unde
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £136.00 | In stock (10+ at check), UK price in GBP (RRP £160.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/wargames-and-miniatures/sci-fi-miniatures-games/warhammer-40k/space-marines/space-marines-battleforce-indomitus-task-force) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR39Y5JK?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR39Y5JK?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

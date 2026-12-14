@@ -4,7 +4,7 @@ FACTIONS.forEach(function(f){var gi={"sylvaneth":"The Sylvaneth are Alarielle's 
 /* Books data — the full library ingest (Dec 9, 2026). Print rows: the 707 unique-ISBN verified rows from
    greyhoard-warhammer-library-full.md via the staged BOOKS712 module (ISBNdb cover hotlinks, LookupABook page per ISBN;
    Horus Rising carries the file's verified ISBN 9781849706179). Audio rows: audio-only books and the 152 audio dramas —
-   no LookupABook page exists for them, so each links straight to its Audible page (tag=lookupabook-20) and is badged
+   no LookupABook page exists for them, so each links straight to its Audible page (tag=greyhoard-20) and is badged
    "Audio only". Flagged/unverified rows are excluded. Game ids drive the shelves, so new shelves are data-only. */
 var BOOKS=[];
 BOOKS.push({"isbn":"9781804578377","kind":"codex","game":"warhammer-40000","title":"Codex: Orks","faction":"Orks","edition":"11th Edition","cover":"https://images.isbndb.com/covers/13798073482830.jpg"});

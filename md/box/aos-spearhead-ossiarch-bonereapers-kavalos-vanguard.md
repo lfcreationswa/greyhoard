@@ -47,6 +47,6 @@ GREAT VALUE: 48.0% under buying the contents separately ($132.60 against $255.00
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026, no GBP price published. Not used in USD value math. |
 | Walmart | $132.60 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/19700263967) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GNNBQQ8K?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GNNBQQ8K?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

@@ -51,6 +51,6 @@ GREAT VALUE: 8.37 points per dollar at $100.30, 15% under MSRP. Numbers this str
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) ; no GBP figure published as verified |
 | Walmart | $100.30 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 12, 2026. Walmart connector ZIP 98446 Dec 12, 2026: exact listing $100.30, War Battle Games (third-party/marketplace), in stock [Listing](https://www.walmart.com/ip/8656655005) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D9W5192H?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D9W5192H?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

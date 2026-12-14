@@ -46,6 +46,6 @@ GREAT VALUE: 3.87 points per dollar at $61.99, 13.9% under MSRP. Numbers this st
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) ; no GBP figure published as verified |
 | Walmart | $72.00 | In stock (Walmart Marketplace Seller): Blick Art Materials, Walmart Marketplace listing checked Dec 12, 2026. Walmart connector ZIP 98446 Dec 12, 2026: exact listing $72.00, Blick Art Materials (third-party/marketplace), in stock, above $69 MSRP, excluded from best by price [Listing](https://www.walmart.com/ip/21047307238) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D9W4GDXD?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D9W4GDXD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

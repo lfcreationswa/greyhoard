@@ -48,6 +48,6 @@ GREAT VALUE: 18.09 points per dollar at $110.00, 18.5% under MSRP. Numbers this 
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $110.00 | In stock, YOUNGEVER Wal (Walmart Marketplace Seller), ZIP 98446, checked Dec 12, 2026; exact Pyre and Flood listing, details-verified. Flag: search also surfaced a second marketplace offer at $114.75 from a different seller, so seller pricing varies and may not hold [Listing](https://www.walmart.com/ip/5584206643) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CZP6SW63?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CZP6SW63?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

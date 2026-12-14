@@ -62,6 +62,6 @@ GREAT VALUE: 5.88 points per dollar at $250.75, 15% under MSRP. Numbers this str
 | Element Games (UK) | £166.50 | In stock (10+ at check), UK price in GBP (RRP £185.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/warhammer-40000-armageddon/warhammer-40000-armageddon-english-) |
 | Walmart | $250.75 | In stock (Walmart Marketplace Seller): Toynado Alley, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/20418110738) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H3HSYVBD?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H3HSYVBD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

@@ -50,6 +50,6 @@ GREAT VALUE: 3.50 points per dollar at $178.50, 15% under MSRP, and 47.5% under 
 | Element Games (UK) | £106.25 | In stock (7 at check), UK price in GBP (RRP £125.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/season-christmasbargains/army-boxes/blood-angels-battleforce-angelus-assault-force) |
 | Walmart | $178.50 | In stock (Walmart Marketplace Seller): Sportsamerica Sports Cards, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/21407524704) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR2Y2TL3?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR2Y2TL3?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

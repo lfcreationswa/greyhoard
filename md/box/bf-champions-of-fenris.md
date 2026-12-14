@@ -48,6 +48,6 @@ GREAT VALUE: 3.88 points per dollar at $216.75, 15% under MSRP, and 36.3% under 
 | Element Games (UK) | £136.00 | In stock (5 at check), UK price in GBP (RRP £160.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/games-workshop/warhammer-40k/space-wolves/space-wolves-battleforce-champions-of-fenris) |
 | Walmart | $216.75 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/21407524792) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR3H8ZKD?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR3H8ZKD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

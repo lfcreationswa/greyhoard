@@ -46,6 +46,6 @@ GREAT VALUE: 4.58 points per dollar at $82.88, 15% under MSRP. Numbers this stro
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified Not used in USD value math. |
 | Walmart | $82.88 | In stock Dec 12, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 12, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/19641414464) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GL4C9NNS?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GL4C9NNS?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

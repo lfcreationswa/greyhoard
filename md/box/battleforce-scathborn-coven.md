@@ -49,6 +49,6 @@ GREAT VALUE: 5.58 points per dollar at $216.75, 13.3% under MSRP, and 39.4% unde
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
 | Walmart | $216.75 | In stock Dec 12, 2026 (Walmart Marketplace Seller) Sportsamerica Sports Cards, checked Dec 12, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/19998559393) |
 
-Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GTN4PS7J?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GTN4PS7J?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections
