@@ -39,12 +39,12 @@ function bindGuides(){
  function showPanel(name){document.querySelectorAll("[data-bpanel]").forEach(function(p){p.classList.toggle("on",p.getAttribute("data-bpanel")===name)});document.querySelectorAll("[data-btab]").forEach(function(t){t.setAttribute("aria-pressed",t.getAttribute("data-btab")===name?"true":"false")});var bc=$("#bk-count");if(bc)bc.textContent="";}
  document.querySelectorAll("[data-btab]").forEach(function(t){t.addEventListener("click",function(){bookTab=t.getAttribute("data-btab");var q=$("#bk-q");if(q)q.value="";showPanel(bookTab)})});
  document.querySelectorAll("[data-sfilter]").forEach(function(c){c.addEventListener("click",function(){seriesGame=c.getAttribute("data-sfilter");document.querySelectorAll("[data-sfilter]").forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-sfilter")===seriesGame?"true":"false")});var cards=document.querySelectorAll(".seriescard"),visible=0;cards.forEach(function(card){var show=seriesGame==="all"||card.getAttribute("data-game")===seriesGame;card.hidden=!show;if(show)visible++});var sc=$("#series-count");if(sc)sc.textContent="Showing "+visible+" of "+cards.length+" series"})});
- var q=$("#bk-q");if(q)q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();if(!v){showPanel(bookTab);return}
+ var q=$("#bk-q");if(q)q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();if(!v){clearTimeout(ghSearchTimer);showPanel(bookTab);return}
   var btoks=ghParseQuery(v).tokens;var hits=BOOKS.filter(function(bk){var words=ghWords(bk.title+" "+bk.faction+" "+(bk.series||"")+" "+(bk.author||"")+" "+bk.gameName+" "+(bk.edition||"")+" "+(bk.collection||"")+" "+(bk.asin||"")+" "+(bk.narrator||""));return btoks.every(function(t){return ghTokenIn(t,words)>0})});
   if(bookTab==="series"&&seriesGame!=="all")hits=hits.filter(function(bk){return bk.game===seriesGame});
   var res=$("#bk-results");if(res){res.innerHTML=hits.length?bookShelvesByGame(hits.filter(function(bk){return bk.kind==="codex"}),"codex")+bookShelvesByGame(hits.filter(function(bk){return bk.kind==="novel"}),"novel")+(hits.some(function(bk){return bk.kind==="drama"})?bookShelf("Audio Dramas","Full-cast audio dramas, audio only, no print version",hits.filter(function(bk){return bk.kind==="drama"})):""):'<p class="sub" style="margin:6px 0 2px">No books match “'+ghEsc(q.value.trim())+'”, try a faction name like Orks or Necrons.</p>'}
   var bc=$("#bk-count");if(bc)bc.textContent=hits.length?hits.length+" book"+(hits.length===1?"":"s")+" match “"+q.value.trim()+"”":"No books match “"+q.value.trim()+"”";
-  document.querySelectorAll("[data-bpanel]").forEach(function(p){p.classList.toggle("on",p.getAttribute("data-bpanel")==="search")});document.querySelectorAll("[data-btab]").forEach(function(t){t.setAttribute("aria-pressed","false")})});
+  ghQueueSearch(q.value.trim(),hits.length,"none","books",900);document.querySelectorAll("[data-bpanel]").forEach(function(p){p.classList.toggle("on",p.getAttribute("data-bpanel")==="search")});document.querySelectorAll("[data-btab]").forEach(function(t){t.setAttribute("aria-pressed","false")})});
 }
 /* Verdict bands (adopted Dec 10, 2026 — see Methodology). Priority: no tracked price = NOT SCORED;
    over MSRP = automatic POOR; then points-per-dollar bands; then separate-kit saving; then MSRP discount.
@@ -188,6 +188,44 @@ function ghZeroHTML(){
   +["Combat Patrol","Spearhead","Battleforce","Space Marines","Necrons","Terminator"].map(function(x){return '<button type="button" data-q="'+x+'">'+x+'</button>'}).join("")
   +'</div></div>';
  return html}
+/* Search-term tracking (Luke Dec 14, 2026): GA4 custom event site_search.
+   Params: search_term (trimmed, capped 100 chars, email/long-digit terms
+   skipped so no PII beyond the term itself), result_count, clicked
+   ("none" for the search itself, "autocomplete" / "result" for clicks),
+   zero_result, search_source (hero/browse/quick_chip/popular_search/
+   did_you_mean/books/url). Typing is debounced 900ms and consecutive
+   duplicates are suppressed, so one settled search = one event. Count
+   searches as clicked="none" plus clicked="autocomplete" picks that set
+   the query; clicked="result" rows are clicks on an already-counted search.
+   Note: ?q= in the URL also matches GA4 enhanced-measurement site search
+   (view_search_results) if that toggle is on; the two must not be summed. */
+var ghLastSearch=null,ghSearchTimer=null,ghPendingSearch=null,ghLastTrackedKey="",ghQueuedSearch=null;
+function ghCleanTerm(t){t=String(t||"").replace(/\s+/g," ").trim().slice(0,100);
+ if(t.indexOf("@")>-1||/\d{7,}/.test(t.replace(/[\s()\-]/g,"")))return "";return t}
+function ghTrackSearch(term,count,clicked,source){
+ term=ghCleanTerm(term);if(!term||typeof window==="undefined"||typeof window.gtag!=="function")return;clearTimeout(ghSearchTimer);ghQueuedSearch=null;
+ count=Math.max(0,Math.round(+count||0));clicked=clicked||"none";source=source||"browse";
+ var key=term.toLowerCase()+"|"+count+"|"+clicked+"|"+source;
+ if(clicked==="none"&&key===ghLastTrackedKey)return;ghLastTrackedKey=key;
+ try{window.gtag("event","site_search",{search_term:term,result_count:count,clicked:clicked,zero_result:count===0,search_source:source})}catch(e){}}
+function ghQueueSearch(term,count,clicked,source,delay){
+ clearTimeout(ghSearchTimer);ghQueuedSearch={term:term,count:count,clicked:clicked,source:source};
+ ghSearchTimer=setTimeout(function(){ghQueuedSearch=null;ghTrackSearch(term,count,clicked,source)},delay==null?900:delay)}
+function ghFlushSearch(){if(!ghQueuedSearch)return;var q=ghQueuedSearch;ghQueuedSearch=null;
+ clearTimeout(ghSearchTimer);ghTrackSearch(q.term,q.count,q.clicked,q.source)}
+function ghMaybeTrackSearch(term,count){
+ term=ghCleanTerm(term);
+ if(!term){ghLastSearch=null;ghPendingSearch=null;clearTimeout(ghSearchTimer);ghQueuedSearch=null;return}
+ var pending=ghPendingSearch;ghPendingSearch=null;
+ var changed=!ghLastSearch||ghLastSearch.term.toLowerCase()!==term.toLowerCase();
+ var fromUrl=!ghLastSearch&&typeof location!=="undefined"&&/[?&]q=/.test(location.search||"");
+ var source=pending?pending.source:(fromUrl?"url":(ghLastSearch&&!changed?ghLastSearch.source:"browse"));
+ ghLastSearch={term:term,count:count,source:source};
+ if(pending)ghQueueSearch(term,count,pending.clicked,source,0);
+ else if(fromUrl)ghQueueSearch(term,count,"none",source,0);
+ else if(changed)ghQueueSearch(term,count,"none",source,900)}
+function ghCountForTerm(term){var old=state.q;state.q=term;var n=0;
+ try{n=filtered().length}catch(e){n=0}state.q=old;return n}
 var GH_AC=null;
 function ghAcIndex(){
  if(GH_AC)return GH_AC;var idx=[];
@@ -231,7 +269,7 @@ function ghBindAutocomplete(input,pick){
   list.querySelectorAll(".ac-item").forEach(function(el){
    el.addEventListener("mousedown",function(e){e.preventDefault();choose(+el.getAttribute("data-i"))});
    el.addEventListener("touchend",function(e){e.preventDefault();choose(+el.getAttribute("data-i"))},{passive:false})})}
- function choose(i){var it=items[i];close();if(it)pick(it)}
+ function choose(i){var it=items[i],typed=input.value;close();if(it)pick(it,typed)}
  function setActive(i){active=i;list.querySelectorAll(".ac-item").forEach(function(el,j){el.setAttribute("aria-selected",j===active?"true":"false")});
   if(active>=0)input.setAttribute("aria-activedescendant",list.id+"-"+active);else input.removeAttribute("aria-activedescendant")}
  input.addEventListener("input",render);

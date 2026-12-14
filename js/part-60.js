@@ -22,8 +22,8 @@ function updateResults(){
  var list=filtered(),parsed=ghParseQuery(state.q),searching=!!(parsed.tokens.length||parsed.intent);
  var c=$("#count");if(c)c.textContent=list.length+" box"+(list.length===1?"":"es")+(searching?" matching, best matches first":" decoded, grouped by game");
  var bn=$("#searchbanner");if(bn)bn.innerHTML=ghSearchBannerHTML();
- $("#results").innerHTML=searching?renderCards(list):renderGrouped(list,state.view);
- document.querySelectorAll("#results .quick button[data-q]").forEach(function(btn){btn.onclick=function(){state.q=btn.getAttribute("data-q");var fq=$("#f-q");if(fq)fq.value=state.q;ghSyncQ();updateResults()}});
+ $("#results").innerHTML=searching?renderCards(list):renderGrouped(list,state.view);ghMaybeTrackSearch(searching?state.q:"",list.length);
+ document.querySelectorAll("#results .quick button[data-q]").forEach(function(btn){btn.onclick=function(){state.q=btn.getAttribute("data-q");var fq=$("#f-q");if(fq)fq.value=state.q;ghPendingSearch={source:"popular_search",clicked:"none"};ghSyncQ();updateResults()}});
  var vc=$("#v-card"),vt=$("#v-table");if(vc)vc.setAttribute("aria-pressed",state.view==="card"?"true":"false");if(vt)vt.setAttribute("aria-pressed",state.view==="table"?"true":"false");updateFilterToggle()}
 var ghSyncTimer=null;
 function ghSyncQ(){
@@ -33,9 +33,9 @@ function ghSyncQ(){
 function bindBrowse(){var map={"f-q":["q","input"],"f-game":["game","change"],"f-faction":["faction","change"],"f-type":["type","change"],"f-verdict":["verdict","change"],"f-status":["status","change"],"f-year":["year","change"],"f-sort":["sort","change"],"f-retail":["retail","change"]};
  Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)el.addEventListener(map[id][1],function(){state[map[id][0]]=el.value;if(id==="f-q")ghSyncQ();updateResults()})});
  var fq=document.getElementById("f-q");
- if(fq)ghBindAutocomplete(fq,function(it){
-  if(it.href){ghNav(it.href);return}
-  state.q=it.q||it.label;fq.value=state.q;ghSyncQ();updateResults()});
+ if(fq)ghBindAutocomplete(fq,function(it,typed){
+  if(it.href){ghTrackSearch(typed,ghCountForTerm(typed),"autocomplete","browse");ghNav(it.href);return}
+  state.q=it.q||it.label;fq.value=state.q;ghPendingSearch={source:"browse",clicked:"autocomplete"};ghSyncQ();updateResults()});
  var p=$("#f-price");if(p)p.addEventListener("input",function(){state.maxPrice=+p.value;$("#f-price-lbl").textContent="$"+p.value;updateResults()});
  var m=$("#f-models");if(m)m.addEventListener("change",function(){state.minModels=+m.value;updateResults()});
  $("#v-card").onclick=function(){state.view="card";updateResults()};$("#v-table").onclick=function(){state.view="table";updateResults()};
