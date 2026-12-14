@@ -2,7 +2,7 @@
 
 The Laughing God's players. A Solitaire, a Troupe and three jetbike hulls, the fastest, frailest patrol in the catalogue, and the most characterful. Eleven models, no margin for error, endless style.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/harlequins
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/harlequins
 
 1 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

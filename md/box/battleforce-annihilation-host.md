@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Age of Sigmar · Battleforce · 2026 · Current
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-annihilation-host
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-annihilation-host
 
 ## Verdict: GREAT VALUE
 

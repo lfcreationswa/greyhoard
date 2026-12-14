@@ -2,7 +2,7 @@
 
 Lumineth Realm-lords · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-lumineth-hurakan
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-lumineth-hurakan
 
 ## Verdict: GREAT VALUE
 
@@ -42,9 +42,9 @@ GREAT VALUE: 47.8% under buying the contents separately ($128.95 against $247.00
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/spearhead-hurakan-vanguard-2026) |
-| Miniature Market | $132.99 | In stock, product page checked Dec 12, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Lumineth-Realmlords-Spearhead-Hurakan-Vanguard/GW-70-874-2026) |
-| Noble Knight Games | $128.95 | New, in stock (10 at check), product page checked Dec 12, 2026. This is the best price used for the value math. [Listing](https://www.nobleknight.com/P/2148411025/Hurakan-Vanguard---Avant-Garde-Hurakaine) |
-| Element Games (UK) | £80.75 | Stock on the way, dispatch due Dec 18, 2026; UK price in GBP, checked Dec 12, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/forces-of-order-/spearhead-lumineth-realm-lords-hurakan-vanguard) |
+| Miniature Market | $132.99 | In stock, product page checked Dec 14, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Lumineth-Realmlords-Spearhead-Hurakan-Vanguard/GW-70-874-2026) |
+| Noble Knight Games | $128.95 | New, in stock (10 at check), product page checked Dec 14, 2026. This is the best price used for the value math. [Listing](https://www.nobleknight.com/P/2148411025/Hurakan-Vanguard---Avant-Garde-Hurakaine) |
+| Element Games (UK) | £80.75 | Stock on the way, dispatch due Dec 18, 2026; UK price in GBP, checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/forces-of-order-/spearhead-lumineth-realm-lords-hurakan-vanguard) |
 | Walmart | $132.60 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/19622215178) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GL3BLZ86?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

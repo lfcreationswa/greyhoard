@@ -2,7 +2,7 @@
 
 Bird-headed Tzaangors on flying Discs, led by a Shaman of the Changer of Ways. Fast and magic-heavy, the Tzaangor Warflock is judged on cost per model, because Spearhead has no points.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/disciples-of-tzeentch
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/disciples-of-tzeentch
 
 8 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 2 with a tracked best price.
 

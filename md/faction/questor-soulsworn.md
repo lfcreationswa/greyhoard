@@ -2,7 +2,7 @@
 
 The Questor Soulsworn, six Stormcast hero fighters, a Warcry warband built entirely of heroes. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/questor-soulsworn
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/questor-soulsworn
 
 2 decoded boxes across Warcry. 0 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 The College of Fire team from Dungeon Bowl, Ogre Blocker and Runt Punter, Gnoblars and Dwarfs, facing the College of Shadows in the dungeons under the Old World. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/college-of-fire
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/college-of-fire
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

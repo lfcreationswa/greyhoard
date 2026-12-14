@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Battle Group · 2025 · Current
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-combined-arms-battle-group
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-combined-arms-battle-group
 
 ## Verdict: GREAT VALUE
 

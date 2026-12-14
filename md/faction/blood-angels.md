@@ -2,7 +2,7 @@
 
 Sons of Sanguinius, the Blood Angels are fast, melee-leaning Marines built around jump-pack infantry and Sanguinary Guard. Six boxes are catalogued, including two Combat Patrols, two Battleforces, a Start Collecting set and an Army Box. Elite jump units carry high points per model, which flatters points per dollar. The question is cohesion: a box that mixes assault units with static fire support may split your game plan.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blood-angels
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blood-angels
 
 6 decoded boxes across Warhammer 40,000. 2 with a tracked best price.
 

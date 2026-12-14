@@ -2,7 +2,7 @@
 
 Ulthuan's glittering hosts, Spearmen, Archers, Sea Guard and chariots of Tiranoc and Chrace. Battalion and Battle March boxes are judged on true army points where a verified price exists, and on cost per model otherwise.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/high-elf-realms
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/high-elf-realms
 
 2 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 

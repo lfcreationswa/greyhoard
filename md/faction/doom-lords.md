@@ -2,7 +2,7 @@
 
 The Doom Lords Chaos Chosen team, four Chaos Blockers screened by eight Beastmen, a bash-first roster with no dedicated ball-handler. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/doom-lords
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/doom-lords
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

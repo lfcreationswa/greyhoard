@@ -2,7 +2,7 @@
 
 Swamp-dwelling orruks who win by cunning, poison and ambush rather than a straight scrap. Their Spearhead mixes artillery, crossbows and Gutrippaz, judged on cost per model, because Spearhead has no points.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kruleboyz
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kruleboyz
 
 5 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 1 with a tracked best price.
 

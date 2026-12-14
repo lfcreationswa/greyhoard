@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-indomitus-task-force
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-indomitus-task-force
 
 ## Verdict: GREAT VALUE
 
@@ -46,9 +46,9 @@ GREAT VALUE: 3.50 points per dollar at $216.99, 14.9% under MSRP, and 42.9% unde
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $255.00 | US MSRP baseline, no affiliate program (MSRP via Miniature Market retail line) [Listing](https://www.warhammer.com/en-US/shop/space-marines-indomitus-task-force-2026) |
-| Miniature Market | $216.99 | No out-of-stock flag right now, price used for the value math. Checked Dec 12, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Space-Marines-Battleforce-Indomitus-Task-Force-New-Arrival/GW-48-105-2026) |
+| Miniature Market | $216.99 | No out-of-stock flag right now, price used for the value math. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Space-Marines-Battleforce-Indomitus-Task-Force-New-Arrival/GW-48-105-2026) |
 | Noble Knight Games | - | Not listed right now |
-| Element Games (UK) | £136.00 | RRP £160.00, 10+ in stock, UK price in GBP, not used in USD value math. Checked Dec 12, 2026. [Listing](https://elementgames.co.uk/wargames-and-miniatures/sci-fi-miniatures-games/warhammer-40k/space-marines/space-marines-battleforce-indomitus-task-force) |
+| Element Games (UK) | £136.00 | In stock (10+ at check), UK price in GBP (RRP £160.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/wargames-and-miniatures/sci-fi-miniatures-games/warhammer-40k/space-marines/space-marines-battleforce-indomitus-task-force) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR39Y5JK?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

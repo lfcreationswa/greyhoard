@@ -2,7 +2,7 @@
 
 The Spire Tyrants, mixed-race Chaos gladiators of the Varanspire fighting pits, a Warcry warband released in 2020. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/spire-tyrants
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/spire-tyrants
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

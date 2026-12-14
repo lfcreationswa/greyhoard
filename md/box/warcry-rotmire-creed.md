@@ -2,7 +2,7 @@
 
 Rotmire Creed · Warcry · Warband Box · 2022 · Discontinued
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-rotmire-creed
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-rotmire-creed
 
 ## Verdict: GREAT VALUE
 

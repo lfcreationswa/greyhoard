@@ -2,7 +2,7 @@
 
 The Askurgan Trueblades, Soulblight vampire monks seeking mastery over the curse, a Warcry warband that doubles as a Soulblight Gravelords unit in Age of Sigmar. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/askurgan-trueblades
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/askurgan-trueblades
 
 2 decoded boxes across Warcry. 1 with a tracked best price.
 

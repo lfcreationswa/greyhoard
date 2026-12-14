@@ -2,7 +2,7 @@
 
 The Naggaroth Nightmares Dark Elf team, Linemen, Blitzers, Runners and both Witch Elves, exactly a rookie draft of players in the box. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/naggaroth-nightmares
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/naggaroth-nightmares
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

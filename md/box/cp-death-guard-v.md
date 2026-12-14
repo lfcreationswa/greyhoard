@@ -2,7 +2,7 @@
 
 Death Guard · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-death-guard-v
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-death-guard-v
 
 ## Verdict: GREAT VALUE
 
@@ -45,9 +45,9 @@ GREAT VALUE: 3.44 points per dollar at $150.99, 14.7% under MSRP, and 33.7% unde
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-death-guard-2025) |
-| Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not a live in-stock price. Checked Dec 12, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-death-guard-gw-73-422.html) |
+| Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not a live in-stock price. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-death-guard-gw-73-422.html) |
 | Noble Knight Games | - | Listing ambiguous (new/used split unverified), not used as a price |
-| Element Games (UK) | £92.65 | In stock, UK price in GBP (RRP £109.00), checked Dec 12, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-death-guard) |
+| Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-death-guard) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F5X9MJ5B?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -2,7 +2,7 @@
 
 Sylvaneth · Warhammer Age of Sigmar · Battleforce · 2026 · Discontinued
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-strongroot-grove
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-strongroot-grove
 
 ## Verdict: GREAT VALUE
 

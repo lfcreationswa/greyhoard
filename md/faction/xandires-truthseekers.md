@@ -2,7 +2,7 @@
 
 Xandire's Truthseekers, a Stormcast Eternals Bladeborn warband from Warhammer Underworlds, reissued push-fit in Crypt of Blood for Warcry. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/xandires-truthseekers
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/xandires-truthseekers
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

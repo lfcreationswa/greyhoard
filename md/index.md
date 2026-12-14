@@ -1,6 +1,6 @@
 # GreyHoard
 
-LOOK INSIDE. KNOW THE VALUE. GreyHoard decodes what is inside 816 Warhammer boxed sets across 171 factions and 13 games, with 879 books and guides indexed. Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/
+LOOK INSIDE. KNOW THE VALUE. GreyHoard decodes what is inside 816 Warhammer boxed sets across 171 factions and 13 games, with 879 books and guides indexed. Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/
 
 GreyHoard is independent and unofficial, not affiliated with or endorsed by Games Workshop. It is a lookup, not a store. Markdown versions of head pages live at /index.md, /faction/<faction-id>.md for every faction, and /box/<box-id>.md for the top 50 boxes.
 

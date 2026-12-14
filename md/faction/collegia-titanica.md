@@ -2,7 +2,7 @@
 
 The Titan Legions of the Age of Darkness at epic scale, Warlord, Reaver and Warhound god-machines that anchor a maniple but cannot hold objectives alone. Legions Imperialis points are their own system and are never mixed into 40K or Horus Heresy rankings.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/collegia-titanica
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/collegia-titanica
 
 4 decoded boxes across Adeptus Titanicus, Legions Imperialis. 0 with a tracked best price.
 

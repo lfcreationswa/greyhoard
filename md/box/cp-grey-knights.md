@@ -2,7 +2,7 @@
 
 Grey Knights · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-grey-knights
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-grey-knights
 
 ## Verdict: GREAT VALUE
 
@@ -44,9 +44,9 @@ GREAT VALUE: 4.64 points per dollar at $144.51, 18.4% under MSRP, and 5.0% under
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-grey-knights-2025) |
-| Miniature Market | $150.99 | In stock, product page checked Dec 12, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-grey-knights-gw-73-572.html) |
-| Noble Knight Games | $151.95 | Listed “Out of Print”, out of stock, last stocked Jun 8, 2026, not a live price. Checked Dec 12, 2026. [Listing](https://www.nobleknight.com/P/2148348170/Combat-Patrol---Grey-Knights) |
-| Element Games (UK) | £92.65 | In stock, UK price in GBP (RRP £109.00), checked Dec 12, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/wargames-and-miniatures/sci-fi-miniatures-games/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-grey-knights) |
+| Miniature Market | $150.99 | In stock, product page checked Dec 14, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-grey-knights-gw-73-572.html) |
+| Noble Knight Games | $151.95 | Listed “Out of Print”, out of stock, last stocked Jun 8, 2026, not a live price. Checked Dec 14, 2026. [Listing](https://www.nobleknight.com/P/2148348170/Combat-Patrol---Grey-Knights) |
+| Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/wargames-and-miniatures/sci-fi-miniatures-games/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-grey-knights) |
 | Walmart | $144.51 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 12, 2026 [Listing](https://www.walmart.com/ip/17479352816) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FJ915PXJ?tag=lookupabook-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

@@ -2,7 +2,7 @@
 
 The Spyre Hunters of Necromunda, aristocratic hunting parties in powered warsuits, descending from the spire to hunt in the underhive. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/spyre-hunters
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/spyre-hunters
 
 2 decoded boxes across Necromunda. 2 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Swarms reward bulk buying. Tyranids range from gaunt hordes to monster-heavy lists, and fifteen boxes are catalogued across Warhammer 40,000 and Kill Team, including five Battleforces and three Combat Patrols. Cost per model is the headline metric for the swarm end, while monster boxes need points per dollar. Big boxes usually beat small kits here, but only when the contents match your chosen hive fleet style.
 
-Data as of December 13, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tyranids
+Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tyranids
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 
