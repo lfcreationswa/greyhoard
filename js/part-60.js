@@ -1,7 +1,7 @@
 
 function updateFilterToggle(){var n=activeFilterCount(),c=$("#f-count"),t=$("#f-toggle");if(c){c.textContent=n;c.hidden=!n}if(t)t.setAttribute("aria-label","Filters"+(n?", "+n+" active":""))}
 function browseHTML(title,subtitle,extra,crumb){return '<section class="wrap">'+ghCrumbHTML(crumb||[["Home","/"],["Browse Boxes",null]])+'<h1 class="sec">'+title+'</h1><p class="sub">'+subtitle+'</p>'+(extra||"")+'<div class="filters" id="filters">'
- +'<label class="f-search">Search<input id="f-q" type="search" placeholder="Box, unit, or faction" value="'+state.q+'"></label>'
+ +'<label class="f-search">Search<span class="ac-wrap"><input id="f-q" type="search" autocomplete="off" placeholder="Box, unit, faction, CP, Tau, cheap..." value="'+ghAttr(state.q)+'"></span></label>'
  +'<button type="button" class="filtertoggle" id="f-toggle" aria-expanded="false" aria-controls="filters" aria-label="Filters'+(activeFilterCount()?', '+activeFilterCount()+' active':'')+'">Filters<span class="fcount" id="f-count"'+(activeFilterCount()?'':' hidden')+'>'+activeFilterCount()+'</span><span class="fchev" aria-hidden="true">▾</span></button>'
  +'<label class="f-field">Game<select id="f-game"><option value="all">All games</option>'+GAMES.map(function(g){return '<option value="'+g.id+'"'+(state.game===g.id?' selected':'')+'>'+g.name+'</option>'}).join("")+'</select></label>'
  +'<label class="f-field">Faction<select id="f-faction"><option value="all">All factions</option>'+FACTIONS.map(function(f){return '<option value="'+f.id+'"'+(state.faction===f.id?' selected':'')+'>'+f.name+'</option>'}).join("")+'</select></label>'
@@ -13,15 +13,34 @@ function browseHTML(title,subtitle,extra,crumb){return '<section class="wrap">'+
  +'<label class="f-field">Status<select id="f-status"><option value="all"'+(state.status==="all"?' selected':'')+'>Current + discontinued</option><option'+(state.status==="Current"?' selected':'')+'>Current</option><option'+(state.status==="Pre-order"?' selected':'')+'>Pre-order</option><option'+(state.status==="Discontinued"?' selected':'')+'>Discontinued</option></select></label>'
  +'<label class="f-field">Sort by<select id="f-sort"><option value="ppd"'+(state.sort==="ppd"?' selected':'')+'>Best points per dollar</option><option value="cpm"'+(state.sort==="cpm"?' selected':'')+'>Lowest cost per model</option><option value="disc"'+(state.sort==="disc"?' selected':'')+'>Biggest discount</option><option value="newest"'+(state.sort==="newest"?' selected':'')+'>Newest releases</option><option value="updated"'+(state.sort==="updated"?' selected':'')+'>Recently updated</option></select></label>'
  +'<label class="f-field">Retailer availability<select id="f-retail"><option value="all">Any retailer</option>'+["Miniature Market","Noble Knight Games","Element Games","Walmart"].map(function(rn){return '<option'+(state.retail===rn?' selected':'')+'>'+rn+'</option>'}).join("")+'</select></label>'
- +'<span id="count" class="meta countrow" role="status" aria-live="polite"></span></div><div class="toolbar"><div class="seg" role="group" aria-label="View"><button type="button" class="btn ghost" id="v-card" aria-pressed="'+(state.view==="card"?"true":"false")+'">▦ Cards</button><button type="button" class="btn ghost" id="v-table" aria-pressed="'+(state.view==="table"?"true":"false")+'">☰ Table</button></div><span class="sp"></span><button type="button" class="btn ghost" id="v-clear">Reset</button></div><div id="results"></div></section>'}
-function updateResults(){var list=filtered();var c=$("#count");if(c)c.textContent=list.length+" box"+(list.length===1?"":"es")+" decoded, grouped by game";$("#results").innerHTML=renderGrouped(list,state.view);var vc=$("#v-card"),vt=$("#v-table");if(vc)vc.setAttribute("aria-pressed",state.view==="card"?"true":"false");if(vt)vt.setAttribute("aria-pressed",state.view==="table"?"true":"false");updateFilterToggle()}
+ +'<span id="count" class="meta countrow" role="status" aria-live="polite"></span></div><div class="toolbar"><div class="seg" role="group" aria-label="View"><button type="button" class="btn ghost" id="v-card" aria-pressed="'+(state.view==="card"?"true":"false")+'">▦ Cards</button><button type="button" class="btn ghost" id="v-table" aria-pressed="'+(state.view==="table"?"true":"false")+'">☰ Table</button></div><span class="sp"></span><button type="button" class="btn ghost" id="v-clear">Reset</button></div><div id="searchbanner"></div><div id="results"></div></section>'}
+function ghSearchBannerHTML(){
+ var parsed=ghParseQuery(state.q);if(!parsed.banner)return "";
+ return '<div class="searchbanner" role="status"><span>'+ghEsc(parsed.banner)+'</span>'
+  +(parsed.link?'<a href="'+parsed.link+'">'+ghEsc(parsed.linkText)+' &rarr;</a>':"")+'</div>'}
+function updateResults(){
+ var list=filtered(),parsed=ghParseQuery(state.q),searching=!!(parsed.tokens.length||parsed.intent);
+ var c=$("#count");if(c)c.textContent=list.length+" box"+(list.length===1?"":"es")+(searching?" matching, best matches first":" decoded, grouped by game");
+ var bn=$("#searchbanner");if(bn)bn.innerHTML=ghSearchBannerHTML();
+ $("#results").innerHTML=searching?renderCards(list):renderGrouped(list,state.view);
+ document.querySelectorAll("#results .quick button[data-q]").forEach(function(btn){btn.onclick=function(){state.q=btn.getAttribute("data-q");var fq=$("#f-q");if(fq)fq.value=state.q;ghSyncQ();updateResults()}});
+ var vc=$("#v-card"),vt=$("#v-table");if(vc)vc.setAttribute("aria-pressed",state.view==="card"?"true":"false");if(vt)vt.setAttribute("aria-pressed",state.view==="table"?"true":"false");updateFilterToggle()}
+var ghSyncTimer=null;
+function ghSyncQ(){
+ clearTimeout(ghSyncTimer);
+ ghSyncTimer=setTimeout(function(){
+  try{history.replaceState(null,"",location.pathname+(state.q?"?q="+encodeURIComponent(state.q):""))}catch(e){}},250)}
 function bindBrowse(){var map={"f-q":["q","input"],"f-game":["game","change"],"f-faction":["faction","change"],"f-type":["type","change"],"f-verdict":["verdict","change"],"f-status":["status","change"],"f-year":["year","change"],"f-sort":["sort","change"],"f-retail":["retail","change"]};
- Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)el.addEventListener(map[id][1],function(){state[map[id][0]]=el.value;updateResults()})});
+ Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)el.addEventListener(map[id][1],function(){state[map[id][0]]=el.value;if(id==="f-q")ghSyncQ();updateResults()})});
+ var fq=document.getElementById("f-q");
+ if(fq)ghBindAutocomplete(fq,function(it){
+  if(it.href){ghNav(it.href);return}
+  state.q=it.q||it.label;fq.value=state.q;ghSyncQ();updateResults()});
  var p=$("#f-price");if(p)p.addEventListener("input",function(){state.maxPrice=+p.value;$("#f-price-lbl").textContent="$"+p.value;updateResults()});
  var m=$("#f-models");if(m)m.addEventListener("change",function(){state.minModels=+m.value;updateResults()});
  $("#v-card").onclick=function(){state.view="card";updateResults()};$("#v-table").onclick=function(){state.view="table";updateResults()};
  var ex=$("#v-expand"),co=$("#v-collapse");if(ex)ex.onclick=function(){collapsedGames={};updateResults()};if(co)co.onclick=function(){GAMES.forEach(function(g){collapsedGames[g.id]=true});updateResults()};
- $("#v-clear").onclick=function(){state={q:"",game:"all",faction:"all",type:"all",verdict:"all",status:"all",maxPrice:500,minModels:0,year:"all",sort:"ppd",view:state.view,retail:"all"};collapsedGames={};route()};
+ $("#v-clear").onclick=function(){state={q:"",game:"all",faction:"all",type:"all",verdict:"all",status:"all",maxPrice:500,minModels:0,year:"all",sort:"ppd",view:state.view,retail:"all"};collapsedGames={};try{history.replaceState(null,"",location.pathname)}catch(e){}route()};
  var ft=$("#f-toggle");if(ft)ft.onclick=function(){var open=$("#filters").classList.toggle("open");ft.setAttribute("aria-expanded",open?"true":"false")};
  updateResults()}
 function notScoredHTML(b,similar){

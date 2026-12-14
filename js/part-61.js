@@ -134,8 +134,13 @@ else if(page==="about"){document.title="About | GreyHoard";app.innerHTML=simpleH
 var ghRouteCount=0;
 window.addEventListener("resize",function(){var tb=document.querySelector(".topbar");if(tb)document.documentElement.style.setProperty("--hh",tb.offsetHeight+"px")});
 function bindHome(){
- var form=$("#heroSearch");if(form)form.addEventListener("submit",function(e){e.preventDefault();state.q=$("#heroQ").value;ghNav("/browse")});
- document.querySelectorAll(".quick button").forEach(function(btn){btn.onclick=function(){state.q=btn.getAttribute("data-q");if(ghCurrent().page==="browse"){route()}else{ghNav("/browse")}}});
+ var form=$("#heroSearch");
+ if(form)form.addEventListener("submit",function(e){e.preventDefault();state.q=$("#heroQ").value.trim();ghNav("/browse"+(state.q?"?q="+encodeURIComponent(state.q):""))});
+ var hq=$("#heroQ");
+ if(hq)ghBindAutocomplete(hq,function(it){
+  if(it.href){ghNav(it.href);return}
+  state.q=it.q||it.label;ghNav("/browse?q="+encodeURIComponent(state.q))});
+ document.querySelectorAll(".quick button").forEach(function(btn){btn.onclick=function(){state.q=btn.getAttribute("data-q");ghNav("/browse?q="+encodeURIComponent(state.q))}});
  document.querySelectorAll("[data-faction]").forEach(function(el){el.onclick=function(){ghNav("/faction/"+el.getAttribute("data-faction"))}});
  document.querySelectorAll("[data-type]").forEach(function(el){el.onclick=function(){state.type=el.getAttribute("data-type");if(ghCurrent().page==="browse"){route()}else{ghNav("/browse")}}})}
 var ghLbLastFocus=null;

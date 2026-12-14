@@ -40,9 +40,9 @@ function bindGuides(){
  document.querySelectorAll("[data-btab]").forEach(function(t){t.addEventListener("click",function(){bookTab=t.getAttribute("data-btab");var q=$("#bk-q");if(q)q.value="";showPanel(bookTab)})});
  document.querySelectorAll("[data-sfilter]").forEach(function(c){c.addEventListener("click",function(){seriesGame=c.getAttribute("data-sfilter");document.querySelectorAll("[data-sfilter]").forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-sfilter")===seriesGame?"true":"false")});var cards=document.querySelectorAll(".seriescard"),visible=0;cards.forEach(function(card){var show=seriesGame==="all"||card.getAttribute("data-game")===seriesGame;card.hidden=!show;if(show)visible++});var sc=$("#series-count");if(sc)sc.textContent="Showing "+visible+" of "+cards.length+" series"})});
  var q=$("#bk-q");if(q)q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();if(!v){showPanel(bookTab);return}
-  var hits=BOOKS.filter(function(bk){return (bk.title+" "+bk.faction+" "+(bk.series||"")+" "+(bk.author||"")+" "+bk.gameName+" "+(bk.edition||"")+" "+(bk.collection||"")+" "+(bk.asin||"")+" "+(bk.narrator||"")).toLowerCase().indexOf(v)>-1});
+  var btoks=ghParseQuery(v).tokens;var hits=BOOKS.filter(function(bk){var words=ghWords(bk.title+" "+bk.faction+" "+(bk.series||"")+" "+(bk.author||"")+" "+bk.gameName+" "+(bk.edition||"")+" "+(bk.collection||"")+" "+(bk.asin||"")+" "+(bk.narrator||""));return btoks.every(function(t){return ghTokenIn(t,words)>0})});
   if(bookTab==="series"&&seriesGame!=="all")hits=hits.filter(function(bk){return bk.game===seriesGame});
-  var res=$("#bk-results");if(res){res.innerHTML=hits.length?bookShelvesByGame(hits.filter(function(bk){return bk.kind==="codex"}),"codex")+bookShelvesByGame(hits.filter(function(bk){return bk.kind==="novel"}),"novel")+(hits.some(function(bk){return bk.kind==="drama"})?bookShelf("Audio Dramas","Full-cast audio dramas, audio only, no print version",hits.filter(function(bk){return bk.kind==="drama"})):""):'<p class="sub" style="margin:6px 0 2px">No books match “'+q.value.trim()+'”, try a faction name like Orks or Necrons.</p>'}
+  var res=$("#bk-results");if(res){res.innerHTML=hits.length?bookShelvesByGame(hits.filter(function(bk){return bk.kind==="codex"}),"codex")+bookShelvesByGame(hits.filter(function(bk){return bk.kind==="novel"}),"novel")+(hits.some(function(bk){return bk.kind==="drama"})?bookShelf("Audio Dramas","Full-cast audio dramas, audio only, no print version",hits.filter(function(bk){return bk.kind==="drama"})):""):'<p class="sub" style="margin:6px 0 2px">No books match “'+ghEsc(q.value.trim())+'”, try a faction name like Orks or Necrons.</p>'}
   var bc=$("#bk-count");if(bc)bc.textContent=hits.length?hits.length+" book"+(hits.length===1?"":"s")+" match “"+q.value.trim()+"”":"No books match “"+q.value.trim()+"”";
   document.querySelectorAll("[data-bpanel]").forEach(function(p){p.classList.toggle("on",p.getAttribute("data-bpanel")==="search")});document.querySelectorAll("[data-btab]").forEach(function(t){t.setAttribute("aria-pressed","false")})});
 }
@@ -93,12 +93,188 @@ function ghImgError(img){try{var par=img.parentElement;if(par){par.classList.rem
 function stockStatus(r){if(r&&r[0]==="Amazon")return "\u2014";var tx=((r&&r[3])||"").toLowerCase();var pr=r?r[1]:"";if(pr==="\u2014"||pr==="-"||pr==="")return "\u2014";if(tx.indexOf("preorder")>-1||tx.indexOf("pre-order")>-1)return "Preorder";if(tx.indexOf("out of stock")>-1||tx.indexOf("sold out")>-1||tx.indexOf("unavailable")>-1)return "Out of stock";if(tx.indexOf("used cop")>-1||tx.indexOf("used only")>-1)return "\u2014";if(tx.indexOf("no out-of-stock flag")>-1)return "In stock";if(r[0]!=="Games Workshop"&&/(^|[^a-z])(in stock|in-stock|instock|in_stock)([^a-z]|$)/.test(tx)&&tx.indexOf("no in-stock")===-1&&tx.indexOf("not an in-stock")===-1&&tx.indexOf("not in stock")===-1)return "In stock";return "\u2014"}
 function card(b){var ppd=ppdVal(b),cpm=b.cpm==null?'—':money(b.cpm),disc=b.disc==null?'—':(b.disc<0?-b.disc:b.disc)+'%';var compact=b.models+' models'+(b.points!=null&&!b.kt&&!b.ptsNA?' · '+(isBB(b)?fmtNum(b.points)+' gp':fmtNum(b.points)+' pts'):'')+' · '+b.status+' · Updated '+String(b.updated).replace(/, \d{4}$/,'');return '<article class="bcard"><div class="art'+(b.img?' has-img':'')+'" style="'+artStyle(b)+'"'+(b.img?' tabindex="0" role="button" aria-haspopup="dialog" aria-label="Box art for '+ghAttr(b.name)+', click to enlarge" data-caption="'+ghAttr(b.name)+'"':'')+'>'+(b.img?'<img class="boximg" src="'+b.img.src+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="ghImgError(this)">':'')+'<span>'+b.year+' · '+b.type.toUpperCase()+'</span><span class="vchip '+b.cls+'" aria-hidden="true">'+b.score+'</span><b>'+b.factionName+'</b></div><div class="bbody"><div><h3><a href="/box/'+b.id+'">'+b.name+'</a></h3><div class="meta meta-full">'+b.gameName+' · '+b.factionName+' · '+b.type+' · '+b.status+(b.kind?' · '+b.kind:'')+(b.also?' · also '+b.also:'')+' · Updated '+b.updated+'</div><div class="meta-compact" aria-hidden="true">'+compact+'</div></div><div class="verdict '+b.cls+'">'+b.score+'</div><div class="metrics"><div class="m-extra"><b>'+b.models+'</b><span>MODELS</span></div><div class="m-extra'+(ptsVal(b)==='N/A'||ptsVal(b)==='—'?' na':'')+'"><b>'+ptsVal(b)+'</b><span>'+((b.kt||b.ptsNA)?'POINTS: N/A':isBB(b)?'GP (HIRING FEES)':'POINTS')+'</span></div><div'+(ppd==='N/A'?' class="na"':'')+'><b>'+ppd+'</b><span>'+(isBB(b)?'GP / $':'PTS / $')+'</span></div><div'+(cpm==='—'?' class="na"':'')+'><b>'+cpm+'</b><span>PER MODEL</span></div><div'+(disc==='—'?' class="na"':'')+'><b>'+disc+'</b><span>'+(b.disc==null?'VS MSRP':b.disc<0?'OVER MSRP':'OFF MSRP')+'</span></div><div class="m-extra'+(b.save==null?' na':'')+'"><b>'+(b.save==null?'—':money(b.save))+'</b><span>VS SEPARATE</span></div></div>'+'<div class="pricerow"><div class="price">'+(b.best==null&&b.msrp==null?'US MSRP unestablished <small>NO PRICE PUBLISHED</small>':b.best==null?money(b.msrp)+' <small>MSRP'+(b.status==="Pre-order"?' · PRE-ORDER':'')+'</small>':money(b.best)+' <small>'+(b.msrp==null?'US MSRP UNESTABLISHED':money(b.msrp)+' MSRP')+(b.status==="Pre-order"?' · PRE-ORDER':'')+'</small>')+'</div><a class="btn cardcta" href="/box/'+b.id+'" aria-label="Is it worth it? '+ghAttr(b.name)+'"><span class="cta-full">Is it worth it? →</span><span class="cta-short" aria-hidden="true">Worth it? →</span></a></div></div></article>'}
 function $(s){return document.querySelector(s)}
+/* Search overhaul Dec 14, 2026 (Luke approved, audit search-audit-2026-12-14.md):
+   normalize + tokenize + stem, aliases/abbreviations, relevance ranking,
+   intent shortcuts, did-you-mean, autocomplete, searchable type/status/year/verdict. */
+function ghEsc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function ghNorm(s){return String(s==null?"":s).toLowerCase().replace(/(\d),(\d)/g,"$1$2").replace(/[’‘`´]/g,"'").replace(/'/g,"").replace(/&/g," and ").replace(/[^a-z0-9$]+/g," ").replace(/\s+/g," ").trim()}
+function ghStem(t){if(t.length>4&&/(xes|ches|shes)$/.test(t))return t.slice(0,-2);if(t.length>3&&t.charAt(t.length-1)==="s"&&!/(ss|us|is)$/.test(t))return t.slice(0,-1);return t}
+var GH_ALIAS_PHRASE=[["sisters of battle","adepta sororitas"],["imperial guard","astra militarum"],["dark eldar","drukhari"],["golden boys","adeptus custodes"],["starter box","starter set"],["beginner box","starter set"],["deathguard","death guard"],["tau empire","tau"],["squats","leagues of votann"],["gray","grey"],["eldar","aeldari"],["nids","tyranids"]];
+var GH_ALIAS_TOKEN={cp:"combat patrol","40k":"warhammer 40000",aos:"age of sigmar",dg:"death guard",sm:"space marines",csm:"chaos space marines",ba:"blood angels",da:"dark angels",gk:"grey knights",admech:"adeptus mechanicus",gsc:"genestealer cults",tsons:"thousand sons",hh:"horus heresy",kt:"kill team",bb:"blood bowl",sob:"adepta sororitas",votann:"leagues of votann"};
+var GH_STOP={the:1,a:1,an:1,of:1,for:1,to:1,me:1,my:1,in:1,on:1,at:1};
+var ghParseCache={};
+function ghParseQuery(raw){
+ var key=String(raw==null?"":raw);if(ghParseCache[key])return ghParseCache[key];
+ var q=ghNorm(key),out={tokens:[],banner:"",link:"",linkText:"",maxPrice:null,type:null,verdict:null,retail:null,phrase:"",intent:false};
+ if(q){
+  var m=q.match(/\b(?:under|below|less than|max)\s*\$?\s*(\d{2,4})\b/);
+  if(m){out.maxPrice=+m[1];out.intent=true;out.banner="Showing boxes at $"+m[1]+" or under, best tracked price where one is tracked.";q=q.replace(m[0]," ")}
+  m=q.match(/\b(500|1000|1500|2000|3000)\s*(?:points?|pts?)\b/);
+  if(m){out.intent=true;out.banner="Building a "+m[1]+"-point army? These are ranked by points per dollar, the cheapest way to reach that total.";
+   if(m[1]==="2000"){out.link="/blog/cost-of-a-2000-point-space-marine-army";out.linkText="What a 2,000-point Space Marine army costs"}
+   q=q.replace(m[0]," ").replace(/\barmy\b/g," ")}
+  if(/\b(starter|beginner|new player|first army|gift)\b/.test(q)&&q.indexOf("starter set")<0){
+   out.intent=true;out.type="Starter Set";
+   out.banner="New to the hobby? Starter sets first, they are built to teach the game and start an army.";
+   out.link="/blog/new-player-start-here";out.linkText="New player? Start here";
+   q=q.replace(/\b(new player|first army|beginner|gift)\b/g," ")}
+  if(!/\b(great|good|fair|poor) value\b/.test(q)&&/\b(best value|worth it|best deals?|cheapest|cheap|best|value|deals?)\b/.test(q)){
+   out.intent=true;
+   if(!out.banner){out.banner="Ranked by value: points per dollar first, cross-checked on cost per model and separate-kit savings.";out.link="/best-value";out.linkText="See the full Best Value ranking"}
+   q=q.replace(/\b(best value|worth it|best deals?|cheapest|cheap|best|value|deals?)\b/g," ")}
+  var retailers=[["miniature market","Miniature Market"],["noble knight","Noble Knight Games"],["element games","Element Games"],["walmart","Walmart"]];
+  for(var ri=0;ri<retailers.length;ri++){if(q.indexOf(retailers[ri][0])>-1){out.retail=retailers[ri][1];out.intent=true;
+   out.banner="Showing boxes tracked in stock at "+retailers[ri][1]+".";q=q.replace(retailers[ri][0]," ");break}}
+  var vm2=q.match(/\b(great|good|fair|poor) value\b/);
+  if(vm2){out.verdict=vm2[1].toUpperCase()+" VALUE";out.intent=true;q=q.replace(vm2[0]," ")}
+  if(/\bnot scored\b/.test(q)){out.verdict="NOT SCORED";out.intent=true;q=q.replace(/\bnot scored\b/g," ")}
+  var qnorm=q.replace(/\s+/g," ").trim();
+  if(typeof TYPES!=="undefined"&&typeof GAMES!=="undefined"){
+   var isGame=GAMES.some(function(g){return ghNorm(g.name)===qnorm});
+   if(!isGame){var tm=TYPES.filter(function(t){return ghNorm(t)===qnorm})[0];if(tm&&qnorm.indexOf(" ")>-1)out.type=tm}}
+  q=" "+q.replace(/\s+/g," ").trim()+" ";
+  GH_ALIAS_PHRASE.forEach(function(pair){q=q.split(" "+pair[0]+" ").join(" "+pair[1]+" ")});
+  var seen={};
+  q.trim().split(" ").forEach(function(t){
+   if(!t||GH_STOP[t])return;
+   var exp=GH_ALIAS_TOKEN[t]?GH_ALIAS_TOKEN[t].split(" "):[t];
+   exp.forEach(function(e){var st=ghStem(e);if(st&&!seen[st]){seen[st]=1;out.tokens.push(st)}})});
+  out.phrase=out.tokens.join(" ");
+ }
+ ghParseCache[key]=out;return out}
+function ghWords(str){return ghNorm(str).split(" ").filter(Boolean)}
+function ghHay(b){
+ if(b._ghHay)return b._ghHay;
+ var stock=(b.retailers||[]).some(function(r){var st=stockStatus(r);return st==="In stock"||st==="Preorder"})?"in stock available":"";
+ var f={name:ghWords(b.name),faction:ghWords(b.factionName+" "+(b.also||"")),game:ghWords(b.gameName),type:ghWords(b.type),
+  contents:ghWords(b.contents.map(function(c){return c[0]}).join(" ")),
+  other:ghWords([b.status,b.year,b.score,stock,"box",String(b.id).replace(/-/g," ")].join(" "))};
+ f.all=f.name.concat(f.faction,f.game,f.type,f.contents,f.other);
+ f.nameStr=ghNorm(b.name);f.factionStr=ghNorm(b.factionName);f.gameStr=ghNorm(b.gameName);f.contentsStr=ghNorm(b.contents.map(function(c){return c[0]}).join(" "));f.unitWords=b.contents.map(function(c){return ghWords(c[0])});b._ghHay=f;return f}
+function ghTokenIn(t,words,minP){var best=0;for(var i=0;i<words.length;i++){var w=words[i];
+ if(w===t||ghStem(w)===t)return 2;
+ if(t.length>=(minP||3)&&w.indexOf(t)===0)best=1}return best}
+function ghMatchScore(b,parsed){
+ var h=ghHay(b),score=0;
+ if(parsed.phrase&&h.nameStr===parsed.phrase)score+=200;
+ else if(parsed.phrase&&h.nameStr.indexOf(parsed.phrase)>-1)score+=80;
+ if(parsed.phrase&&h.factionStr===parsed.phrase)score+=50;
+ if(parsed.phrase&&h.gameStr===parsed.phrase)score+=40;
+ if(parsed.phrase&&parsed.tokens.length>1&&h.contentsStr.indexOf(parsed.phrase)>-1)score+=45;
+ if(parsed.tokens.length>1&&h.unitWords.some(function(uw){return parsed.tokens.every(function(t){return ghTokenIn(t,uw)>0})}))score+=35;
+ var weights=[["name",10],["faction",8],["type",6],["game",5],["contents",3],["other",2]];
+ for(var i=0;i<parsed.tokens.length;i++){var t=parsed.tokens[i],hit=0;
+  for(var j=0;j<weights.length;j++){var m=ghTokenIn(t,h[weights[j][0]]);if(m)hit=Math.max(hit,weights[j][1]*(m===2?1:0.5))}
+  if(!hit)return -1;score+=hit}
+ return score}
+function ghLev(a,b){if(Math.abs(a.length-b.length)>2)return 99;var prev=[],i,j;
+ for(j=0;j<=b.length;j++)prev[j]=j;
+ for(i=1;i<=a.length;i++){var cur=[i];
+  for(j=1;j<=b.length;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a.charAt(i-1)===b.charAt(j-1)?0:1));
+  prev=cur}
+ return prev[b.length]}
+function ghSuggestions(parsed){
+ var vocab={},sug=[];
+ BOXES.forEach(function(b){ghHay(b).name.concat(ghHay(b).faction).forEach(function(w){vocab[w]=1})});
+ parsed.tokens.forEach(function(t){if(t.length<4)return;var best=null,bd=3;
+  Object.keys(vocab).forEach(function(w){if(w===t)return;var d=ghLev(t,w);if(d<bd){bd=d;best=w}});
+  if(best&&bd<=2)sug.push(parsed.tokens.map(function(x){return x===t?best:x}).join(" "))});
+ return sug.slice(0,3)}
+function ghZeroHTML(){
+ var parsed=ghParseQuery(state.q),sug=ghSuggestions(parsed);
+ var html='<div class="panel"><h3>No boxes match &ldquo;'+ghEsc(state.q)+'&rdquo;</h3>';
+ if(sug.length)html+='<p class="sub">Did you mean: '+sug.map(function(x){return '<a href="/browse?q='+encodeURIComponent(x)+'">'+ghEsc(x)+'</a>'}).join(" &middot; ")+'?</p>';
+ html+='<p class="sub">Loosen a filter, or try a faction or unit name. Popular searches:</p><div class="quick" style="justify-content:flex-start;margin-top:0">'
+  +["Combat Patrol","Spearhead","Battleforce","Space Marines","Necrons","Terminator"].map(function(x){return '<button type="button" data-q="'+x+'">'+x+'</button>'}).join("")
+  +'</div></div>';
+ return html}
+var GH_AC=null;
+function ghAcIndex(){
+ if(GH_AC)return GH_AC;var idx=[];
+ BOXES.forEach(function(b){idx.push({label:b.name,sub:b.factionName+" · "+b.type,href:"/box/"+b.id,kind:"Box"})});
+ FACTIONS.forEach(function(f){idx.push({label:f.name,sub:"Faction",href:"/faction/"+f.id,kind:"Faction"})});
+ GAMES.forEach(function(g){idx.push({label:g.name,sub:"Game",q:g.name,kind:"Game"})});
+ TYPES.forEach(function(t){idx.push({label:t,sub:"Box type",q:t,kind:"Type"})});
+ var units={};BOXES.forEach(function(b){b.contents.forEach(function(c){units[c[0]]=(units[c[0]]||0)+1})});
+ Object.keys(units).filter(function(u){return units[u]>=2}).sort(function(a,b){return units[b]-units[a]}).slice(0,250)
+  .forEach(function(u){idx.push({label:u,sub:"Unit in "+units[u]+" boxes",q:u,kind:"Unit"})});
+ idx.forEach(function(it){it.words=ghWords(it.label+" "+it.sub);it.labelWords=ghWords(it.label);it.norm=ghNorm(it.label)});
+ GH_AC=idx;return idx}
+function ghAcSuggest(raw){
+ var parsed=ghParseQuery(raw);if(!parsed.tokens.length)return [];
+ var phrase=ghNorm(raw),scored=[];
+ ghAcIndex().forEach(function(it){
+  var score=0,ok=true;
+  for(var i=0;i<parsed.tokens.length;i++){var ml=ghTokenIn(parsed.tokens[i],it.labelWords,2);
+   var m=ml||ghTokenIn(parsed.tokens[i],it.words,2);if(!m){ok=false;break}
+   score+=ml?(ml===2?10:6):2}
+  if(!ok)return;
+  if(it.norm.indexOf(phrase)===0)score+=50;else if(it.norm.indexOf(phrase)>-1)score+=25;
+  score+={Type:8,Faction:6,Game:6,Box:3,Unit:2}[it.kind]||0;
+  scored.push({it:it,score:score})});
+ scored.sort(function(a,b){return b.score-a.score||a.it.label.length-b.it.label.length});
+ return scored.slice(0,8).map(function(x){return x.it})}
+function ghBindAutocomplete(input,pick){
+ if(!input||input._ghAc)return;input._ghAc=true;
+ var wrap=input.parentElement;if(!wrap)return;wrap.classList.add("ac-wrap");
+ var list=document.createElement("div");list.className="ac-list";list.id=input.id+"-ac";
+ list.setAttribute("role","listbox");list.hidden=true;wrap.appendChild(list);
+ input.setAttribute("role","combobox");input.setAttribute("aria-autocomplete","list");
+ input.setAttribute("aria-expanded","false");input.setAttribute("aria-controls",list.id);
+ var items=[],active=-1;
+ function close(){list.hidden=true;active=-1;input.setAttribute("aria-expanded","false");input.removeAttribute("aria-activedescendant")}
+ function render(){
+  items=ghAcSuggest(input.value);active=-1;
+  if(!items.length){close();return}
+  list.innerHTML=items.map(function(it,i){return '<button type="button" class="ac-item" role="option" id="'+list.id+"-"+i+'" aria-selected="false" data-i="'+i+'"><span>'+ghEsc(it.label)+'</span><span class="ac-sub">'+ghEsc(it.sub)+'</span></button>'}).join("");
+  list.hidden=false;input.setAttribute("aria-expanded","true");
+  list.querySelectorAll(".ac-item").forEach(function(el){
+   el.addEventListener("mousedown",function(e){e.preventDefault();choose(+el.getAttribute("data-i"))});
+   el.addEventListener("touchend",function(e){e.preventDefault();choose(+el.getAttribute("data-i"))},{passive:false})})}
+ function choose(i){var it=items[i];close();if(it)pick(it)}
+ function setActive(i){active=i;list.querySelectorAll(".ac-item").forEach(function(el,j){el.setAttribute("aria-selected",j===active?"true":"false")});
+  if(active>=0)input.setAttribute("aria-activedescendant",list.id+"-"+active);else input.removeAttribute("aria-activedescendant")}
+ input.addEventListener("input",render);
+ input.addEventListener("focus",function(){if(input.value.trim())render()});
+ input.addEventListener("keydown",function(e){
+  if(list.hidden)return;
+  if(e.key==="ArrowDown"){e.preventDefault();setActive(Math.min(active+1,items.length-1))}
+  else if(e.key==="ArrowUp"){e.preventDefault();setActive(Math.max(active-1,-1))}
+  else if(e.key==="Enter"&&active>=0){e.preventDefault();choose(active)}
+  else if(e.key==="Escape"){close()}});
+ input.addEventListener("blur",function(){setTimeout(close,150)})}
 var state={q:"",game:"all",faction:"all",type:"all",verdict:"all",status:"all",maxPrice:500,minModels:0,year:"all",sort:"ppd",view:"card",retail:"all"};
 function retailerHas(b,name){if(!b.retailers)return false;for(var i=0;i<b.retailers.length;i++){var r=b.retailers[i];if(r[0].indexOf(name)===0){var st=stockStatus(r);if(st==="In stock"||st==="Preorder")return true}}return false}
 var collapsedGames={};
-function filtered(){var r=BOXES.filter(function(b){return (state.game==="all"||b.game===state.game)&&(state.faction==="all"||factionMatch(b,{id:state.faction,name:(FACTIONS.filter(function(f){return f.id===state.faction})[0]||{}).name||""}))&&(state.type==="all"||b.type===state.type)&&(state.verdict==="all"||b.score===state.verdict)&&(state.status==="all"||b.status===state.status)&&(state.year==="all"||String(b.year)===state.year)&&(state.retail==="all"||retailerHas(b,state.retail))&&(b.best==null?b.msrp:b.best)<=state.maxPrice&&b.models>=state.minModels&&(!state.q||(b.name+" "+b.gameName+" "+b.factionName+" "+b.contents.map(function(c){return c[0]}).join(" ")).toLowerCase().indexOf(state.q.toLowerCase())>-1)});
- var tierRank={"GREAT VALUE":4,"GOOD VALUE":3,"FAIR VALUE":2,"POOR VALUE":1,"NOT SCORED":0};var s={ppd:function(a,b){return ((b.sortVal||0)-(a.sortVal||0))||(tierRank[b.score]-tierRank[a.score])},cpm:function(a,b){return (a.cpm==null?Infinity:a.cpm)-(b.cpm==null?Infinity:b.cpm)},disc:function(a,b){return (b.disc==null?-999:b.disc)-(a.disc==null?-999:a.disc)},newest:function(a,b){return b.year-a.year},updated:function(a,b){return b.updated<a.updated?-1:1}};return r.sort(s[state.sort]||s.ppd)}
-function renderCards(list){return list.length?'<div class="grid">'+list.map(card).join("")+'</div>':'<div class="panel"><h3>No boxes match</h3><p class="sub">Loosen a filter, or try a faction or unit name in search.</p></div>'}
+function filtered(){
+ var parsed=ghParseQuery(state.q);
+ function pass(b,useType){
+  if(!(state.game==="all"||b.game===state.game))return false;
+  if(!(state.faction==="all"||factionMatch(b,{id:state.faction,name:(FACTIONS.filter(function(f){return f.id===state.faction})[0]||{}).name||""})))return false;
+  if(!(state.type==="all"||b.type===state.type))return false;
+  if(useType&&parsed.type&&b.type!==parsed.type)return false;
+  if(parsed.verdict&&b.score!==parsed.verdict)return false;
+  if(!(state.verdict==="all"||b.score===state.verdict))return false;
+  if(!(state.status==="all"||b.status===state.status))return false;
+  if(!(state.year==="all"||String(b.year)===state.year))return false;
+  if(!(state.retail==="all"||retailerHas(b,state.retail)))return false;
+  if(parsed.retail&&!retailerHas(b,parsed.retail))return false;
+  var basis=b.best==null?b.msrp:b.best;
+  if(parsed.maxPrice!=null&&(basis==null||basis>parsed.maxPrice))return false;
+  if(basis!=null&&basis>state.maxPrice)return false;
+  if(b.models<state.minModels)return false;
+  return true}
+ var scored=[];
+ BOXES.forEach(function(b){if(!pass(b,true))return;var sc=parsed.tokens.length?ghMatchScore(b,parsed):0;if(sc>=0)scored.push({b:b,sc:sc})});
+ if(!scored.length&&parsed.type){BOXES.forEach(function(b){if(!pass(b,false))return;var sc=parsed.tokens.length?ghMatchScore(b,parsed):0;if(sc>=0)scored.push({b:b,sc:sc})})}
+ var tierRank={"GREAT VALUE":4,"GOOD VALUE":3,"FAIR VALUE":2,"POOR VALUE":1,"NOT SCORED":0};
+ var sorts={ppd:function(a,b){return (((b.game==="warcry"?0:b.sortVal)||0)-((a.game==="warcry"?0:a.sortVal)||0))||(tierRank[b.score]-tierRank[a.score])},cpm:function(a,b){return (a.cpm==null?Infinity:a.cpm)-(b.cpm==null?Infinity:b.cpm)},disc:function(a,b){return (b.disc==null?-999:b.disc)-(a.disc==null?-999:a.disc)},newest:function(a,b){return b.year-a.year},updated:function(a,b){return b.updated<a.updated?-1:1}};
+ var cmp=sorts[state.sort]||sorts.ppd;
+ scored.sort(function(x,y){if(parsed.tokens.length&&y.sc!==x.sc)return y.sc-x.sc;
+  if(parsed.intent&&tierRank[y.b.score]!==tierRank[x.b.score])return tierRank[y.b.score]-tierRank[x.b.score];
+  return cmp(x.b,y.b)});
+ return scored.map(function(x){return x.b})}
+function renderCards(list){return list.length?'<div class="grid">'+list.map(card).join("")+'</div>':ghZeroHTML()}
 function renderTable(list){var rows=list.map(function(b){return '<tr><td><a href="/box/'+b.id+'"><b>'+b.name+'</b></a><br><span class="meta">'+b.type+'</span></td><td>'+b.factionName+'</td><td class="mono">'+b.models+'</td><td class="mono">'+ptsVal(b)+'</td><td class="mono">'+(b.best==null&&b.msrp==null?'(US MSRP unestablished)':b.best==null?money(b.msrp)+' (MSRP'+(b.status==="Pre-order"?' · pre-order':'')+')':money(b.best)+(b.status==="Pre-order"?' (pre-order)':''))+'</td><td class="mono">'+(b.cpm==null?'—':money(b.cpm))+'</td><td class="mono">'+ppdVal(b)+(isBB(b)&&b.gppd!=null?' gp/$':'')+'</td><td class="mono">'+(b.disc==null?'—':b.disc+'%')+'</td><td><span class="verdict '+b.cls+'" style="display:block;font-size:14px;padding:4px">'+b.score+'</span></td></tr>'}).join("");return '<div class="tablewrap"><table class="boxtable"><caption class="sr-only">Boxes compared: faction, models, points, best price, cost per model, points per dollar, discount and verdict</caption><thead><tr><th scope="col">Box</th><th scope="col">Faction</th><th scope="col">Models</th><th scope="col">Points</th><th scope="col">Best price</th><th scope="col">$/Model</th><th scope="col">Pts/$</th><th scope="col">Discount</th><th scope="col">Verdict</th></tr></thead><tbody>'+rows+'</tbody></table></div>'}
 function gameMeta(id){return GAMES.filter(function(g){return g.id===id})[0]||GAMES[0]}
 function gameStats(list){var fac={};list.forEach(function(b){fac[b.faction]=1;var af=alsoFaction(b);if(af)fac[af.id]=1});var bb=list.length&&isBB(list[0]);var best=list.slice().sort(function(a,b){return (b.sortVal||0)-(a.sortVal||0)})[0];return{count:list.length,factions:Object.keys(fac).length,bb:bb,best:best?(bb?best.gppd:best.ppd):null}}
@@ -111,7 +287,7 @@ function homeHTML(){
  var best=BOXES.filter(function(x){return x.ppd!=null&&x.score!=="NOT SCORED"&&x.game!=="warcry"}).sort(function(a,b){return (b.ppd||0)-(a.ppd||0)}).slice(0,3);
  var worst=BOXES.filter(function(x){return x.ppd!=null&&x.game!=="warcry"}).sort(function(a,b){return (a.ppd||0)-(b.ppd||0)}).slice(0,3);
  var newest=BOXES.slice().sort(function(a,b){return b.year-a.year}).slice(0,3);
- return '<section class="hero"><img src="/assets/badge.webp" alt="GreyHoard badge"><h1>Know what\'s in the box.<br><span>Know what it\'s worth.</span></h1><p>What\'s in the box, how many points, what it should cost \u2014 and whether it\'s worth it.</p><form class="searchbox" id="heroSearch"><div style="flex:1;min-width:0"><label class="searchlabel" for="heroQ">Search the catalogue</label><input id="heroQ" type="search" placeholder="Search a box, unit, or faction." style="width:100%"></div><button type="submit" style="align-self:flex-end">Search</button></form><div class="quick"><button type="button" data-q="Combat Patrol">Combat Patrols</button><button type="button" data-q="Orks">Orks</button><button type="button" data-q="Necrons">Necrons</button><button type="button" data-q="Battleforce">Battleforces</button><button type="button" data-q="Terminator">Terminators</button></div><p class="checkedline">'+ghLatestChecked()+' \u00b7 prices last checked</p></section>'
+ return '<section class="hero"><img src="/assets/badge.webp" alt="GreyHoard badge"><h1>Know what\'s in the box.<br><span>Know what it\'s worth.</span></h1><p>What\'s in the box, how many points, what it should cost \u2014 and whether it\'s worth it.</p><form class="searchbox" id="heroSearch"><div style="flex:1;min-width:0"><label class="searchlabel" for="heroQ">Search the catalogue</label><input id="heroQ" type="search" autocomplete="off" placeholder="Search a box, unit, or faction. Try CP, Tau, or cheap Space Marines." style="width:100%"></div><button type="submit" style="align-self:flex-end">Search</button></form><div class="quick"><button type="button" data-q="Combat Patrol">Combat Patrols</button><button type="button" data-q="Orks">Orks</button><button type="button" data-q="Necrons">Necrons</button><button type="button" data-q="Battleforce">Battleforces</button><button type="button" data-q="Terminator">Terminators</button></div><p class="checkedline">'+ghLatestChecked()+' \u00b7 prices last checked</p></section>'
  +'<section class="offerwrap"><div class="offerhead"><span class="offertitle">Explore <i>GreyHoard</i> — <span class="offertag">miniature gaming boxes decoded</span></span><p>Everything on the site, in one place.</p></div><nav class="offergrid" aria-label="Site sections">'
  +'<a class="offercard" href="/browse"><span class="onum">01</span><span class="oarrow" aria-hidden="true">→</span><p class="offertitle-card">Browse Boxes</p><p>'+BOXES.length+' boxes decoded</p></a>'
  +'<a class="offercard" href="/factions"><span class="onum">02</span><span class="oarrow" aria-hidden="true">→</span><p class="offertitle-card">Factions</p><p>'+FACTIONS.length+' factions at a glance</p></a>'
