@@ -422,3 +422,18 @@ select,input{font-size:16px}
 .searchbanner a{color:var(--redtext);font-weight:600;white-space:nowrap}
 .f-search .ac-wrap input{width:100%}
 @media(max-width:560px){.ac-item{font-size:16px}.ac-sub{display:none}.searchbanner a{white-space:normal}}
+.boxactions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.cheatsheet{display:none}
+@media print{
+@page{margin:.6in}
+body{background:#fff!important}
+body *{visibility:hidden}
+.cheatsheet,.cheatsheet *{visibility:visible}
+.cheatsheet{display:block;position:absolute;top:0;left:0;width:100%;color:#111;background:#fff;font-size:12pt;line-height:1.45}
+.cheatsheet .cs-title{font-weight:800;font-size:22pt;margin:4pt 0}
+.cheatsheet .cs-brand{font-weight:700;letter-spacing:.08em;font-size:9pt}
+.cheatsheet .cs-verdict{font-size:16pt;font-weight:800;border:2px solid #111;display:inline-block;padding:4pt 10pt}
+.cheatsheet table{width:100%;border-collapse:collapse;margin:12pt 0}
+.cheatsheet th,.cheatsheet td{border:1px solid #999;padding:5pt 8pt;text-align:left}
+.cheatsheet .cs-foot{font-size:9pt;color:#444}
+}
