@@ -2,7 +2,7 @@
 
 Mechanicum · Legions Imperialis · Formation · 2025 · Current
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-battle-automata
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-battle-automata
 
 ## Verdict: GREAT VALUE
 
@@ -49,7 +49,7 @@ GREAT VALUE: 9.56 points per dollar at $44.99, 15.1% under MSRP. Numbers this st
 | Miniature Market | $44.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/legions-imperialis-mechanicum-battle-automa-gw-03-77.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
-| Walmart | $45.05 | In stock, Sportsamerica Sports Cards (Walmart Marketplace Seller), checked Dec 12, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/14929263981) |
+| Walmart | $45.05 | In stock, Sportsamerica Sports Cards (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/14929263981) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DRTDWPJ2?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

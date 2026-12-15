@@ -2,7 +2,7 @@
 
 Durable, forgiving to paint and regularly bundled, Necrons are an elite-to-midrange army of robotic infantry, destroyers and monolith-class centrepieces. Eighteen boxes are catalogued across Warhammer 40,000 and Kill Team, including six Battleforces and two Combat Patrols. Starter-set splits have often been the cheapest route in. Because the range is deep, older boxes must beat current ones on numbers, not nostalgia.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/necrons
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/necrons
 
 18 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 
@@ -11,7 +11,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Battleforce: Disciples of the Nekrosor](https://greyhoard.com/box/bf-disciples-of-the-nekrosor.md) | Battleforce | Current | 20 | 880 | $255.00 | $216.75 | GREAT VALUE |
-| [Combat Patrol: Necrons](https://greyhoard.com/box/cp-necrons-v) | Combat Patrol | Current | 19 | 420 | $177.00 | $144.50 | FAIR VALUE |
+| [Combat Patrol: Necrons](https://greyhoard.com/box/cp-necrons-v) | Combat Patrol | Current | 19 | 420 | $177.00 | $144.95 | FAIR VALUE |
 | [Battleforce: Necron Host](https://greyhoard.com/box/necron-host) | Battleforce | Current | 37 | 640 | $265.00 | $225.25 | FAIR VALUE |
 | [Necrons: Royal Court](https://greyhoard.com/box/necrons-royal-court) | Army Box | Current | 5 | 290 | $135.00 | $121.50 | POOR VALUE |
 | [500 Worlds Battalion: Necrons](https://greyhoard.com/box/500-worlds-battalion-necrons) | Battalion | Discontinued | 11 | 330 | $170.00 | not tracked | NOT SCORED |

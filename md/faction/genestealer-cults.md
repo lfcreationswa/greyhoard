@@ -2,7 +2,7 @@
 
 The uprising is a fragile ambush army of hybrid infantry, mining equipment turned to war, and vehicles that appear where the enemy least wants them. Eight boxes are catalogued across Warhammer 40,000 and Kill Team, including Combat Patrols, Battleforces and a Boarding Patrol. Separate-kit savings are often the headline here, because the range has many small kits. Points alone understate boxes that unlock the army's tricks.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/genestealer-cults
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/genestealer-cults
 
 8 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 
@@ -10,7 +10,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Genestealer Cults](https://greyhoard.com/box/cp-genestealer-cults) | Combat Patrol | Current | 17 | 375 | $177.00 | $134.80 | FAIR VALUE |
+| [Combat Patrol: Genestealer Cults](https://greyhoard.com/box/cp-genestealer-cults) | Combat Patrol | Current | 17 | 375 | $177.00 | $136.89 | FAIR VALUE |
 | [Battleforce: Biosantic Broodsurge](https://greyhoard.com/box/battleforce-biosantic-broodsurge) | Battleforce | Discontinued | 29 | 725 | $215.00 | not tracked | NOT SCORED |
 | [Battleforce: Insurrection](https://greyhoard.com/box/battleforce-insurrection) | Battleforce | Discontinued | 32 | 510 | $170.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Genestealer Cults](https://greyhoard.com/box/boarding-patrol-genestealer-cults) | Boarding Patrol | Discontinued | 17 | 425 | $125.00 | not tracked | NOT SCORED |

@@ -2,7 +2,7 @@
 
 House Van Saar of Necromunda, tech-hoarding Tek-hunters, with Orrus Spyre Hunters in Hive Secundus. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-van-saar
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-van-saar
 
 6 decoded boxes across Necromunda. 5 with a tracked best price.
 
@@ -13,7 +13,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Necromunda: Hive Secundus](https://greyhoard.com/box/necromunda-hive-secundus) | Boxed Game | Discontinued | 29 | n/a | $170.00 | not tracked | NOT SCORED |
 | [Necromunda: Van Saar Archeoteks & Grav-cutters](https://greyhoard.com/box/necromunda-van-saar-archeoteks-grav-cutters) | Reinforcement Box | Current | 6 | n/a | $55.00 | $45.99 | GOOD VALUE |
 | [Necromunda: Van Saar Ash Wastes Arachni-rig](https://greyhoard.com/box/necromunda-van-saar-ash-wastes-arachni-rig) | Vehicle Box | Current | 2 | n/a | $55.00 | $47.95 | FAIR VALUE |
-| [Necromunda: Van Saar Gang](https://greyhoard.com/box/necromunda-van-saar-gang) | Gang Box | Current | 10 | n/a | $55.00 | $48.05 | FAIR VALUE |
+| [Necromunda: Van Saar Gang](https://greyhoard.com/box/necromunda-van-saar-gang) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Van Saar Tek-hunters](https://greyhoard.com/box/necromunda-van-saar-tek-hunters) | Reinforcement Box | Current | 8 | n/a | $55.00 | $45.95 | GOOD VALUE |
 | [Necromunda: Van Saar Underhive Crew](https://greyhoard.com/box/necromunda-van-saar-underhive-crew) | Gang Box | Current | 16 | n/a | $97.50 | $79.91 | FAIR VALUE |
 

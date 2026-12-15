@@ -2,7 +2,7 @@
 
 The Athelorn Avengers Wood Elf team, both Wardancers and both Throwers behind Line Elves and Catchers, more than a rookie draft of players. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/athelorn-avengers
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/athelorn-avengers
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
@@ -10,7 +10,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Wood Elf Team - Athelorn Avengers](https://greyhoard.com/box/blood-bowl-wood-elf-team-athelorn-avengers) | Team Box | Current | 12 | 1020000 | $58.00 | $49.30 | GOOD VALUE |
+| [Wood Elf Team - Athelorn Avengers](https://greyhoard.com/box/blood-bowl-wood-elf-team-athelorn-avengers) | Team Box | Current | 12 | 1020000 | $58.00 | $55.00 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

@@ -2,7 +2,7 @@
 
 House Cawdor of Necromunda, candle-and-incense redemptionist gangs of the underhive. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-cawdor
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-cawdor
 
 4 decoded boxes across Necromunda. 4 with a tracked best price.
 
@@ -10,7 +10,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Cawdor Gang](https://greyhoard.com/box/necromunda-cawdor-gang) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Cawdor Gang](https://greyhoard.com/box/necromunda-cawdor-gang) | Gang Box | Current | 10 | n/a | $55.00 | $55.00 | FAIR VALUE |
 | [Necromunda: Cawdor Redemptionists](https://greyhoard.com/box/necromunda-cawdor-redemptionists) | Reinforcement Box | Current | 6 | n/a | $55.00 | $45.99 | GOOD VALUE |
 | [Necromunda: Cawdor Ridge Walkers](https://greyhoard.com/box/necromunda-cawdor-ridge-walkers) | Vehicle Box | Current | 4 | n/a | $55.00 | $48.13 | FAIR VALUE |
 | [Necromunda: Cawdor Underhive Crew](https://greyhoard.com/box/necromunda-cawdor-underhive-crew) | Gang Box | Current | 16 | n/a | $97.50 | $79.91 | FAIR VALUE |

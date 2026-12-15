@@ -2,7 +2,7 @@
 
 The ratmen swarm is a horde army of Clanrats backed by war machines, weapon teams and mutated monsters. Nine boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, including a Spearhead, three Battleforces and three warbands. None currently carries a tracked price, so no verdict is published rather than guessed. Clanrat-heavy boxes should be judged on cost per model once pricing returns.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skaven
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skaven
 
 9 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 0 with a tracked best price.
 

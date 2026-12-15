@@ -2,7 +2,7 @@
 
 Chaos Daemons are the Warp made flesh in Warhammer 40,000: Khorne's Bloodletters, Nurgle's Plaguebearers, Tzeentch's Horrors and Slaanesh's Daemonettes, each god playing a different game from close combat to psychic trickery. Every box here is discontinued, including the all-Khorne Combat Patrol, so value turns on secondary-market price against MSRP and separate-kit totals, not street discounts. The same kits double into Age of Sigmar's four Chaos battletomes.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos-daemons
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos-daemons
 
 6 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

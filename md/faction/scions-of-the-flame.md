@@ -2,7 +2,7 @@
 
 The Scions of the Flame, fire-worshipping Chaos cultists, a Warcry warband first released in Catacombs. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/scions-of-the-flame
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/scions-of-the-flame
 
 2 decoded boxes across Warcry. 0 with a tracked best price.
 

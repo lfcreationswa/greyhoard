@@ -2,7 +2,7 @@
 
 Plague cultists, Nurglings and a Beast of Nurgle spreading Grandfather's gifts. Durable and forgiving, the Bubonic Cell is judged on cost per model and discount, because Spearhead has no points.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/maggotkin-of-nurgle
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/maggotkin-of-nurgle
 
 7 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 

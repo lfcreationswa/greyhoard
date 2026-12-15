@@ -2,7 +2,7 @@
 
 The classic Human Blood Bowl team: Linemen, Throwers, Catchers and Blitzers, balanced in every department and specialised in none. Two boxes are catalogued, a Team Box and the boxed game itself. Blood Bowl value is measured in hiring fees, gold pieces, and is never mixed into other games' points rankings. For a new coach, the team box is the whole decision; the boxed game adds the pitch and rules.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/reikland-reavers
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/reikland-reavers
 
 2 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

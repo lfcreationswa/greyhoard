@@ -2,7 +2,7 @@
 
 Chaos undivided in mortal form: armoured Chaos Warriors and Knights alongside tribal Darkoath warbands, with daemons largely left to other factions. Seventeen boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, from Spearheads to a Core Set. The range splits into two aesthetics, so check which half a box feeds. Spearhead boxes are judged on cost per model and discount, not points.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/slaves-to-darkness
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/slaves-to-darkness
 
 17 decoded boxes across Warcry, Warhammer Age of Sigmar, Warhammer Underworlds. 6 with a tracked best price.
 
@@ -13,7 +13,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Warcry: Chaotic Beasts](https://greyhoard.com/box/warcry-chaotic-beasts) | Thrall Box | Discontinued | 12 | 1080 | $45.00 | $60.00 | POOR VALUE |
 | [Battleforce: Legion of Damnation](https://greyhoard.com/box/battleforce-legion-of-damnation.md) | Battleforce | Current | 24 | 1090 | $255.00 | $216.75 | GREAT VALUE |
 | [Abraxia's Varanspear](https://greyhoard.com/box/abraxias-varanspear) | Value bundle | Discontinued | 4 | 520 | $160.00 | not tracked | NOT SCORED |
-| [Spearhead: Slaves to Darkness - Bloodwind Legion](https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion) | Spearhead | Discontinued | 17 | n/a | $145.00 | $156.00 | POOR VALUE |
+| [Spearhead: Slaves to Darkness - Bloodwind Legion](https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion) | Spearhead | Discontinued | 17 | n/a | $145.00 | $132.60 | GOOD VALUE |
 | [Battleforce: Warhorde of Eternus](https://greyhoard.com/box/battleforce-warhorde-of-eternus) | Battleforce | Discontinued | 24 | n/a | $220.00 | not tracked | NOT SCORED |
 | [Darkoath Army Set](https://greyhoard.com/box/darkoath-army-set) | Army Box | Discontinued | 27 | 500 | $200.00 | not tracked | NOT SCORED |
 | [Godsworn Warband](https://greyhoard.com/box/godsworn-warband) | Battleforce | Discontinued | 29 | n/a | $170.00 | not tracked | NOT SCORED |

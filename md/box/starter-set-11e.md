@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Starter Set · 2026 · Current
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/starter-set-11e
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/starter-set-11e
 
 ## Verdict: GREAT VALUE
 

@@ -2,7 +2,7 @@
 
 The Imperium's poster army has the deepest catalogue here: forty boxes across Warhammer 40,000, Kill Team and Aeronautica Imperialis, including twelve starter sets and seven Battleforces. It is the easiest faction to start and the easiest to overbuy, because every edition launches with new bundles. Launch boxes are usually strong, older Combat Patrols less so. Compare across eras before assuming the newest box is the best value.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
 
 40 decoded boxes across Warhammer 40,000, Aeronautica Imperialis, Kill Team. 9 with a tracked best price.
 
@@ -14,8 +14,8 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Warhammer 40,000: Ultimate Starter Set (10th Edition)](https://greyhoard.com/box/ultimate-starter-10e.md) | Starter Set | Discontinued | 44 | 885 | $220.00 | $187.00 | GREAT VALUE |
 | [Warhammer 40,000: Starter Set (11th Edition)](https://greyhoard.com/box/starter-set-11e.md) | Starter Set | Current | 46 | 905 | $255.00 | $216.99 | GREAT VALUE |
 | [Battleforce: Indomitus Task Force](https://greyhoard.com/box/bf-indomitus-task-force.md) | Battleforce | Current | 23 | 760 | $255.00 | $216.99 | GREAT VALUE |
-| [Warhammer 40,000: Introductory Set (11th Edition)](https://greyhoard.com/box/intro-set-11e) | Starter Set | Current | 12 | 215 | $81.00 | $68.99 | GOOD VALUE |
-| [Getting Started with Space Marines: Assault Force](https://greyhoard.com/box/getting-started-with-space-marines-assault-force) | Starter Set | Current | 13 | 460 | $177.00 | $148.95 | GOOD VALUE |
+| [Warhammer 40,000: Introductory Set (11th Edition)](https://greyhoard.com/box/intro-set-11e) | Starter Set | Current | 12 | 215 | $81.00 | $69.95 | GOOD VALUE |
+| [Getting Started with Space Marines: Assault Force](https://greyhoard.com/box/getting-started-with-space-marines-assault-force) | Starter Set | Current | 13 | 460 | $177.00 | $150.99 | GOOD VALUE |
 | [Combat Patrol: Space Marines - Strike Force Octavius](https://greyhoard.com/box/cp-space-marines) | Combat Patrol | Discontinued | 12 | 455 | $170.00 | $170.00 | FAIR VALUE |
 | [Aeronautica Imperialis: Wrath of Angels](https://greyhoard.com/box/aeronautica-imperialis-wrath-of-angels) | Starter Set | Discontinued | 11 | n/a | $90.00 | not tracked | NOT SCORED |
 | [Battleforce: Interdiction Force](https://greyhoard.com/box/battleforce-interdiction-force) | Battleforce | Discontinued | 23 | 645 | $200.00 | not tracked | NOT SCORED |

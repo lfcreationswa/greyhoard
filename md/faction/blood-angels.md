@@ -2,7 +2,7 @@
 
 Sons of Sanguinius, the Blood Angels are fast, melee-leaning Marines built around jump-pack infantry and Sanguinary Guard. Six boxes are catalogued, including two Combat Patrols, two Battleforces, a Start Collecting set and an Army Box. Elite jump units carry high points per model, which flatters points per dollar. The question is cohesion: a box that mixes assault units with static fire support may split your game plan.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blood-angels
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blood-angels
 
 6 decoded boxes across Warhammer 40,000. 2 with a tracked best price.
 
@@ -10,7 +10,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) | Combat Patrol | Current | 17 | 540 | $177.00 | $145.95 | GREAT VALUE |
+| [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) | Combat Patrol | Current | 17 | 540 | $177.00 | $144.95 | GREAT VALUE |
 | [Battleforce: Angelus Assault Force](https://greyhoard.com/box/bf-angelus-assault-force.md) | Battleforce | Current | 11 | 625 | $210.00 | $178.50 | GREAT VALUE |
 | [Battleforce: Crimson Spear Strike Force](https://greyhoard.com/box/battleforce-crimson-spear-strike-force) | Battleforce | Discontinued | 23 | 715 | $185.00 | not tracked | NOT SCORED |
 | [Blood Angels Army Set](https://greyhoard.com/box/blood-angels-army-set-2024) | Army Box | Discontinued | 23 | 770 | $230.00 | not tracked | NOT SCORED |

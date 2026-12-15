@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Underworlds · Core Set · 2021 · Discontinued
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-harrowdeep
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-harrowdeep
 
 ## Verdict: GREAT VALUE
 
@@ -52,6 +52,6 @@ GREAT VALUE: $67.99 is 28.4% under MSRP ($95.00). Numbers this strong are rare; 
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $67.99 | In stock, Sportsamerica Sports Cards (Walmart Marketplace Seller), ZIP 98446, checked Dec 12, 2026; exact listing (was $80.75) [Listing](https://www.walmart.com/ip/762426165) |
+| Walmart | $67.99 | In stock, Sportsamerica Sports Cards (Walmart Marketplace Seller), ZIP 98446, checked Dec 15, 2026; exact listing (was $80.75) [Listing](https://www.walmart.com/ip/762426165) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

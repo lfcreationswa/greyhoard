@@ -2,7 +2,7 @@
 
 Tanks and troops in volume. The Guard is a horde of infantry backed by artillery and armoured vehicles, and twenty-four boxes are catalogued across Warhammer 40,000 and Kill Team, including eleven Kill Team boxes. Army boxes are usually the value play, because buying infantry squads one at a time is the most expensive route in the hobby. Kill Team boxes double as cheap squad reinforcements.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/astra
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/astra
 
 24 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 
@@ -10,8 +10,8 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Astra Militarum Platoon](https://greyhoard.com/box/astra-militarum-platoon) | Battleforce | Current | 20 | 605 | $265.00 | $216.75 | FAIR VALUE |
-| [Combat Patrol: Astra Militarum](https://greyhoard.com/box/cp-astra-v) | Combat Patrol | Current | 25 | 285 | $177.00 | $139.95 | POOR VALUE |
+| [Battleforce: Astra Militarum Platoon](https://greyhoard.com/box/astra-militarum-platoon) | Battleforce | Current | 20 | 605 | $265.00 | $223.04 | FAIR VALUE |
+| [Combat Patrol: Astra Militarum](https://greyhoard.com/box/cp-astra-v) | Combat Patrol | Current | 25 | 285 | $177.00 | $144.95 | POOR VALUE |
 | [Armageddon Battalion: Astra Militarum](https://greyhoard.com/box/armageddon-battalion-astra-militarum) | Battalion | Discontinued | 14 | 505 | $255.00 | not tracked | NOT SCORED |
 | [Battleforce: Cadian Defence Force](https://greyhoard.com/box/astra-army) | Battleforce | Discontinued | 27 | 680 | $230.00 | not tracked | NOT SCORED |
 | [Astra Militarum Spearhead Detachment](https://greyhoard.com/box/astra-militarum-spearhead-detachment) | Apocalypse Detachment | Discontinued | 12 | 680 | $170.00 | not tracked | NOT SCORED |

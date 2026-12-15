@@ -2,7 +2,7 @@
 
 Giant hungry ogors and their gnoblar hangers-on, trawling battlefields for scrap and meat. The Scrapglutt is 31 models of it, judged on cost per model, because Spearhead has no points.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ogor-mawtribes
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ogor-mawtribes
 
 8 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 1 with a tracked best price.
 
@@ -12,7 +12,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 |---|---|---|---|---|---|---|---|
 | [Ogor Mawtribes Army Set](https://greyhoard.com/box/aos-army-box-ogor-mawtribes-army-set) | Army Box | Discontinued | 16 | 980 | $255.00 | not tracked | NOT SCORED |
 | [Spearhead: Ogor Mawtribes - Tyrant's Bellow](https://greyhoard.com/box/aos-spearhead-ogor-mawtribes-tyrants-bellow) | Spearhead | Discontinued | 18 | n/a | $145.00 | not tracked | NOT SCORED |
-| [Spearhead: Ogor Mawtribes - Scrapglutt](https://greyhoard.com/box/aos-spearhead-ogor-scrapglutt) | Spearhead | Current | 31 | n/a | $156.00 | $127.50 | GOOD VALUE |
+| [Spearhead: Ogor Mawtribes - Scrapglutt](https://greyhoard.com/box/aos-spearhead-ogor-scrapglutt) | Spearhead | Current | 31 | n/a | $156.00 | $127.51 | GOOD VALUE |
 | [Battleforce: Meatgrinder Warglutt](https://greyhoard.com/box/battleforce-meatgrinder-warglutt) | Battleforce | Discontinued | 23 | n/a | $210.00 | not tracked | NOT SCORED |
 | [Feast of Bones](https://greyhoard.com/box/feast-of-bones) | Battlebox | Discontinued | 26 | n/a | $195.00 | not tracked | NOT SCORED |
 | [Start Collecting! Beastclaw Raiders](https://greyhoard.com/box/start-collecting-beastclaw-raiders) | Start Collecting! | Discontinued | 5 | n/a | $90.00 | not tracked | NOT SCORED |

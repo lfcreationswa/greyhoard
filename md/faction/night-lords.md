@@ -2,7 +2,7 @@
 
 The VIII Legion are terror troops: jump-pack assault, lightning iconography and a preference for unfair fights. Four boxes are catalogued across Warhammer 40,000 and Kill Team, a Combat Patrol and three Kill Team boxes. That makes this a skirmish-first faction on the site, with one army-scale entry point. Judge the patrol on cohesion and the Kill Team boxes on their own format's value.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/night-lords
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/night-lords
 
 4 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 

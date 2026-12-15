@@ -2,7 +2,7 @@
 
 The undying legions of Nehekhara, skeleton blocks, chariots and a Necrolith Bone Dragon. Their core box packs 93 models and a 1,250-point muster; Old World points are never mixed into 40K rankings.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tomb-kings-of-khemri
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tomb-kings-of-khemri
 
 3 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 
@@ -11,7 +11,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Tomb Kings of Khemri: Battle March Army](https://greyhoard.com/box/tomb-kings-of-khemri-battle-march-army) | Battle March Army | Current | 46 | 600 | $190.00 | $161.99 | GREAT VALUE |
-| [Host of Nehekhara Army Reinforcement Set](https://greyhoard.com/box/host-of-nehekhara-army-reinforcement-set) | Army Reinforcement Set | Current | 78 | 570 | $227.50 | $193.99 | FAIR VALUE |
+| [Host of Nehekhara Army Reinforcement Set](https://greyhoard.com/box/host-of-nehekhara-army-reinforcement-set) | Army Reinforcement Set | Current | 78 | 570 | $227.50 | $193.39 | FAIR VALUE |
 | [Tomb Kings of Khemri Core Box](https://greyhoard.com/box/tomb-kings-of-khemri-core-box) | Core Box | Discontinued | 93 | 1250 | $290.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

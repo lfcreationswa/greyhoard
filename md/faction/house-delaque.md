@@ -2,7 +2,7 @@
 
 House Delaque of Necromunda, shadowy information-brokers and assassins. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-delaque
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-delaque
 
 3 decoded boxes across Necromunda. 3 with a tracked best price.
 

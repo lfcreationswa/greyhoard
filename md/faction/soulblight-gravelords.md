@@ -2,7 +2,7 @@
 
 Nagash's undead legions, Deathrattle skeletons, Grave Guard and Black Knights under vampire lords. The Start Collecting! box is Deathrattle-heavy bulk; Spearhead has no points, so its boxes are judged on cost per model and separate-kit saving.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/soulblight-gravelords
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/soulblight-gravelords
 
 14 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 

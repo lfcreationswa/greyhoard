@@ -2,7 +2,7 @@
 
 The Fire Mountain Gut Busters Ogre team, Ogre Blockers, a Runt Punter build option and Gnoblars. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fire-mountain-gut-busters
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fire-mountain-gut-busters
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

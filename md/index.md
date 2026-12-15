@@ -1,6 +1,6 @@
 # GreyHoard
 
-LOOK INSIDE. KNOW THE VALUE. GreyHoard decodes what is inside 816 Warhammer boxed sets across 171 factions and 13 games, with 879 books and guides indexed. Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/
+LOOK INSIDE. KNOW THE VALUE. GreyHoard decodes what is inside 816 Warhammer boxed sets across 171 factions and 13 games, with 879 books and guides indexed. Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/
 
 GreyHoard is independent and unofficial, not affiliated with or endorsed by Games Workshop. It is a lookup, not a store. Markdown versions of head pages live at /index.md, /faction/<faction-id>.md for every faction, and /box/<box-id>.md for the top 50 boxes.
 
@@ -9,12 +9,12 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 - Boxes decoded: 816
 - Factions: 171
 - Books and guides: 879
-- Boxes with a tracked best price: 305
-- GREAT VALUE: 71
-- GOOD VALUE: 128
-- FAIR VALUE: 82
-- POOR VALUE: 24
-- NOT SCORED: 511
+- Boxes with a tracked best price: 304
+- GREAT VALUE: 74
+- GOOD VALUE: 126
+- FAIR VALUE: 81
+- POOR VALUE: 23
+- NOT SCORED: 512
 
 ## Main sections
 
@@ -32,8 +32,8 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 
 1. [Battleforce: Cult of Destruction](https://greyhoard.com/box/bf-cult-of-destruction.md) (Chaos Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $216.99 vs MSRP $255.00
 2. [Battleforce: Disciples of the Nekrosor](https://greyhoard.com/box/bf-disciples-of-the-nekrosor.md) (Necrons, Warhammer 40,000): GREAT VALUE, best tracked $216.75 vs MSRP $255.00
-3. [Combat Patrol: Grey Knights](https://greyhoard.com/box/cp-grey-knights.md) (Grey Knights, Warhammer 40,000): GREAT VALUE, best tracked $144.51 vs MSRP $177.00
-4. [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) (Blood Angels, Warhammer 40,000): GREAT VALUE, best tracked $145.95 vs MSRP $177.00
+3. [Combat Patrol: Grey Knights](https://greyhoard.com/box/cp-grey-knights.md) (Grey Knights, Warhammer 40,000): GREAT VALUE, best tracked $144.95 vs MSRP $177.00
+4. [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) (Blood Angels, Warhammer 40,000): GREAT VALUE, best tracked $144.95 vs MSRP $177.00
 5. [Warcry: Rotmire Creed](https://greyhoard.com/box/warcry-rotmire-creed.md) (Rotmire Creed, Warcry): GREAT VALUE, best tracked $41.60 vs MSRP $62.50
 6. [Battleforce: Null Myriad Phalanx](https://greyhoard.com/box/battleforce-null-myriad-phalanx.md) (Ossiarch Bonereapers, Warhammer Age of Sigmar): GREAT VALUE, best tracked $212.50 vs MSRP $250.00
 7. [Battleforce: Court of the Undying King](https://greyhoard.com/box/battleforce-court-of-the-undying-king.md) (Nighthaunt, Warhammer Age of Sigmar): GREAT VALUE, best tracked $216.99 vs MSRP $255.00

@@ -2,7 +2,7 @@
 
 The elite mortal cohorts of the Heresy, at 28mm and at epic Legions Imperialis scale. Their 28mm Battle Group was strictly limited and is discontinued; the epic Combat Force is evergreen. Points are their own system, never mixed into 40K rankings.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/solar-auxilia
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/solar-auxilia
 
 7 decoded boxes across Legions Imperialis, Warhammer: The Horus Heresy. 5 with a tracked best price.
 
@@ -13,7 +13,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Solar Auxilia Combined Arms Battle Group](https://greyhoard.com/box/legions-imperialis-solar-auxilia-combined-arms-battle-group.md) | Battle Group | Current | 76 | 1923 | $215.00 | $182.75 | GREAT VALUE |
 | [Solar Auxilia Combat Force](https://greyhoard.com/box/legions-imperialis-solar-auxilia-combat-force) | Combat Force | Current | 67 | 1257 | $170.00 | $150.99 | GREAT VALUE |
 | [Solar Auxilia Support](https://greyhoard.com/box/legions-imperialis-solar-auxilia-support) | Formation | Current | 28 | 362 | $53.00 | $45.05 | GREAT VALUE |
-| [Solar Auxilia Infantry](https://greyhoard.com/box/legions-imperialis-solar-auxilia-infantry) | Formation | Current | 26 | 244 | $53.00 | $48.05 | GOOD VALUE |
+| [Solar Auxilia Infantry](https://greyhoard.com/box/legions-imperialis-solar-auxilia-infantry) | Formation | Current | 26 | 244 | $53.00 | $46.75 | GREAT VALUE |
 | [Combat Force: Solar Auxilia](https://greyhoard.com/box/hh-cf-solar-auxilia) | Combat Force | Current | 28 | n/a | $177.00 | $150.45 | GOOD VALUE |
 | [Solar Auxilia Battle Group](https://greyhoard.com/box/hh-solar-auxilia) | Battle Group | Discontinued | 28 | n/a | $210.00 | not tracked | NOT SCORED |
 | [Solar Auxilia Battle Group](https://greyhoard.com/box/legions-imperialis-solar-auxilia-battle-group) | Battle Group | Discontinued | 70 | 1383 | $178.50 | not tracked | NOT SCORED |

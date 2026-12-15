@@ -2,7 +2,7 @@
 
 The Skaven Blood Bowl team, fast, fragile, and built around Gutter Runners. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skavenblight-scramblers
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skavenblight-scramblers
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
@@ -10,7 +10,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Skaven Team - Skavenblight Scramblers](https://greyhoard.com/box/blood-bowl-skaven-team-skavenblight-scramblers) | Team Box | Current | 12 | 780000 | $58.00 | $50.60 | FAIR VALUE |
+| [Skaven Team - Skavenblight Scramblers](https://greyhoard.com/box/blood-bowl-skaven-team-skavenblight-scramblers) | Team Box | Current | 12 | 780000 | $58.00 | $52.95 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

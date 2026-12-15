@@ -2,7 +2,7 @@
 
 House Orlock of Necromunda, road-gang miners and Outrider Quad crews. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-orlock
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-orlock
 
 7 decoded boxes across Necromunda. 7 with a tracked best price.
 
@@ -10,7 +10,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Orlock Arms Masters & Wreckers](https://greyhoard.com/box/necromunda-orlock-arms-masters-wreckers) | Reinforcement Box | Current | 8 | n/a | $55.00 | $46.35 | GOOD VALUE |
+| [Necromunda: Orlock Arms Masters & Wreckers](https://greyhoard.com/box/necromunda-orlock-arms-masters-wreckers) | Reinforcement Box | Current | 8 | n/a | $55.00 | $48.70 | FAIR VALUE |
 | [Necromunda: Orlock Gang](https://greyhoard.com/box/necromunda-orlock-gang) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Orlock Ogryn Minders](https://greyhoard.com/box/necromunda-orlock-ogryn-minders) | Reinforcement Box | Current | 2 | n/a | $45.00 | $40.95 | FAIR VALUE |
 | [Necromunda: Orlock Outrider Quads](https://greyhoard.com/box/necromunda-orlock-outrider-quads) | Vehicle Box | Current | 2 | n/a | $55.00 | $46.75 | GOOD VALUE |

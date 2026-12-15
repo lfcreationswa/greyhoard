@@ -2,7 +2,7 @@
 
 Swarms reward bulk buying. Tyranids range from gaunt hordes to monster-heavy lists, and fifteen boxes are catalogued across Warhammer 40,000 and Kill Team, including five Battleforces and three Combat Patrols. Cost per model is the headline metric for the swarm end, while monster boxes need points per dollar. Big boxes usually beat small kits here, but only when the contents match your chosen hive fleet style.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tyranids
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tyranids
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 
@@ -12,7 +12,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 |---|---|---|---|---|---|---|---|
 | [Leviathan - Tyranid Half (split)](https://greyhoard.com/box/leviathan-tyranids) | Launch Box | Discontinued | 47 | 720 | $125.00 | $185.00 | POOR VALUE |
 | [Combat Patrol: Tyranid Assault Brood](https://greyhoard.com/box/cp-tyranid-assault-brood) | Combat Patrol | Current | 18 | 410 | $177.00 | $150.99 | FAIR VALUE |
-| [Battleforce: Tyranid Swarm](https://greyhoard.com/box/tyranid-swarm) | Battleforce | Current | 30 | 550 | $265.00 | $216.75 | POOR VALUE |
+| [Battleforce: Tyranid Swarm](https://greyhoard.com/box/tyranid-swarm) | Battleforce | Current | 30 | 550 | $265.00 | $216.76 | POOR VALUE |
 | [Battleforce: Bioswarm](https://greyhoard.com/box/battleforce-bioswarm) | Battleforce | Discontinued | 46 | 685 | $185.00 | not tracked | NOT SCORED |
 | [Battleforce: Brood Swarm](https://greyhoard.com/box/battleforce-brood-swarm) | Battleforce | Discontinued | 31 | 705 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Onslaught Swarm](https://greyhoard.com/box/battleforce-onslaught-swarm) | Battleforce | Discontinued | 34 | 765 | $230.00 | not tracked | NOT SCORED |

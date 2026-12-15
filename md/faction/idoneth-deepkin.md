@@ -2,7 +2,7 @@
 
 Soul-stealing aelves of the deep, riding Akhelian eels around Namarti infantry. The Start Collecting! box is the older, cheaper way in, Spearhead has no points, so its boxes are judged on cost per model and separate-kit saving.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/idoneth-deepkin
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/idoneth-deepkin
 
 7 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 1 with a tracked best price.
 
@@ -13,7 +13,7 @@ Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Deepsurge Raiding Party](https://greyhoard.com/box/deepsurge-raiding-party) | Battleforce | Discontinued | 26 | n/a | $170.00 | not tracked | NOT SCORED |
 | [Fury of the Deep](https://greyhoard.com/box/fury-of-the-deep) | Battlebox | Discontinued | 43 | n/a | $170.00 | not tracked | NOT SCORED |
 | [Spearhead: Idoneth Deepkin - Soulraid Hunt](https://greyhoard.com/box/soulraid-hunt) | Spearhead | Discontinued | 15 | n/a | $140.00 | not tracked | NOT SCORED |
-| [Spearhead: Idoneth Deepkin - Akhelian Tide Guard](https://greyhoard.com/box/sp-idoneth-tide-guard) | Spearhead | Current | 17 | n/a | $156.00 | $127.50 | GREAT VALUE |
+| [Spearhead: Idoneth Deepkin - Akhelian Tide Guard](https://greyhoard.com/box/sp-idoneth-tide-guard) | Spearhead | Current | 17 | n/a | $156.00 | $127.51 | GREAT VALUE |
 | [Start Collecting! Idoneth Deepkin](https://greyhoard.com/box/start-collecting-idoneth-deepkin) | Start Collecting! | Discontinued | 14 | n/a | $90.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Deathgorge](https://greyhoard.com/box/warhammer-underworlds-deathgorge) | Core Set | Discontinued | 7 | n/a | $95.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Elathain's Soulraid](https://greyhoard.com/box/warhammer-underworlds-elathains-soulraid) | Warband Box | Discontinued | 5 | n/a | $40.00 | not tracked | NOT SCORED |

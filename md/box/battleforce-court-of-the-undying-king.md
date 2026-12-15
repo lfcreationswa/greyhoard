@@ -2,7 +2,7 @@
 
 Nighthaunt · Warhammer Age of Sigmar · Battleforce · 2026 · Current
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-court-of-the-undying-king
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-court-of-the-undying-king
 
 ## Verdict: GREAT VALUE
 
@@ -44,7 +44,7 @@ GREAT VALUE: 6.68 points per dollar at $216.99, 14.9% under MSRP, and 41.2% unde
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $255.00 | Current MSRP, Christmas 2026 wave, while stocks last. No affiliate program |
-| Miniature Market | $216.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Nighthaunt-Battleforce-Court-of-the-Undying-King-New-Arrival/GW-71-911-2026) |
+| Miniature Market | $216.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Nighthaunt-Battleforce-Court-of-the-Undying-King-New-Arrival/GW-71-911-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
 

@@ -2,7 +2,7 @@
 
 The Brayherds of the Mortal Realms, Bestigors, Ungors and monsters under the Great Bray-Shaman. The faction has since left the Age of Sigmar range; its Start Collecting! box is judged on cost per model and separate-kit saving, with no points total published.
 
-Data as of December 14, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/beasts-of-chaos
+Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/beasts-of-chaos
 
 2 decoded boxes across Warhammer Age of Sigmar. 0 with a tracked best price.
 
