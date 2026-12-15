@@ -15,8 +15,8 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Spearhead: Ossiarch Bonereapers - Kavalos Vanguard](https://greyhoard.com/box/aos-spearhead-ossiarch-bonereapers-kavalos-vanguard.md) | Spearhead | Current | 19 | n/a | $156.00 | $132.60 | GREAT VALUE |
 | [Spearhead: Ossiarch Bonereapers - Mortisan Elite](https://greyhoard.com/box/aos-spearhead-ossiarch-bonereapers-mortisan-elite) | Spearhead | Discontinued | 9 | n/a | $150.00 | not tracked | NOT SCORED |
 | [Spearhead: Ossiarch Bonereapers - Tithe-Reaper Echelon](https://greyhoard.com/box/aos-spearhead-ossiarch-bonereapers-tithe-reaper-echelon) | Spearhead | Discontinued | 27 | n/a | $145.00 | not tracked | NOT SCORED |
-| [Battleforce: Mortisan Tithe-Echelon](https://greyhoard.com/box/battleforce-mortisan-tithe-echelon) | Battleforce | Discontinued | 27 | n/a | $210.00 | not tracked | NOT SCORED |
-| [Battleforce: Praetorian Spearhead](https://greyhoard.com/box/battleforce-praetorian-spearhead) | Battleforce | Discontinued | 31 | n/a | $220.00 | not tracked | NOT SCORED |
+| [Battleforce: Mortisan Tithe-Echelon](https://greyhoard.com/box/battleforce-mortisan-tithe-echelon) | Battleforce | Discontinued | 27 | 1000 | $210.00 | not tracked | NOT SCORED |
+| [Battleforce: Praetorian Spearhead](https://greyhoard.com/box/battleforce-praetorian-spearhead) | Battleforce | Discontinued | 31 | 1240 | $220.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Kainan's Reapers](https://greyhoard.com/box/warhammer-underworlds-kainans-reapers) | Warband Box | Discontinued | 6 | n/a | $41.95 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Thanatek's Tithe](https://greyhoard.com/box/warhammer-underworlds-thanateks-tithe) | Warband Box | Current | 5 | n/a | $48.00 | $39.95 | GOOD VALUE |
 

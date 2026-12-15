@@ -13,7 +13,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Warhammer 40,000: Armageddon (11th Edition Launch Box)](https://greyhoard.com/box/armageddon-11e.md) | Launch Box | Current | 61 | 1475 | $295.00 | $250.75 | GREAT VALUE |
 | [Warhammer 40,000: Ultimate Starter Set (10th Edition)](https://greyhoard.com/box/ultimate-starter-10e.md) | Starter Set | Discontinued | 44 | 885 | $220.00 | $187.00 | GREAT VALUE |
 | [Warhammer 40,000: Starter Set (11th Edition)](https://greyhoard.com/box/starter-set-11e.md) | Starter Set | Current | 46 | 905 | $255.00 | $216.99 | GREAT VALUE |
-| [Battleforce: Indomitus Task Force](https://greyhoard.com/box/bf-indomitus-task-force.md) | Battleforce | Current | 23 | 760 | $255.00 | $216.99 | GREAT VALUE |
+| [Battleforce: Indomitus Task Force](https://greyhoard.com/box/bf-indomitus-task-force.md) | Battleforce | Current | 23 | 760 | $255.00 | $216.75 | GREAT VALUE |
 | [Warhammer 40,000: Introductory Set (11th Edition)](https://greyhoard.com/box/intro-set-11e) | Starter Set | Current | 12 | 215 | $81.00 | $69.95 | GOOD VALUE |
 | [Getting Started with Space Marines: Assault Force](https://greyhoard.com/box/getting-started-with-space-marines-assault-force) | Starter Set | Current | 13 | 460 | $177.00 | $150.99 | GOOD VALUE |
 | [Combat Patrol: Space Marines - Strike Force Octavius](https://greyhoard.com/box/cp-space-marines) | Combat Patrol | Discontinued | 12 | 455 | $170.00 | $170.00 | FAIR VALUE |

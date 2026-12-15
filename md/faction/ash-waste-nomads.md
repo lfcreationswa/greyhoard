@@ -13,7 +13,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Necromunda: Ash Waste Nomads Dustback Helamites](https://greyhoard.com/box/necromunda-ash-waste-nomads-dustback-helamites) | Vehicle Box | Current | 4 | n/a | $55.00 | $47.99 | FAIR VALUE |
 | [Necromunda: Ash Waste Nomads War Party](https://greyhoard.com/box/necromunda-ash-waste-nomads-war-party) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Ash Wastes](https://greyhoard.com/box/necromunda-ash-wastes) | Boxed Game | Discontinued | 26 | n/a | $299.00 | not tracked | NOT SCORED |
-| [Necromunda: Ashwing Helamites](https://greyhoard.com/box/necromunda-ashwing-helamites) | Mount Box | Current | 3 | n/a | $55.00 | $47.99 | FAIR VALUE |
+| [Necromunda: Ashwing Helamites](https://greyhoard.com/box/necromunda-ashwing-helamites) | Mount Box | Current | 3 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Sha'dar Hunters & Arthromite Spinewyrms](https://greyhoard.com/box/necromunda-shadar-hunters-arthromite-spinewyrms) | Reinforcement Box | Current | 10 | n/a | $55.00 | $45.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

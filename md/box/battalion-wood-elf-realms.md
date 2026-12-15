@@ -6,17 +6,17 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 5.06 points per dollar at $170.01, 15% under MSRP, and 39.7% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 5.73 points per dollar at $150.00, 25% under MSRP, and 46.8% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 62 |
 | Points | 860 |
 | Games Workshop MSRP | $200.00 |
-| Best tracked price | $170.01 |
-| Discount vs MSRP | 15.0% |
-| Points per dollar | 5.06 |
-| Cost per model | $2.74 |
+| Best tracked price | $150.00 |
+| Discount vs MSRP | 25.0% |
+| Points per dollar | 5.73 |
+| Cost per model | $2.42 |
 | Buying contents separately | $282.00 |
 | Faction | [Wood Elf Realms](https://greyhoard.com/faction/wood-elf-realms.md) |
 
@@ -47,6 +47,7 @@ GREAT VALUE: 5.06 points per dollar at $170.01, 15% under MSRP, and 39.7% under 
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | $170.01 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/16515201919) |
+| Rogue Traders Gaming | $150.00 | In stock, product page checked Dec 15, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/battalion-wood-elf-realms) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F8BT1GBW?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/guides",
+      "destination": "/books",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides/:slug",
+      "destination": "/blog/:slug",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/index.md",
@@ -43,10 +55,6 @@
     {
       "source": "/books",
       "destination": "/snap/books.html"
-    },
-    {
-      "source": "/guides",
-      "destination": "/snap/guides.html"
     },
     {
       "source": "/blog",

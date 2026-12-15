@@ -10,7 +10,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Shambling Undead Team - Champions of Death](https://greyhoard.com/box/blood-bowl-shambling-undead-team-champions-of-death) | Team Box | Current | 14 | 880000 | $58.00 | $58.00 | FAIR VALUE |
+| [Shambling Undead Team - Champions of Death](https://greyhoard.com/box/blood-bowl-shambling-undead-team-champions-of-death) | Team Box | Current | 14 | 880000 | $58.00 | $49.95 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

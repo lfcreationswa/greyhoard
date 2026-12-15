@@ -13,9 +13,9 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Seekers of Silver](https://greyhoard.com/box/seekers-of-silver.md) | Regiment of Renown | Current | 5 | 380 | $97.50 | $82.88 | GREAT VALUE |
 | [Spearhead: Disciples of Tzeentch - Fluxblade Coven](https://greyhoard.com/box/aos-spearhead-disciples-of-tzeentch-fluxblade-coven) | Spearhead | Discontinued | 27 | n/a | $150.00 | not tracked | NOT SCORED |
 | [Spearhead: Disciples of Tzeentch - Tzaangor Warflock](https://greyhoard.com/box/aos-spearhead-tzeentch-tzaangor-warflock) | Spearhead | Current | 17 | n/a | $156.00 | $132.61 | GOOD VALUE |
-| [Arcane Cataclysm](https://greyhoard.com/box/arcane-cataclysm) | Battlebox | Discontinued | 55 | n/a | $220.00 | not tracked | NOT SCORED |
-| [Battleforce: Fatesworn Host](https://greyhoard.com/box/battleforce-fatesworn-host) | Battleforce | Discontinued | 35 | n/a | $210.00 | not tracked | NOT SCORED |
-| [Battleforce: Warpflame Cavalcade](https://greyhoard.com/box/battleforce-warpflame-cavalcade) | Battleforce | Discontinued | 39 | n/a | $250.00 | not tracked | NOT SCORED |
+| [Arcane Cataclysm](https://greyhoard.com/box/arcane-cataclysm) | Battlebox | Discontinued | 55 | 1300 | $220.00 | not tracked | NOT SCORED |
+| [Battleforce: Fatesworn Host](https://greyhoard.com/box/battleforce-fatesworn-host) | Battleforce | Discontinued | 35 | 1000 | $210.00 | not tracked | NOT SCORED |
+| [Battleforce: Warpflame Cavalcade](https://greyhoard.com/box/battleforce-warpflame-cavalcade) | Battleforce | Discontinued | 39 | 1280 | $250.00 | not tracked | NOT SCORED |
 | [The Coven of Thryx](https://greyhoard.com/box/the-coven-of-thryx) | Regiment of Renown | Discontinued | 14 | 270 | $80.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: The Eyes of the Nine](https://greyhoard.com/box/warhammer-underworlds-the-eyes-of-the-nine) | Warband Box | Discontinued | 6 | n/a | $30.00 | not tracked | NOT SCORED |
 

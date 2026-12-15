@@ -13,7 +13,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [The Red Revelation](https://greyhoard.com/box/the-red-revelation.md) | Regiment of Renown | Discontinued | 16 | 350 | $94.00 | $79.90 | GREAT VALUE |
 | [Spearhead: Blades of Khorne - Bloodbound Gore Pilgrims](https://greyhoard.com/box/bloodbound-gore-pilgrims) | Spearhead | Discontinued | 24 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Goreblade Warband](https://greyhoard.com/box/goreblade-warband-2025) | Army Box | Current | 19 | n/a | $105.00 | $105.00 | FAIR VALUE |
-| [Realm of Chaos: Wrath and Rapture](https://greyhoard.com/box/realm-of-chaos-wrath-and-rapture) | Battlebox | Discontinued | 38 | n/a | $160.00 | not tracked | NOT SCORED |
+| [Realm of Chaos: Wrath and Rapture](https://greyhoard.com/box/realm-of-chaos-wrath-and-rapture) | Battlebox | Discontinued | 38 | 970 | $160.00 | not tracked | NOT SCORED |
 | [Spearhead: Blades of Khorne - Fangs of the Blood God](https://greyhoard.com/box/sp-khorne-fangs) | Spearhead | Current | 19 | n/a | $156.00 | $127.51 | GOOD VALUE |
 | [Start Collecting! Goreblade Warband](https://greyhoard.com/box/start-collecting-goreblade-warband) | Start Collecting! | Discontinued | 19 | n/a | $95.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Garrek's Reavers](https://greyhoard.com/box/warhammer-underworlds-garreks-reavers) | Warband Box | Discontinued | 5 | n/a | $30.00 | not tracked | NOT SCORED |

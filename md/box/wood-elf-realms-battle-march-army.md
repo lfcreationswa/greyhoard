@@ -44,7 +44,7 @@ GREAT VALUE: 6.14 points per dollar at $97.75, 15% under MSRP. Numbers this stro
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $115.00 | Current US MSRP, Complete Battle March army (incl. general). No affiliate program |
+| Games Workshop | $115.00 | Current US MSRP, Complete Battle March army (incl. general). No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/wood-elf-realms-battle-march-army-2026) |
 | Miniature Market | $97.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-The-Old-World-Wood-Elf-Realms-Battle-March-Army/GW-13-110-2026) |
 | Noble Knight Games | - | Exact product page surfaced in search Dec 10, 2026 but could not be opened for verification (fetch rate-limited); snippet price/stock not published as verified and page not linked |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |

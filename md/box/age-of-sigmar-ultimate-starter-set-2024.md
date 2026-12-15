@@ -47,7 +47,7 @@ GREAT VALUE: 4.86 points per dollar at $195.50, 15% under MSRP. Numbers this str
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $230.00 | Current MSRP, Two-player Spearhead starter set (4th edition, 2024; rebranded Spearhead Starter Set). No affiliate program |
+| Games Workshop | $230.00 | Current MSRP, Two-player Spearhead starter set (4th edition, 2024; rebranded Spearhead Starter Set). No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/age-of-sigmar-ultimate-starter-set-2024-eng) |
 | Miniature Market | $195.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/age-sigmar-ultimate-starter-set-gw-80-01-2024.html) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) ; no GBP figure published as verified |

@@ -21,7 +21,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Boarding Patrol: Necrons](https://greyhoard.com/box/boarding-patrol-necrons) | Boarding Patrol | Discontinued | 27 | 360 | $130.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Necrons (2021)](https://greyhoard.com/box/combat-patrol-necrons-2021) | Combat Patrol | Discontinued | 15 | 405 | $140.00 | not tracked | NOT SCORED |
 | [Battleforce: Hypercrypt Legion](https://greyhoard.com/box/hypercrypt-legion) | Battleforce | Discontinued | 25 | 715 | $240.00 | not tracked | NOT SCORED |
-| [Kill Team: Canoptek Circle](https://greyhoard.com/box/kill-team-canoptek-circle) | Kill Team | Current | 8 | n/a | $81.00 | $68.35 | GOOD VALUE |
+| [Kill Team: Canoptek Circle](https://greyhoard.com/box/kill-team-canoptek-circle) | Kill Team | Current | 8 | n/a | $81.00 | $67.76 | GOOD VALUE |
 | [Kill Team: Hierotek Circle](https://greyhoard.com/box/kill-team-hierotek-circle) | Kill Team | Discontinued | 8 | n/a | $81.00 | not tracked | NOT SCORED |
 | [Kill Team: The Exalted Scythe](https://greyhoard.com/box/kill-team-the-exalted-scythe) | Kill Team | Discontinued | 5 | n/a | $60.00 | not tracked | NOT SCORED |
 | [Kill Team: Tomb World](https://greyhoard.com/box/kt-tomb-world) | Kill Team | Discontinued | 31 | n/a | $250.00 | not tracked | NOT SCORED |

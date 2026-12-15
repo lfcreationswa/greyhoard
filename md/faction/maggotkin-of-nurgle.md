@@ -13,7 +13,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Battleforce: Plaguesworn Host](https://greyhoard.com/box/battleforce-plaguesworn-host) | Battleforce | Current | 42 | 910 | $255.00 | $216.99 | GREAT VALUE |
 | [Spearhead: Maggotkin of Nurgle - Bubonic Cell](https://greyhoard.com/box/aos-spearhead-maggotkin-bubonic-cell) | Spearhead | Current | 18 | n/a | $156.00 | $128.95 | GOOD VALUE |
 | [Spearhead: Maggotkin of Nurgle - Bleak Host](https://greyhoard.com/box/aos-spearhead-maggotkin-of-nurgle-bleak-host) | Spearhead | Discontinued | 18 | n/a | $150.00 | not tracked | NOT SCORED |
-| [Battleforce: Shudderblight Cyst](https://greyhoard.com/box/battleforce-shudderblight-cyst) | Battleforce | Discontinued | 20 | n/a | $240.00 | not tracked | NOT SCORED |
+| [Battleforce: Shudderblight Cyst](https://greyhoard.com/box/battleforce-shudderblight-cyst) | Battleforce | Discontinued | 20 | 760 | $240.00 | not tracked | NOT SCORED |
 | [Phulgoth's Shudderhood](https://greyhoard.com/box/phulgoths-shudderhood) | Regiment of Renown | Discontinued | 8 | 460 | $130.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Grandfather's Gardeners](https://greyhoard.com/box/warhammer-underworlds-grandfathers-gardeners) | Warband Box | Current | 5 | n/a | $45.00 | $39.95 | FAIR VALUE |
 | [Warhammer Underworlds: The Wurmspat](https://greyhoard.com/box/warhammer-underworlds-the-wurmspat) | Warband Box | Discontinued | 3 | n/a | $30.00 | not tracked | NOT SCORED |

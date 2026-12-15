@@ -11,7 +11,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Solar Auxilia Combined Arms Battle Group](https://greyhoard.com/box/legions-imperialis-solar-auxilia-combined-arms-battle-group.md) | Battle Group | Current | 76 | 1923 | $215.00 | $182.75 | GREAT VALUE |
-| [Solar Auxilia Combat Force](https://greyhoard.com/box/legions-imperialis-solar-auxilia-combat-force) | Combat Force | Current | 67 | 1257 | $170.00 | $150.99 | GREAT VALUE |
+| [Solar Auxilia Combat Force](https://greyhoard.com/box/legions-imperialis-solar-auxilia-combat-force) | Combat Force | Current | 67 | 1257 | $170.00 | $145.95 | GREAT VALUE |
 | [Solar Auxilia Support](https://greyhoard.com/box/legions-imperialis-solar-auxilia-support) | Formation | Current | 28 | 362 | $53.00 | $45.05 | GREAT VALUE |
 | [Solar Auxilia Infantry](https://greyhoard.com/box/legions-imperialis-solar-auxilia-infantry) | Formation | Current | 26 | 244 | $53.00 | $46.75 | GREAT VALUE |
 | [Combat Force: Solar Auxilia](https://greyhoard.com/box/hh-cf-solar-auxilia) | Combat Force | Current | 28 | n/a | $177.00 | $150.45 | GOOD VALUE |

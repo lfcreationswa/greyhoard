@@ -6,17 +6,17 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 6.68 points per dollar at $216.99, 14.9% under MSRP, and 41.2% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 6.69 points per dollar at $216.75, 15% under MSRP, and 41.2% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 33 |
 | Points | 1450 |
 | Games Workshop MSRP | $255.00 |
-| Best tracked price | $216.99 |
-| Discount vs MSRP | 14.9% |
-| Points per dollar | 6.68 |
-| Cost per model | $6.58 |
+| Best tracked price | $216.75 |
+| Discount vs MSRP | 15.0% |
+| Points per dollar | 6.69 |
+| Cost per model | $6.57 |
 | Buying contents separately | $368.75 |
 | Faction | [Nighthaunt](https://greyhoard.com/faction/nighthaunt.md) |
 
@@ -47,6 +47,7 @@ GREAT VALUE: 6.68 points per dollar at $216.99, 14.9% under MSRP, and 41.2% unde
 | Miniature Market | $216.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Nighthaunt-Battleforce-Court-of-the-Undying-King-New-Arrival/GW-71-911-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
+| GameNerdz | $216.75 | In stock, product page checked Dec 15, 2026 [Listing](https://www.gamenerdz.com/warhammer-age-of-sigmar-nighthaunt-battleforce-court-of-the-undying-king) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR2WD1JD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

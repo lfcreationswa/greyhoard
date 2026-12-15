@@ -47,7 +47,7 @@ GREAT VALUE: 11.72 points per dollar at $36.00, 32.1% under MSRP. Numbers this s
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $53.00 | Launch/last-verified MSRP, Formation box (epic scale, no rules). No affiliate program |
+| Games Workshop | $53.00 | Launch/last-verified MSRP, Formation box (epic scale, no rules). No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/legions-imperialis-mechanicum-infantry-2025) |
 | Miniature Market | $47.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/legions-imperialis-mechanicum-infantry-gw-03-78.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |

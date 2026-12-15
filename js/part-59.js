@@ -60,7 +60,7 @@ function whyLine(b,sepSave,over){
  if(b.score==="NOT SCORED")return head+"no tracked retailer price right now, so no verdict is published rather than a guessed one."+(b.msrp!=null?" MSRP "+money(b.msrp)+" shown for reference.":" No US MSRP is established either, so there is nothing honest to score against.");
  if(over)return head+"the best tracked price, "+money(b.best)+", is "+fmtPct(b.discExact)+"% over the "+money(b.msrp)+" MSRP"+(b.ppd!=null?", and even "+b.ppd.toFixed(2)+" points per dollar does not excuse a markup":"")+". Do not pay over MSRP for this box, wait for a restock or a reprint, or buy the contents separately.";
  var core;
- if(b.bandBasis==="ppd")core=(b.bandScore==="POOR VALUE"?"only ":"")+b.ppd.toFixed(2)+" points per dollar at "+money(b.best)+", "+discPhrase(b)+(sepSave!=null?", and "+sepPhrase(sepSave):"");
+ if(b.bandBasis==="ppd")core=(b.bandScore==="POOR VALUE"?"only ":"")+b.ppd.toFixed(2)+" points per dollar at "+money(b.best)+", "+discPhrase(b)+(sepSave!=null&&sepSave>0?", and "+sepPhrase(sepSave):"");
  else if(b.bandBasis==="sep")core=(sepSave>=0?(b.bandScore==="POOR VALUE"?"only ":"")+sepSave.toFixed(1)+"% under buying the contents separately ("+money(b.best)+" against "+money(b.sep)+" in separate kits)":money(b.best)+" is "+(-sepSave).toFixed(1)+"% more than the "+money(b.sep)+" separate-kit cost")+", "+discPhrase(b);
  else core=money(b.best)+" is "+discPhrase(b)+(b.msrp!=null&&b.disc!==0?" ("+money(b.msrp)+")":"");
  if(b.modifier)return head+core+". Lifted from "+b.bandScore+" because "+b.modifier;
@@ -72,7 +72,7 @@ BOXES.forEach(function(b){var basis=b.best==null?b.msrp:b.best;b.gppd=(b.gameId=
  if(b.best==null){bandScore="NOT SCORED";b.bandBasis="none"}
  else if(over){bandScore="POOR VALUE";b.bandBasis="over"}
  else if(b.ppd!=null){b.bandBasis="ppd";bandScore=b.ppd>=3.4&&b.discExact!=null&&b.discExact>=10-1e-9?"GREAT VALUE":b.ppd>=3.0?"GOOD VALUE":b.ppd>=2.6?"FAIR VALUE":"POOR VALUE"}
- else if(sepSave!=null){b.bandBasis="sep";bandScore=sepSave>=45&&b.discExact!=null&&b.discExact>=10-1e-9?"GREAT VALUE":sepSave>=30?"GOOD VALUE":sepSave>=15?"FAIR VALUE":"POOR VALUE"}
+ else if(sepSave!=null&&sepSave>0){b.bandBasis="sep";bandScore=sepSave>=45&&b.discExact!=null&&b.discExact>=10-1e-9?"GREAT VALUE":sepSave>=30?"GOOD VALUE":sepSave>=15?"FAIR VALUE":"POOR VALUE"}
  else{b.bandBasis="disc";bandScore=b.discExact!=null&&b.discExact>=25-1e-9?"GREAT VALUE":b.discExact!=null&&b.discExact>=15-1e-9?"GOOD VALUE":"FAIR VALUE"}
  b.bandScore=bandScore;b.score=bandScore;
  if(COHESION[b.id]&&bandScore==="POOR VALUE"&&!over){b.score="FAIR VALUE";b.modifier=COHESION[b.id]}

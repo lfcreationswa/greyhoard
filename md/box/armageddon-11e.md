@@ -6,7 +6,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 5.88 points per dollar at $250.75, 15% under MSRP. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 5.88 points per dollar at $250.75, 15% under MSRP, and 58.1% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
@@ -17,6 +17,7 @@ GREAT VALUE: 5.88 points per dollar at $250.75, 15% under MSRP. Numbers this str
 | Discount vs MSRP | 15.0% |
 | Points per dollar | 5.88 |
 | Cost per model | $4.11 |
+| Buying contents separately | $598.50 |
 | Faction | [Space Marines](https://greyhoard.com/faction/space-marines.md) |
 
 ## Contents

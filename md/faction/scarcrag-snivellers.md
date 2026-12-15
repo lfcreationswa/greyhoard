@@ -10,7 +10,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Goblin Team - Scarcrag Snivellers](https://greyhoard.com/box/blood-bowl-goblin-team-scarcrag-snivellers) | Team Box | Current | 12 | 480000 | $58.00 | $53.94 | FAIR VALUE |
+| [Goblin Team - Scarcrag Snivellers](https://greyhoard.com/box/blood-bowl-goblin-team-scarcrag-snivellers) | Team Box | Current | 12 | 480000 | $58.00 | $49.30 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

@@ -10,7 +10,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Human Team - Reikland Reavers](https://greyhoard.com/box/blood-bowl-human-team-reikland-reavers) | Team Box | Current | 12 | 760000 | $58.00 | $58.00 | FAIR VALUE |
+| [Human Team - Reikland Reavers](https://greyhoard.com/box/blood-bowl-human-team-reikland-reavers) | Team Box | Current | 12 | 760000 | $58.00 | $49.30 | GOOD VALUE |
 | [Blood Bowl (2016 Edition) Boxed Game](https://greyhoard.com/box/blood-bowl-2016-edition-boxed-game) | Boxed Game | Discontinued | 24 | 1520000 | $99.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

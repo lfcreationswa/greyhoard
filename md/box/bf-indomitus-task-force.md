@@ -6,17 +6,17 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 3.50 points per dollar at $216.99, 14.9% under MSRP, and 42.9% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 3.51 points per dollar at $216.75, 15% under MSRP, and 43.0% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 23 |
 | Points | 760 |
 | Games Workshop MSRP | $255.00 |
-| Best tracked price | $216.99 |
-| Discount vs MSRP | 14.9% |
-| Points per dollar | 3.50 |
-| Cost per model | $9.43 |
+| Best tracked price | $216.75 |
+| Discount vs MSRP | 15.0% |
+| Points per dollar | 3.51 |
+| Cost per model | $9.42 |
 | Buying contents separately | $380.00 |
 | Faction | [Space Marines](https://greyhoard.com/faction/space-marines.md) |
 
@@ -49,6 +49,7 @@ GREAT VALUE: 3.50 points per dollar at $216.99, 14.9% under MSRP, and 42.9% unde
 | Miniature Market | $216.99 | No out-of-stock flag right now, price used for the value math. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Space-Marines-Battleforce-Indomitus-Task-Force-New-Arrival/GW-48-105-2026) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £136.00 | In stock (10+ at check), UK price in GBP (RRP £160.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/wargames-and-miniatures/sci-fi-miniatures-games/warhammer-40k/space-marines/space-marines-battleforce-indomitus-task-force) |
+| Treasure Trove Keep | $216.75 | In stock, product page checked Dec 15, 2026 [Listing](https://www.treasuretrovekeep.com/products/space-marines-battleforce-indomitus-task-force) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR39Y5JK?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

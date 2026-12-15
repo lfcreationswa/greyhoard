@@ -11,7 +11,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Battleforce: Iliathan Warhost](https://greyhoard.com/box/battleforce-iliathan-warhost) | Battleforce | Discontinued | 37 | 990 | $250.00 | $214.95 | GREAT VALUE |
-| [Battleforce: Vanari Shining Host](https://greyhoard.com/box/battleforce-vanari-shining-host) | Battleforce | Discontinued | 23 | n/a | $210.00 | not tracked | NOT SCORED |
+| [Battleforce: Vanari Shining Host](https://greyhoard.com/box/battleforce-vanari-shining-host) | Battleforce | Discontinued | 23 | 810 | $210.00 | not tracked | NOT SCORED |
 | [Spearhead: Lumineth Realm-lords - Glittering Phalanx](https://greyhoard.com/box/glittering-phalanx) | Spearhead | Discontinued | 26 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Spearhead: Lumineth Realm-lords - Hurakan Vanguard](https://greyhoard.com/box/sp-lumineth-hurakan.md) | Spearhead | Current | 17 | n/a | $156.00 | $128.95 | GREAT VALUE |
 | [Warcry: Lumineth Realm-lords](https://greyhoard.com/box/warcry-lumineth-realm-lords) | Warband Box | Discontinued | 15 | 1250 | $80.00 | not tracked | NOT SCORED |

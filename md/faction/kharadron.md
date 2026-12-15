@@ -10,11 +10,11 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Aether War](https://greyhoard.com/box/aether-war) | Battlebox | Discontinued | 18 | n/a | $185.00 | not tracked | NOT SCORED |
-| [Battleforce: Barak-Nar Skyfleet](https://greyhoard.com/box/battleforce-barak-nar-skyfleet) | Battleforce | Discontinued | 10 | n/a | $210.00 | not tracked | NOT SCORED |
+| [Aether War](https://greyhoard.com/box/aether-war) | Battlebox | Discontinued | 18 | 910 | $185.00 | not tracked | NOT SCORED |
+| [Battleforce: Barak-Nar Skyfleet](https://greyhoard.com/box/battleforce-barak-nar-skyfleet) | Battleforce | Discontinued | 10 | 1000 | $210.00 | not tracked | NOT SCORED |
 | [Spearhead: Kharadron Overlords - Skyhammer Task Force](https://greyhoard.com/box/skyhammer-task-force) | Spearhead | Discontinued | 15 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Spearhead: Kharadron Overlords - Grundstok Trailblazers](https://greyhoard.com/box/sp-kharadron-grundstok) | Spearhead | Current | 10 | n/a | $156.00 | $128.95 | GOOD VALUE |
-| [Start Collecting! Kharadron Overlords](https://greyhoard.com/box/start-collecting-kharadron-overlords) | Start Collecting! | Discontinued | 10 | n/a | $95.00 | not tracked | NOT SCORED |
+| [Start Collecting! Kharadron Overlords](https://greyhoard.com/box/start-collecting-kharadron-overlords) | Start Collecting! | Discontinued | 10 | 550 | $95.00 | not tracked | NOT SCORED |
 | [Warcry: Kharadron Overlords](https://greyhoard.com/box/warcry-kharadron-overlords) | Warband Box | Discontinued | 8 | 1195 | $65.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Thundrik's Profiteers](https://greyhoard.com/box/warhammer-underworlds-thundriks-profiteers) | Warband Box | Discontinued | 5 | n/a | $30.00 | not tracked | NOT SCORED |
 

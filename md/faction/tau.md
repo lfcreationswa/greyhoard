@@ -20,7 +20,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Combat Patrol: Kroot](https://greyhoard.com/box/cp-kroot) | Combat Patrol | Discontinued | 17 | 285 | $170.00 | not tracked | NOT SCORED |
 | [Battleforce: Farsight Cadre](https://greyhoard.com/box/farsight-cadre) | Battleforce | Discontinued | 16 | 425 | $250.00 | not tracked | NOT SCORED |
 | [Kill Team: Advance Team Starpulse](https://greyhoard.com/box/kill-team-advance-team-starpulse) | Kill Team | Discontinued | 12 | n/a | $60.00 | not tracked | NOT SCORED |
-| [Kill Team: Farstalker Kinband](https://greyhoard.com/box/kill-team-farstalker-kinband) | Kill Team | Current | 12 | n/a | $69.00 | $59.95 | FAIR VALUE |
+| [Kill Team: Farstalker Kinband](https://greyhoard.com/box/kill-team-farstalker-kinband) | Kill Team | Current | 12 | n/a | $69.00 | $58.65 | GOOD VALUE |
 | [Kill Team: Pathfinders](https://greyhoard.com/box/kill-team-pathfinders) | Kill Team | Discontinued | 13 | n/a | $70.00 | not tracked | NOT SCORED |
 | [Kill Team: XV26 Stealth Battlesuits](https://greyhoard.com/box/kill-team-xv26-stealth-battlesuits) | Kill Team | Current | 8 | n/a | $72.00 | $62.10 | FAIR VALUE |
 | [Kill Team: Dead Silence](https://greyhoard.com/box/kt-dead-silence) | Kill Team | Discontinued | 14 | n/a | $112.00 | not tracked | NOT SCORED |

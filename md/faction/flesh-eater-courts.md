@@ -10,9 +10,9 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Charnelgrand Jury - Flesh-eater Courts](https://greyhoard.com/box/aos-battleforce-flesh-eater-courts-charnelgrand-jury) | Battleforce | Discontinued | 23 | n/a | $240.00 | not tracked | NOT SCORED |
+| [Battleforce: Charnelgrand Jury - Flesh-eater Courts](https://greyhoard.com/box/aos-battleforce-flesh-eater-courts-charnelgrand-jury) | Battleforce | Discontinued | 23 | 800 | $240.00 | not tracked | NOT SCORED |
 | [Spearhead: Flesh-eater Courts - Carrion Retainers](https://greyhoard.com/box/aos-spearhead-flesh-eater-courts-carrion-retainers) | Spearhead | Discontinued | 15 | n/a | $145.00 | not tracked | NOT SCORED |
-| [Carrion Empire](https://greyhoard.com/box/carrion-empire) | Battlebox | Discontinued | 33 | n/a | $160.00 | not tracked | NOT SCORED |
+| [Carrion Empire](https://greyhoard.com/box/carrion-empire) | Battlebox | Discontinued | 33 | 1090 | $160.00 | not tracked | NOT SCORED |
 | [Flesh-eater Courts Army Set](https://greyhoard.com/box/flesh-eater-courts-army-set) | Army Box | Discontinued | 25 | 630 | $200.00 | not tracked | NOT SCORED |
 | [Jerrion's Delegation](https://greyhoard.com/box/jerrions-delegation) | Regiment of Renown | Discontinued | 27 | 480 | $130.00 | not tracked | NOT SCORED |
 | [Spearhead: Flesh-eater Courts - Charnel Watch](https://greyhoard.com/box/sp-fec-charnel-watch) | Spearhead | Current | 17 | n/a | $156.00 | $132.60 | GOOD VALUE |

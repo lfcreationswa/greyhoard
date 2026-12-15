@@ -10,7 +10,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Warriors of Chaos: Battle March Army](https://greyhoard.com/box/warriors-of-chaos-battle-march-army) | Battle March Army | Current | 38 | 600 | $190.00 | $187.20 | GOOD VALUE |
+| [Warriors of Chaos: Battle March Army](https://greyhoard.com/box/warriors-of-chaos-battle-march-army) | Battle March Army | Current | 38 | 600 | $190.00 | $161.50 | GREAT VALUE |
 | [Battalion: Warriors of Chaos](https://greyhoard.com/box/battalion-warriors-of-chaos) | Battalion | Current | 44 | 906 | $195.00 | not tracked | NOT SCORED |
 | [Chaos Marauders Army Reinforcement Set](https://greyhoard.com/box/chaos-marauders-army-reinforcement-set) | Army Reinforcement Set | Current | 50 | 360 | $180.00 | not tracked | NOT SCORED |
 | [Warhammer: The Old World Core Set](https://greyhoard.com/box/old-world-core-set) | Core Set | Current | 54 | 1200 | $250.00 | not tracked | NOT SCORED |

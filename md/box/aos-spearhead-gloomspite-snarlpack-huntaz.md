@@ -42,7 +42,7 @@ GREAT VALUE: 47.8% under buying the contents separately ($132.60 against $254.00
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $156.00 | US MSRP baseline, no affiliate program |
+| Games Workshop | $156.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-CA/shop/spearhead-gloomspite-gitz-snarlpack-huntaz-2025) |
 | Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026. [Listing](https://www.miniaturemarket.com/Age-of-Sigmar-Spearhead-Gloomspite-Gitz-Snarlpack-Huntaz/GW-70-894) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £80.75 | In stock (5 at check), UK price in GBP (RRP £95.00), checked Dec 15, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/moonclan-grots/spearhead-snarlpack-huntaz) |

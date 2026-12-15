@@ -14,13 +14,13 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Battleforce: Legion of Damnation](https://greyhoard.com/box/battleforce-legion-of-damnation.md) | Battleforce | Current | 24 | 1090 | $255.00 | $216.75 | GREAT VALUE |
 | [Abraxia's Varanspear](https://greyhoard.com/box/abraxias-varanspear) | Value bundle | Discontinued | 4 | 520 | $160.00 | not tracked | NOT SCORED |
 | [Spearhead: Slaves to Darkness - Bloodwind Legion](https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion) | Spearhead | Discontinued | 17 | n/a | $145.00 | $132.60 | GOOD VALUE |
-| [Battleforce: Warhorde of Eternus](https://greyhoard.com/box/battleforce-warhorde-of-eternus) | Battleforce | Discontinued | 24 | n/a | $220.00 | not tracked | NOT SCORED |
+| [Battleforce: Warhorde of Eternus](https://greyhoard.com/box/battleforce-warhorde-of-eternus) | Battleforce | Discontinued | 24 | 980 | $220.00 | not tracked | NOT SCORED |
 | [Darkoath Army Set](https://greyhoard.com/box/darkoath-army-set) | Army Box | Discontinued | 27 | 500 | $200.00 | not tracked | NOT SCORED |
 | [Godsworn Warband](https://greyhoard.com/box/godsworn-warband) | Battleforce | Discontinued | 29 | n/a | $170.00 | not tracked | NOT SCORED |
 | [Hargax's Pit-beasts](https://greyhoard.com/box/hargaxs-pit-beasts) | Regiment of Renown | Discontinued | 3 | 350 | $110.00 | not tracked | NOT SCORED |
 | [Slaves to Darkness Army Set](https://greyhoard.com/box/slaves-to-darkness-army-set) | Army Box | Discontinued | 14 | 880 | $200.00 | not tracked | NOT SCORED |
 | [Spearhead: Slaves to Darkness - Darkoath Raiders](https://greyhoard.com/box/sp-slaves-darkoath.md) | Spearhead | Current | 26 | n/a | $156.00 | $112.10 | GREAT VALUE |
-| [Start Collecting! Slaves to Darkness](https://greyhoard.com/box/start-collecting-slaves-to-darkness) | Start Collecting! | Discontinued | 16 | n/a | $95.00 | not tracked | NOT SCORED |
+| [Start Collecting! Slaves to Darkness](https://greyhoard.com/box/start-collecting-slaves-to-darkness) | Start Collecting! | Discontinued | 16 | 600 | $95.00 | not tracked | NOT SCORED |
 | [Start Collecting! Slaves to Darkness](https://greyhoard.com/box/start-collecting-slaves-to-darkness-2016) | Start Collecting! | Discontinued | 19 | n/a | $90.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Despoilers and Daemons](https://greyhoard.com/box/warhammer-underworlds-despoilers-and-daemons) | Warband Bundle | Current | 16 | n/a | $105.00 | $89.25 | GOOD VALUE |
 | [Warhammer Underworlds: Gnarlwood](https://greyhoard.com/box/warhammer-underworlds-gnarlwood) | Core Set | Discontinued | 9 | n/a | $95.00 | not tracked | NOT SCORED |

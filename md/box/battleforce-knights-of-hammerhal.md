@@ -41,7 +41,7 @@ GREAT VALUE: 3.83 points per dollar at $216.99, 14.9% under MSRP, and 42.3% unde
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $255.00 | Current MSRP, Christmas 2026 Battleforce, released Nov 27, 2026, while stocks last. No affiliate program |
+| Games Workshop | $255.00 | Current MSRP, Christmas 2026 Battleforce, released Nov 27, 2026, while stocks last. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/cities-of-sigmar-knights-of-hammerhal-2026) |
 | Miniature Market | $216.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Cities-of-Sigmar-Battleforce-Knights-of-Hammerhal-New-Arrival/GW-71-861-2026) |
 | Noble Knight Games | $229.95 | In stock, product page checked Dec 13, 2026 [Listing](https://eu.nobleknight.com/P/2148558945/Battleforce---Knights-of-Hammerhal) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price Not used in USD value math. |

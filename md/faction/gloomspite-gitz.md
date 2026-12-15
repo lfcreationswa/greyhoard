@@ -14,13 +14,13 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Spearhead: Gloomspite Gitz - Bad Moon Madmob](https://greyhoard.com/box/aos-spearhead-gloomspite-gitz-bad-moon-madmob) | Spearhead | Discontinued | 34 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Spearhead: Gloomspite Gitz - Snarlpack Huntaz](https://greyhoard.com/box/aos-spearhead-gloomspite-snarlpack-huntaz.md) | Spearhead | Current | 11 | n/a | $156.00 | $132.60 | GREAT VALUE |
 | [Battleforce: Dankhold Rampage](https://greyhoard.com/box/battleforce-dankhold-rampage) | Battleforce | Discontinued | 11 | 980 | $250.00 | not tracked | NOT SCORED |
-| [Battleforce: Fungal Loonhorde](https://greyhoard.com/box/battleforce-fungal-loonhorde) | Battleforce | Discontinued | 23 | n/a | $200.00 | not tracked | NOT SCORED |
-| [Battleforce: Stampeding Squigalanche](https://greyhoard.com/box/battleforce-stampeding-squigalanche) | Battleforce | Discontinued | 25 | n/a | $210.00 | not tracked | NOT SCORED |
+| [Battleforce: Fungal Loonhorde](https://greyhoard.com/box/battleforce-fungal-loonhorde) | Battleforce | Discontinued | 23 | 830 | $200.00 | not tracked | NOT SCORED |
+| [Battleforce: Stampeding Squigalanche](https://greyhoard.com/box/battleforce-stampeding-squigalanche) | Battleforce | Discontinued | 25 | 590 | $210.00 | not tracked | NOT SCORED |
 | [Braggit's Bottle-snatchaz](https://greyhoard.com/box/braggits-bottle-snatchaz) | Regiment of Renown | Discontinued | 28 | 480 | $130.00 | not tracked | NOT SCORED |
 | [Caveshroom Loonz](https://greyhoard.com/box/caveshroom-loonz) | Battleforce | Discontinued | 21 | n/a | $185.00 | not tracked | NOT SCORED |
-| [Looncurse](https://greyhoard.com/box/looncurse) | Battlebox | Discontinued | 37 | n/a | $160.00 | not tracked | NOT SCORED |
-| [Start Collecting! Gloomspite Gitz](https://greyhoard.com/box/start-collecting-gloomspite-gitz) | Start Collecting! | Discontinued | 16 | n/a | $95.00 | not tracked | NOT SCORED |
-| [Trugg's Great Troggherd](https://greyhoard.com/box/truggs-great-troggherd) | Value bundle | Discontinued | 7 | n/a | $150.00 | not tracked | NOT SCORED |
+| [Looncurse](https://greyhoard.com/box/looncurse) | Battlebox | Discontinued | 37 | 830 | $160.00 | not tracked | NOT SCORED |
+| [Start Collecting! Gloomspite Gitz](https://greyhoard.com/box/start-collecting-gloomspite-gitz) | Start Collecting! | Discontinued | 16 | 340 | $95.00 | not tracked | NOT SCORED |
+| [Trugg's Great Troggherd](https://greyhoard.com/box/truggs-great-troggherd) | Value bundle | Discontinued | 7 | 680 | $150.00 | not tracked | NOT SCORED |
 | [Warcry: Gloomspite Gitz](https://greyhoard.com/box/warcry-gloomspite-gitz) | Warband Box | Discontinued | 13 | 2250 | $50.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Borgit's Beastgrabbaz](https://greyhoard.com/box/warhammer-underworlds-borgits-beastgrabbaz) | Warband Box | Current | 5 | n/a | $44.00 | $39.95 | FAIR VALUE |
 | [Warhammer Underworlds: Brutes and Bandits](https://greyhoard.com/box/warhammer-underworlds-brutes-and-bandits) | Warband Bundle | Current | 20 | n/a | $105.00 | $89.25 | GOOD VALUE |

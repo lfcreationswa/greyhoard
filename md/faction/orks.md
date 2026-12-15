@@ -11,7 +11,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Getting Started with Orks: 'Ardmob](https://greyhoard.com/box/getting-started-with-orks-ardmob) | Starter Set | Current | 33 | 445 | $177.00 | $150.45 | FAIR VALUE |
-| [Battleforce: Armoured Blitzmob](https://greyhoard.com/box/bf-armoured-blitzmob) | Battleforce | Current | 18 | 615 | $255.00 | $216.99 | FAIR VALUE |
+| [Battleforce: Armoured Blitzmob](https://greyhoard.com/box/bf-armoured-blitzmob) | Battleforce | Current | 18 | 615 | $255.00 | $216.75 | FAIR VALUE |
 | [Armageddon Battalion: Orks](https://greyhoard.com/box/armageddon-battalion-orks) | Battalion | Discontinued | 8 | 335 | $170.00 | $150.99 | FAIR VALUE |
 | [Battleforce: Beast Snagga Stampede](https://greyhoard.com/box/battleforce-beast-snagga-stampede) | Battleforce | Discontinued | 19 | 615 | $230.00 | not tracked | NOT SCORED |
 | [Battleforce: Killdakka Warband](https://greyhoard.com/box/battleforce-killdakka-warband) | Battleforce | Discontinued | 40 | 650 | $210.00 | not tracked | NOT SCORED |
@@ -25,7 +25,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Kill Team: Krogskull's Boyz](https://greyhoard.com/box/kill-team-krogskulls-boyz) | Kill Team | Discontinued | 5 | n/a | $60.00 | not tracked | NOT SCORED |
 | [Kill Team: Toofrippa's Krew](https://greyhoard.com/box/kill-team-toofrippas-krew) | Kill Team | Discontinued | 5 | n/a | $65.00 | not tracked | NOT SCORED |
 | [Kill Team: Brutal and Cunning](https://greyhoard.com/box/kt-brutal-and-cunning) | Kill Team | Discontinued | 19 | n/a | $140.00 | not tracked | NOT SCORED |
-| [Kill Team: Wrecka Krew](https://greyhoard.com/box/kt-wrecka-krew) | Kill Team | Current | 8 | n/a | $72.00 | $61.99 | FAIR VALUE |
+| [Kill Team: Wrecka Krew](https://greyhoard.com/box/kt-wrecka-krew) | Kill Team | Current | 8 | n/a | $72.00 | $61.20 | GOOD VALUE |
 | [Orks Spearhead Detachment](https://greyhoard.com/box/orks-spearhead-detachment) | Apocalypse Detachment | Discontinued | 10 | 695 | $170.00 | not tracked | NOT SCORED |
 | [Start Collecting! Orks](https://greyhoard.com/box/start-collecting-orks) | Start Collecting! | Discontinued | 19 | 370 | $90.00 | not tracked | NOT SCORED |
 

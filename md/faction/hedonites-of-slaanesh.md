@@ -14,7 +14,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Accursed Reflection](https://greyhoard.com/box/accursed-reflection) | Regiment of Renown | Current | 4 | 130 | $82.00 | $70.65 | POOR VALUE |
 | [Spearhead: Hedonites of Slaanesh - Epicurean Revellers](https://greyhoard.com/box/aos-spearhead-hedonites-epicurean-revellers) | Spearhead | Current | 31 | n/a | $156.00 | $132.60 | GOOD VALUE |
 | [Spearhead: Hedonites of Slaanesh - Blades of the Lurid Dream](https://greyhoard.com/box/aos-spearhead-hedonites-of-slaanesh-blades-of-the-lurid-dream) | Spearhead | Discontinued | 20 | n/a | $150.00 | not tracked | NOT SCORED |
-| [Battleforce: Sybarite Blade-Carnival](https://greyhoard.com/box/battleforce-sybarite-blade-carnival) | Battleforce | Discontinued | 30 | n/a | $210.00 | not tracked | NOT SCORED |
+| [Battleforce: Sybarite Blade-Carnival](https://greyhoard.com/box/battleforce-sybarite-blade-carnival) | Battleforce | Discontinued | 30 | 800 | $210.00 | not tracked | NOT SCORED |
 | [Warcry: Slaanesh Sybarites](https://greyhoard.com/box/warcry-slaanesh-sybarites) | Warband Box | Discontinued | 16 | 1615 | $80.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

@@ -19,7 +19,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Boarding Patrol: Adeptus Mechanicus](https://greyhoard.com/box/boarding-patrol-adeptus-mechanicus) | Boarding Patrol | Discontinued | 19 | 315 | $140.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Adeptus Mechanicus (2021)](https://greyhoard.com/box/combat-patrol-adeptus-mechanicus-2021) | Combat Patrol | Discontinued | 15 | 410 | $140.00 | not tracked | NOT SCORED |
 | [Forgebane](https://greyhoard.com/box/forgebane) | Battlebox | Discontinued | 27 | 725 | $160.00 | not tracked | NOT SCORED |
-| [Kill Team: Battleclade](https://greyhoard.com/box/kill-team-battleclade) | Kill Team | Current | 10 | n/a | $76.00 | $64.60 | GOOD VALUE |
+| [Kill Team: Battleclade](https://greyhoard.com/box/kill-team-battleclade) | Kill Team | Current | 10 | n/a | $76.00 | $62.48 | GOOD VALUE |
 | [Kill Team: Starter Set (2018)](https://greyhoard.com/box/kill-team-starter-set-2018) | Kill Team | Discontinued | 20 | n/a | $130.00 | not tracked | NOT SCORED |
 | [Kill Team: Theta-7 Acquisitus](https://greyhoard.com/box/kill-team-theta-7-acquisitus) | Kill Team | Discontinued | 6 | n/a | $65.00 | not tracked | NOT SCORED |
 | [Kill Team: Typhon](https://greyhoard.com/box/kt-typhon) | Kill Team | Discontinued | 26 | n/a | $170.00 | not tracked | NOT SCORED |

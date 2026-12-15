@@ -20,7 +20,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Combat Patrol: Tyranids (2022)](https://greyhoard.com/box/combat-patrol-tyranids-2022) | Combat Patrol | Discontinued | 43 | 470 | $150.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Tyranids](https://greyhoard.com/box/cp-tyranids) | Combat Patrol | Discontinued | 32 | 430 | $160.00 | not tracked | NOT SCORED |
 | [Battleforce: Crusher Stampede](https://greyhoard.com/box/crusher-stampede) | Battleforce | Discontinued | 7 | 720 | $250.00 | not tracked | NOT SCORED |
-| [Kill Team: Raveners](https://greyhoard.com/box/kill-team-raveners) | Kill Team | Current | 5 | n/a | $72.00 | $61.20 | GOOD VALUE |
+| [Kill Team: Raveners](https://greyhoard.com/box/kill-team-raveners) | Kill Team | Current | 5 | n/a | $72.00 | $58.65 | GOOD VALUE |
 | [Kill Team: The Writhing Shadow](https://greyhoard.com/box/kill-team-the-writhing-shadow) | Kill Team | Discontinued | 8 | n/a | $50.00 | not tracked | NOT SCORED |
 | [Start Collecting! Tyranids](https://greyhoard.com/box/start-collecting-tyranids) | Start Collecting! | Discontinued | 10 | 300 | $95.00 | not tracked | NOT SCORED |
 | [Start Collecting! Tyranids (2016)](https://greyhoard.com/box/start-collecting-tyranids-2016) | Start Collecting! | Discontinued | 14 | 330 | $85.00 | not tracked | NOT SCORED |

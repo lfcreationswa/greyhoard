@@ -44,9 +44,9 @@ GREAT VALUE: 4.54 points per dollar at $85.00, 15% under MSRP. Numbers this stro
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $100.00 | Last-verified MSRP, Battlehost. No affiliate program |
+| Games Workshop | $100.00 | Last-verified MSRP, Battlehost. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/rohan-battlehost-2026) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (site-scoped + targeted search); not proven unlisted. |
-| Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (site-scoped + targeted search); not proven unlisted. |
+| Noble Knight Games | $90.95 | In stock, product page checked Dec 15, 2026 [Listing](https://au.nobleknight.com/P/2148523043/Rohan-Battlehost) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026 (site-scoped + targeted search); not proven unlisted. |
 | Walmart | $85.00 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/21061851042) |
 

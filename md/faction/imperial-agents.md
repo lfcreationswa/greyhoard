@@ -18,8 +18,8 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Kill Team: Ashes of Faith](https://greyhoard.com/box/kill-team-ashes-of-faith) | Kill Team | Discontinued | 40 | n/a | $160.00 | not tracked | NOT SCORED |
 | [Kill Team: Elucidian Starstriders](https://greyhoard.com/box/kill-team-elucidian-starstriders) | Kill Team | Discontinued | 10 | n/a | $60.00 | not tracked | NOT SCORED |
 | [Kill Team: Exaction Squad](https://greyhoard.com/box/kill-team-exaction-squad) | Kill Team | Discontinued | 11 | n/a | $69.00 | not tracked | NOT SCORED |
-| [Kill Team: Imperial Navy Breachers](https://greyhoard.com/box/kill-team-imperial-navy-breachers) | Kill Team | Current | 12 | n/a | $69.00 | $69.00 | FAIR VALUE |
-| [Kill Team: Inquisitorial Agents](https://greyhoard.com/box/kill-team-inquisitorial-agents) | Kill Team | Current | 7 | n/a | $60.00 | $52.65 | FAIR VALUE |
+| [Kill Team: Imperial Navy Breachers](https://greyhoard.com/box/kill-team-imperial-navy-breachers) | Kill Team | Current | 12 | n/a | $69.00 | $60.00 | FAIR VALUE |
+| [Kill Team: Inquisitorial Agents](https://greyhoard.com/box/kill-team-inquisitorial-agents) | Kill Team | Current | 7 | n/a | $60.00 | $49.95 | GOOD VALUE |
 | [Kill Team: Into the Dark](https://greyhoard.com/box/kill-team-into-the-dark) | Kill Team | Discontinued | 24 | n/a | $210.00 | not tracked | NOT SCORED |
 | [Kill Team: Rogue Trader](https://greyhoard.com/box/kill-team-rogue-trader) | Kill Team | Discontinued | 33 | n/a | $130.00 | not tracked | NOT SCORED |
 | [Kill Team: Soulshackle](https://greyhoard.com/box/kill-team-soulshackle) | Kill Team | Discontinued | 21 | n/a | $185.00 | not tracked | NOT SCORED |

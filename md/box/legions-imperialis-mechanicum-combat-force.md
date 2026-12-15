@@ -17,6 +17,7 @@ GREAT VALUE: 9.59 points per dollar at $148.45, 16.1% under MSRP. Numbers this s
 | Discount vs MSRP | 16.1% |
 | Points per dollar | 9.59 |
 | Cost per model | $2.47 |
+| Buying contents separately | $106.00 |
 | Faction | [Mechanicum](https://greyhoard.com/faction/mechanicum.md) |
 
 ## Contents
@@ -56,7 +57,7 @@ GREAT VALUE: 9.59 points per dollar at $148.45, 16.1% under MSRP. Numbers this s
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $177.00 | US MSRP, Evergreen Combat Force (epic scale, no rules). No affiliate program. MSRP corrected Dec 11, 2026, see the Corrections Log. |
+| Games Workshop | $177.00 | US MSRP, Evergreen Combat Force (epic scale, no rules). No affiliate program. MSRP corrected Dec 11, 2026, see the Corrections Log. [Listing](https://www.warhammer.com/en-GB/shop/legions-imperialis-mechanicum-combat-force-2025) |
 | Miniature Market | $150.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/miniatures-games/games-workshop.html?filter-inStock=1&limit=100&order=price-desc) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet-only figures not published) |

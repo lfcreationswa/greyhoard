@@ -11,7 +11,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Wood Elf Realms: Battle March Army](https://greyhoard.com/box/wood-elf-realms-battle-march-army.md) | Battle March Army | Current | 28 | 600 | $115.00 | $97.75 | GREAT VALUE |
-| [Battalion: Wood Elf Realms](https://greyhoard.com/box/battalion-wood-elf-realms.md) | Battalion | Current | 62 | 860 | $200.00 | $170.01 | GREAT VALUE |
+| [Battalion: Wood Elf Realms](https://greyhoard.com/box/battalion-wood-elf-realms.md) | Battalion | Current | 62 | 860 | $200.00 | $150.00 | GREAT VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

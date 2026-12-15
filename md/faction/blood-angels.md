@@ -11,7 +11,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) | Combat Patrol | Current | 17 | 540 | $177.00 | $144.95 | GREAT VALUE |
-| [Battleforce: Angelus Assault Force](https://greyhoard.com/box/bf-angelus-assault-force.md) | Battleforce | Current | 11 | 625 | $210.00 | $178.50 | GREAT VALUE |
+| [Battleforce: Angelus Assault Force](https://greyhoard.com/box/bf-angelus-assault-force) | Battleforce | Current | 11 | 625 | $210.00 | $178.50 | GREAT VALUE |
 | [Battleforce: Crimson Spear Strike Force](https://greyhoard.com/box/battleforce-crimson-spear-strike-force) | Battleforce | Discontinued | 23 | 715 | $185.00 | not tracked | NOT SCORED |
 | [Blood Angels Army Set](https://greyhoard.com/box/blood-angels-army-set-2024) | Army Box | Discontinued | 23 | 770 | $230.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Blood Angels (2020)](https://greyhoard.com/box/combat-patrol-blood-angels-2020) | Combat Patrol | Discontinued | 15 | 435 | $140.00 | not tracked | NOT SCORED |

@@ -10,7 +10,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Orc & Goblin Tribes: Battle March Army](https://greyhoard.com/box/orc-and-goblin-tribes-battle-march-army) | Battle March Army | Current | 29 | 600 | $170.00 | $148.75 | GREAT VALUE |
+| [Orc & Goblin Tribes: Battle March Army](https://greyhoard.com/box/orc-and-goblin-tribes-battle-march-army) | Battle March Army | Current | 29 | 600 | $170.00 | $144.50 | GREAT VALUE |
 | [Battalion: Orc & Goblin Tribes](https://greyhoard.com/box/battalion-orc-and-goblin-tribes) | Battalion | Current | 73 | 455 | $170.00 | $165.75 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

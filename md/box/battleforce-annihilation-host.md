@@ -44,7 +44,7 @@ GREAT VALUE: 4.47 points per dollar at $216.99, 14.9% under MSRP, and 44.1% unde
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $255.00 | Current MSRP, Christmas 2026 Battleforce, released Nov 27, 2026, while stocks last. No affiliate program |
+| Games Workshop | $255.00 | Current MSRP, Christmas 2026 Battleforce, released Nov 27, 2026, while stocks last. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/stormcast-eternals-annihilation-host-2026) |
 | Miniature Market | $216.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Stormcast-Eternals-Battleforce-Annihilation-Host-New-Arrival/GW-71-961-2026) |
 | Noble Knight Games | $229.95 | Exact product page opened Dec 15, 2026 (MFG GAW71-961): $229.95 USD, InStock per page JSON-LD [Listing](https://ca.nobleknight.com/P/2148558928/Battleforce---Annihilation-Host) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price Not used in USD value math. |

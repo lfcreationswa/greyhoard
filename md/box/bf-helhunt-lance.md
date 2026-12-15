@@ -6,17 +6,17 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 3.99 points per dollar at $216.99, 14.9% under MSRP, and 46.8% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 3.99 points per dollar at $216.75, 15% under MSRP, and 46.9% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 5 |
 | Points | 865 |
 | Games Workshop MSRP | $255.00 |
-| Best tracked price | $216.99 |
-| Discount vs MSRP | 14.9% |
+| Best tracked price | $216.75 |
+| Discount vs MSRP | 15.0% |
 | Points per dollar | 3.99 |
-| Cost per model | $43.40 |
+| Cost per model | $43.35 |
 | Buying contents separately | $408.00 |
 | Faction | [Chaos Knights](https://greyhoard.com/faction/chaos-knights.md) |
 
@@ -45,6 +45,7 @@ GREAT VALUE: 3.99 points per dollar at $216.99, 14.9% under MSRP, and 46.8% unde
 | Miniature Market | $216.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Chaos-Knights-Battleforce-Helhunt-Lance-New-Arrival/GW-43-116-2026) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £136.00 | No longer distributed to Element Games, Games Workshop direct only; UK price in GBP, checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/chaos-knights-battleforce-helhunt-lance) |
+| Pangaea Gaming | $216.75 | In stock, product page checked Dec 15, 2026 [Listing](https://www.pangaeagaming.com/product/warhammer-40000--helhunt-lance-battleforce--games-workshop/MN4M3FC3CYWGZELPQE4FTF6Y) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR2SXMMC?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

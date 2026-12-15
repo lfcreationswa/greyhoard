@@ -17,7 +17,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Combat Patrol: Aeldari (2022)](https://greyhoard.com/box/combat-patrol-aeldari-2022) | Combat Patrol | Discontinued | 18 | 445 | $150.00 | not tracked | NOT SCORED |
 | [Craftworlds Vanguard Detachment](https://greyhoard.com/box/craftworlds-vanguard-detachment) | Apocalypse Detachment | Discontinued | 18 | 735 | $170.00 | not tracked | NOT SCORED |
 | [Eldritch Omens](https://greyhoard.com/box/eldritch-omens) | Battlebox | Discontinued | 16 | 565 | $200.00 | not tracked | NOT SCORED |
-| [Kill Team: Blades of Khaine](https://greyhoard.com/box/kill-team-blades-of-khaine) | Kill Team | Current | 10 | n/a | $84.00 | $71.99 | FAIR VALUE |
+| [Kill Team: Blades of Khaine](https://greyhoard.com/box/kill-team-blades-of-khaine) | Kill Team | Current | 10 | n/a | $84.00 | $71.40 | GOOD VALUE |
 | [Start Collecting! Craftworlds](https://greyhoard.com/box/start-collecting-craftworlds) | Start Collecting! | Discontinued | 8 | 410 | $90.00 | not tracked | NOT SCORED |
 | [Start Collecting! Eldar](https://greyhoard.com/box/start-collecting-eldar) | Start Collecting! | Discontinued | 5 | 280 | $85.00 | not tracked | NOT SCORED |
 

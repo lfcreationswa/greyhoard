@@ -15,7 +15,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Spearhead: Ogor Mawtribes - Scrapglutt](https://greyhoard.com/box/aos-spearhead-ogor-scrapglutt) | Spearhead | Current | 31 | n/a | $156.00 | $127.51 | GOOD VALUE |
 | [Battleforce: Meatgrinder Warglutt](https://greyhoard.com/box/battleforce-meatgrinder-warglutt) | Battleforce | Discontinued | 23 | n/a | $210.00 | not tracked | NOT SCORED |
 | [Feast of Bones](https://greyhoard.com/box/feast-of-bones) | Battlebox | Discontinued | 26 | n/a | $195.00 | not tracked | NOT SCORED |
-| [Start Collecting! Beastclaw Raiders](https://greyhoard.com/box/start-collecting-beastclaw-raiders) | Start Collecting! | Discontinued | 5 | n/a | $90.00 | not tracked | NOT SCORED |
+| [Start Collecting! Beastclaw Raiders](https://greyhoard.com/box/start-collecting-beastclaw-raiders) | Start Collecting! | Discontinued | 5 | 640 | $90.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Blackpowder's Buccaneers](https://greyhoard.com/box/warhammer-underworlds-blackpowders-buccaneers) | Warband Box | Discontinued | 5 | n/a | $40.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Hrothgorn's Mantrappers](https://greyhoard.com/box/warhammer-underworlds-hrothgorns-mantrappers) | Warband Box | Discontinued | 6 | n/a | $30.00 | not tracked | NOT SCORED |
 

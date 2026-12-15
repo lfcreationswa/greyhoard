@@ -46,7 +46,7 @@ GREAT VALUE: 4.15 points per dollar at $144.50, 15% under MSRP, and 29.7% under 
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $170.00 | Current US MSRP, Complete Battle March army (incl. general). No affiliate program |
+| Games Workshop | $170.00 | Current US MSRP, Complete Battle March army (incl. general). No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/empire-of-man-battle-march-army-2026) |
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $169.95 | In stock Dec 10, 2026 (opened exact page); effectively MSRP. Checked Dec 13, 2026. [Listing](https://jp.nobleknight.com/P/2148518044/Empire-of-Man---Battle-March-Army) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |

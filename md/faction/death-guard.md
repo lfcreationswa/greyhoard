@@ -10,7 +10,7 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Death Guard](https://greyhoard.com/box/cp-death-guard-v.md) | Combat Patrol | Current | 13 | 520 | $177.00 | $150.99 | GREAT VALUE |
+| [Combat Patrol: Death Guard](https://greyhoard.com/box/cp-death-guard-v.md) | Combat Patrol | Current | 13 | 520 | $177.00 | $150.45 | GREAT VALUE |
 | [Battleforce: Council of the Death Lord](https://greyhoard.com/box/battleforce-council-of-the-death-lord) | Battleforce | Discontinued | 20 | 825 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Infection Cluster](https://greyhoard.com/box/battleforce-infection-cluster) | Battleforce | Discontinued | 15 | 630 | $170.00 | not tracked | NOT SCORED |
 | [Battleforce: Plaguefester Warband](https://greyhoard.com/box/battleforce-plaguefester-warband) | Battleforce | Discontinued | 16 | 785 | $210.00 | not tracked | NOT SCORED |

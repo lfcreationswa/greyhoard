@@ -17,6 +17,7 @@ GREAT VALUE: 10.52 points per dollar at $182.75, 15% under MSRP. Numbers this st
 | Discount vs MSRP | 15.0% |
 | Points per dollar | 10.52 |
 | Cost per model | $2.40 |
+| Buying contents separately | $106.00 |
 | Faction | [Solar Auxilia](https://greyhoard.com/faction/solar-auxilia.md) |
 
 ## Contents

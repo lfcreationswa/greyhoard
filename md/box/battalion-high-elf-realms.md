@@ -48,6 +48,9 @@ GREAT VALUE: 4.19 points per dollar at $165.75, 15% under MSRP, and 41.2% under 
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, High Elf Battle March Army and separate kits only |
 | Frontline Gaming | $165.75 | In stock, product page checked Dec 15, 2026 [Listing](https://store.frontlinegaming.org/products/battalion-high-elf-realms) |
+| Games of Berkeley | $157.25 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://gamesofberkeley.com/products/battalion-high-elf-realms) |
+| GameRealm | $185.00 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://gamerealm.com/collections/all/products/old-world-battalion-high-elf-realms) |
+| Game Bunker | $165.75 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://gamebunker.net/products/high-elf-realms-battalion-1) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DWN2DPVN?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

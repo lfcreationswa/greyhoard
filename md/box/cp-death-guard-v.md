@@ -6,17 +6,17 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 3.44 points per dollar at $150.99, 14.7% under MSRP, and 33.7% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 3.46 points per dollar at $150.45, 15% under MSRP, and 34.0% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 13 |
 | Points | 520 |
 | Games Workshop MSRP | $177.00 |
-| Best tracked price | $150.99 |
-| Discount vs MSRP | 14.7% |
-| Points per dollar | 3.44 |
-| Cost per model | $11.61 |
+| Best tracked price | $150.45 |
+| Discount vs MSRP | 15.0% |
+| Points per dollar | 3.46 |
+| Cost per model | $11.57 |
 | Buying contents separately | $227.80 |
 | Faction | [Death Guard](https://greyhoard.com/faction/death-guard.md) |
 
@@ -48,6 +48,7 @@ GREAT VALUE: 3.44 points per dollar at $150.99, 14.7% under MSRP, and 33.7% unde
 | Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not a live in-stock price. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-death-guard-gw-73-422.html) |
 | Noble Knight Games | - | Listing ambiguous (new/used split unverified), not used as a price |
 | Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-death-guard) |
+| Cardhaus Games | $150.45 | In stock, product page checked Dec 15, 2026 [Listing](https://www.cardhaus.com/warhammer-40k-combat-patrol-death-guard-10th-ed/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F5X9MJ5B?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

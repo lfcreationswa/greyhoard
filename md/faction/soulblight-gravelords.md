@@ -12,12 +12,12 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 |---|---|---|---|---|---|---|---|
 | [Spearhead: Soulblight Gravelords - Bloodcrave Hunt](https://greyhoard.com/box/aos-spearhead-soulblight-gravelords-bloodcrave-hunt) | Spearhead | Discontinued | 29 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Battleforce: Lances of the Crimson Keep](https://greyhoard.com/box/battleforce-lances-of-the-crimson-keep) | Battleforce | Discontinued | 14 | 960 | $250.00 | not tracked | NOT SCORED |
-| [Battleforce: Revenant Legion](https://greyhoard.com/box/battleforce-revenant-legion) | Battleforce | Discontinued | 66 | n/a | $210.00 | not tracked | NOT SCORED |
-| [Battleforce: Vengorian Court](https://greyhoard.com/box/battleforce-vengorian-court) | Battleforce | Discontinued | 39 | n/a | $220.00 | not tracked | NOT SCORED |
+| [Battleforce: Revenant Legion](https://greyhoard.com/box/battleforce-revenant-legion) | Battleforce | Discontinued | 66 | 830 | $210.00 | not tracked | NOT SCORED |
+| [Battleforce: Vengorian Court](https://greyhoard.com/box/battleforce-vengorian-court) | Battleforce | Discontinued | 39 | 830 | $220.00 | not tracked | NOT SCORED |
 | [Deathrattle Army Set](https://greyhoard.com/box/deathrattle-army-set) | Army Box | Discontinued | 26 | 560 | $230.00 | not tracked | NOT SCORED |
 | [Spearhead: Soulblight Gravelords - Deathrattle Tomb Host](https://greyhoard.com/box/sp-soulblight-tomb-host) | Spearhead | Current | 36 | n/a | $156.00 | $132.60 | GOOD VALUE |
-| [Start Collecting! Skeleton Horde](https://greyhoard.com/box/start-collecting-skeleton-horde) | Start Collecting! | Discontinued | 16 | n/a | $90.00 | not tracked | NOT SCORED |
-| [Start Collecting! Soulblight Gravelords](https://greyhoard.com/box/start-collecting-soulblight-gravelords) | Start Collecting! | Discontinued | 26 | n/a | $95.00 | not tracked | NOT SCORED |
+| [Start Collecting! Skeleton Horde](https://greyhoard.com/box/start-collecting-skeleton-horde) | Start Collecting! | Discontinued | 16 | 710 | $90.00 | not tracked | NOT SCORED |
+| [Start Collecting! Soulblight Gravelords](https://greyhoard.com/box/start-collecting-soulblight-gravelords) | Start Collecting! | Discontinued | 26 | 630 | $95.00 | not tracked | NOT SCORED |
 | [Veremord's Shamblers](https://greyhoard.com/box/veremords-shamblers) | Regiment of Renown | Discontinued | 21 | 210 | $70.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Morbid Minions](https://greyhoard.com/box/warhammer-underworlds-morbid-minions) | Warband Bundle | Current | 24 | n/a | $105.00 | $89.25 | GOOD VALUE |
 | [Warhammer Underworlds: Sepulchral Guard](https://greyhoard.com/box/warhammer-underworlds-sepulchral-guard) | Warband Box | Discontinued | 7 | n/a | $30.00 | not tracked | NOT SCORED |

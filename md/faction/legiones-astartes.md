@@ -15,9 +15,9 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Legiones Astartes Saturnine Battle Group](https://greyhoard.com/box/legions-imperialis-legiones-astartes-saturnine-battle-group) | Battle Group | Current | 44 | 1640 | $215.00 | $184.95 | GREAT VALUE |
 | [Saturnine Heavy Assault Cadre](https://greyhoard.com/box/legions-imperialis-saturnine-heavy-assault-cadre) | Formation | Current | 12 | 400 | $53.00 | $46.75 | GREAT VALUE |
 | [Legiones Astartes Support](https://greyhoard.com/box/legions-imperialis-legiones-astartes-support) | Formation | Current | 16 | 266 | $53.00 | $35.00 | GREAT VALUE |
-| [Legiones Astartes Combat Force](https://greyhoard.com/box/legions-imperialis-legiones-astartes-combat-force) | Combat Force | Current | 51 | 1073 | $170.00 | $150.99 | GREAT VALUE |
+| [Legiones Astartes Combat Force](https://greyhoard.com/box/legions-imperialis-legiones-astartes-combat-force) | Combat Force | Current | 51 | 1073 | $170.00 | $150.45 | GREAT VALUE |
+| [Legion Fast Attack](https://greyhoard.com/box/legions-imperialis-legion-fast-attack) | Formation | Current | 18 | 255 | $53.00 | $45.95 | GREAT VALUE |
 | [Legiones Astartes Infantry](https://greyhoard.com/box/legions-imperialis-legiones-astartes-infantry) | Formation | Current | 22 | 247 | $53.00 | $46.75 | GREAT VALUE |
-| [Legion Fast Attack](https://greyhoard.com/box/legions-imperialis-legion-fast-attack) | Formation | Current | 18 | 255 | $53.00 | $50.40 | GOOD VALUE |
 | [The Horus Heresy: Betrayal at Calth](https://greyhoard.com/box/betrayal-at-calth) | Boxed Game | Discontinued | 38 | n/a | $150.00 | not tracked | NOT SCORED |
 | [The Horus Heresy: Burning of Prospero](https://greyhoard.com/box/burning-of-prospero) | Boxed Game | Discontinued | 47 | n/a | $150.00 | not tracked | NOT SCORED |
 | [Combat Force: Legiones Astartes](https://greyhoard.com/box/hh-cf-legiones-astartes) | Combat Force | Current | 22 | n/a | $177.00 | $150.99 | GOOD VALUE |

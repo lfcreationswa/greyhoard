@@ -9,12 +9,12 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 - Boxes decoded: 816
 - Factions: 171
 - Books and guides: 879
-- Boxes with a tracked best price: 304
-- GREAT VALUE: 74
-- GOOD VALUE: 126
-- FAIR VALUE: 81
+- Boxes with a tracked best price: 305
+- GREAT VALUE: 79
+- GOOD VALUE: 142
+- FAIR VALUE: 61
 - POOR VALUE: 23
-- NOT SCORED: 512
+- NOT SCORED: 511
 
 ## Main sections
 
@@ -32,11 +32,11 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 
 1. [Battleforce: Cult of Destruction](https://greyhoard.com/box/bf-cult-of-destruction.md) (Chaos Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $216.99 vs MSRP $255.00
 2. [Battleforce: Disciples of the Nekrosor](https://greyhoard.com/box/bf-disciples-of-the-nekrosor.md) (Necrons, Warhammer 40,000): GREAT VALUE, best tracked $216.75 vs MSRP $255.00
-3. [Combat Patrol: Grey Knights](https://greyhoard.com/box/cp-grey-knights.md) (Grey Knights, Warhammer 40,000): GREAT VALUE, best tracked $144.95 vs MSRP $177.00
-4. [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) (Blood Angels, Warhammer 40,000): GREAT VALUE, best tracked $144.95 vs MSRP $177.00
+3. [Combat Patrol: Adeptus Custodes](https://greyhoard.com/box/combat-patrol-adeptus-custodes-2026.md) (Adeptus Custodes, Warhammer 40,000): GREAT VALUE, best tracked $150.00 vs MSRP $177.00
+4. [Combat Patrol: Grey Knights](https://greyhoard.com/box/cp-grey-knights.md) (Grey Knights, Warhammer 40,000): GREAT VALUE, best tracked $144.95 vs MSRP $177.00
 5. [Warcry: Rotmire Creed](https://greyhoard.com/box/warcry-rotmire-creed.md) (Rotmire Creed, Warcry): GREAT VALUE, best tracked $41.60 vs MSRP $62.50
 6. [Battleforce: Null Myriad Phalanx](https://greyhoard.com/box/battleforce-null-myriad-phalanx.md) (Ossiarch Bonereapers, Warhammer Age of Sigmar): GREAT VALUE, best tracked $212.50 vs MSRP $250.00
-7. [Battleforce: Court of the Undying King](https://greyhoard.com/box/battleforce-court-of-the-undying-king.md) (Nighthaunt, Warhammer Age of Sigmar): GREAT VALUE, best tracked $216.99 vs MSRP $255.00
+7. [Battleforce: Court of the Undying King](https://greyhoard.com/box/battleforce-court-of-the-undying-king.md) (Nighthaunt, Warhammer Age of Sigmar): GREAT VALUE, best tracked $216.75 vs MSRP $255.00
 8. [The Blacktalons](https://greyhoard.com/box/warcry-the-blacktalons.md) (The Blacktalons, Warcry): GREAT VALUE, best tracked $69.70 vs MSRP $82.00
 9. [Warhammer 40,000: Armageddon (11th Edition Launch Box)](https://greyhoard.com/box/armageddon-11e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $250.75 vs MSRP $295.00
 10. [Warhammer 40,000: Ultimate Starter Set (10th Edition)](https://greyhoard.com/box/ultimate-starter-10e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $187.00 vs MSRP $220.00

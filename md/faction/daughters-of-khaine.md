@@ -12,12 +12,12 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 |---|---|---|---|---|---|---|---|
 | [Battleforce: Scathborn Coven](https://greyhoard.com/box/battleforce-scathborn-coven.md) | Battleforce | Discontinued | 17 | 1210 | $250.00 | $216.75 | GREAT VALUE |
 | [The Crimson Lash](https://greyhoard.com/box/the-crimson-lash) | Regiment of Renown | Current | 11 | 220 | $77.00 | $65.49 | GOOD VALUE |
-| [Arena of Shades](https://greyhoard.com/box/arena-of-shades) | Battlebox | Discontinued | 44 | n/a | $195.00 | not tracked | NOT SCORED |
-| [Battleforce: Khainite Slaughter-coven](https://greyhoard.com/box/battleforce-khainite-slaughter-coven) | Battleforce | Discontinued | 27 | n/a | $210.00 | not tracked | NOT SCORED |
-| [Devoted of Morathi](https://greyhoard.com/box/devoted-of-morathi) | Battleforce | Discontinued | 26 | n/a | $170.00 | not tracked | NOT SCORED |
+| [Arena of Shades](https://greyhoard.com/box/arena-of-shades) | Battlebox | Discontinued | 44 | 1160 | $195.00 | not tracked | NOT SCORED |
+| [Battleforce: Khainite Slaughter-coven](https://greyhoard.com/box/battleforce-khainite-slaughter-coven) | Battleforce | Discontinued | 27 | 780 | $210.00 | not tracked | NOT SCORED |
+| [Devoted of Morathi](https://greyhoard.com/box/devoted-of-morathi) | Battleforce | Discontinued | 26 | 740 | $170.00 | not tracked | NOT SCORED |
 | [Spearhead: Daughters of Khaine - Heartflayer Troupe](https://greyhoard.com/box/heartflayer-troupe) | Spearhead | Discontinued | 21 | n/a | $150.00 | $150.00 | FAIR VALUE |
 | [Krethusa's Cronehost](https://greyhoard.com/box/krethusas-cronehost) | Value bundle | Discontinued | 16 | 480 | $112.00 | not tracked | NOT SCORED |
-| [Shadow and Pain](https://greyhoard.com/box/shadow-and-pain) | Battlebox | Discontinued | 38 | n/a | $170.00 | not tracked | NOT SCORED |
+| [Shadow and Pain](https://greyhoard.com/box/shadow-and-pain) | Battlebox | Discontinued | 38 | 1090 | $170.00 | not tracked | NOT SCORED |
 | [Spearhead: Daughters of Khaine - Khainite Shadow Coven](https://greyhoard.com/box/sp-daughters-khaine) | Spearhead | Current | 22 | n/a | $156.00 | $127.66 | GOOD VALUE |
 | [Warcry: Daughters of Khaine](https://greyhoard.com/box/warcry-daughters-of-khaine) | Warband Box | Discontinued | 15 | 1555 | $80.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Gryselle's Arenai](https://greyhoard.com/box/warhammer-underworlds-gryselles-arenai) | Warband Box | Discontinued | 5 | n/a | $44.00 | not tracked | NOT SCORED |

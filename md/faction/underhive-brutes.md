@@ -10,8 +10,8 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Jotunn H-Grade Servitor Ogryns](https://greyhoard.com/box/necromunda-jotunn-h-grade-servitor-ogryns) | Reinforcement Box | Current | 2 | n/a | $50.00 | $50.00 | FAIR VALUE |
-| [Necromunda: Luther Pattern Excavation Automata "Ambot"](https://greyhoard.com/box/necromunda-luther-pattern-excavation-automata-ambot) | Reinforcement Box | Current | 2 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Jotunn H-Grade Servitor Ogryns](https://greyhoard.com/box/necromunda-jotunn-h-grade-servitor-ogryns) | Reinforcement Box | Current | 2 | n/a | $50.00 | $42.50 | GOOD VALUE |
+| [Necromunda: Luther Pattern Excavation Automata "Ambot"](https://greyhoard.com/box/necromunda-luther-pattern-excavation-automata-ambot) | Reinforcement Box | Current | 2 | n/a | $55.00 | $45.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

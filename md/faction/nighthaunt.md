@@ -10,11 +10,11 @@ Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Court of the Undying King](https://greyhoard.com/box/battleforce-court-of-the-undying-king.md) | Battleforce | Current | 33 | 1450 | $255.00 | $216.99 | GREAT VALUE |
+| [Battleforce: Court of the Undying King](https://greyhoard.com/box/battleforce-court-of-the-undying-king.md) | Battleforce | Current | 33 | 1450 | $255.00 | $216.75 | GREAT VALUE |
 | [Spearhead: Nighthaunt - Slasher Host](https://greyhoard.com/box/aos-spearhead-nighthaunt-slasher-host) | Spearhead | Discontinued | 34 | n/a | $145.00 | not tracked | NOT SCORED |
-| [Battleforce: Legion of Grief](https://greyhoard.com/box/battleforce-legion-of-grief) | Battleforce | Discontinued | 32 | n/a | $210.00 | not tracked | NOT SCORED |
-| [Court of the Craven King](https://greyhoard.com/box/court-of-the-craven-king) | Battleforce | Discontinued | 46 | n/a | $185.00 | not tracked | NOT SCORED |
-| [Spearhead: Nighthaunt - Cursed Shacklehorde](https://greyhoard.com/box/sp-nighthaunt-shacklehorde) | Spearhead | Current | 25 | n/a | $156.00 | $132.99 | GOOD VALUE |
+| [Battleforce: Legion of Grief](https://greyhoard.com/box/battleforce-legion-of-grief) | Battleforce | Discontinued | 32 | 1100 | $210.00 | not tracked | NOT SCORED |
+| [Court of the Craven King](https://greyhoard.com/box/court-of-the-craven-king) | Battleforce | Discontinued | 46 | 990 | $185.00 | not tracked | NOT SCORED |
+| [Spearhead: Nighthaunt - Cursed Shacklehorde](https://greyhoard.com/box/sp-nighthaunt-shacklehorde) | Spearhead | Current | 25 | n/a | $156.00 | $132.60 | GOOD VALUE |
 | [Warcry: Nighthaunt](https://greyhoard.com/box/warcry-nighthaunt) | Warband Box | Discontinued | 13 | 1375 | $50.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Headsmen's Curse](https://greyhoard.com/box/warhammer-underworlds-headsmens-curse) | Warband Box | Discontinued | 4 | n/a | $44.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Revenants of the Realms](https://greyhoard.com/box/warhammer-underworlds-revenants-of-the-realms) | Warband Bundle | Current | 21 | n/a | $105.00 | $89.25 | GOOD VALUE |

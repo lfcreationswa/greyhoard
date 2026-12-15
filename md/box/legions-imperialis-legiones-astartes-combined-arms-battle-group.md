@@ -17,6 +17,7 @@ GREAT VALUE: 9.54 points per dollar at $182.75, 15% under MSRP. Numbers this str
 | Discount vs MSRP | 15.0% |
 | Points per dollar | 9.54 |
 | Cost per model | $3.15 |
+| Buying contents separately | $106.00 |
 | Faction | [Legiones Astartes](https://greyhoard.com/faction/legiones-astartes.md) |
 
 ## Contents
