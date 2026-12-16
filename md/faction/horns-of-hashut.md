@@ -2,7 +2,7 @@
 
 The Horns of Hashut, a Warcry warband of Chaos duardin in Hashut's service, first released in Heart of Ghur. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/horns-of-hashut
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/horns-of-hashut
 
 2 decoded boxes across Warcry. 1 with a tracked best price.
 

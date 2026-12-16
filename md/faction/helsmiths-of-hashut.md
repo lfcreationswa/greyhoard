@@ -2,7 +2,7 @@
 
 The Zharrdron, Chaos duardin of the ziggurats, who bind daemons into engines of war for Hashut, Father of Darkness, Infernal Cohort infantry backed by Dominator Engines and daemonfire artillery. A new faction, launched in autumn 2025; Spearhead has no points, so its boxes are judged on cost per model.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/helsmiths-of-hashut
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/helsmiths-of-hashut
 
 2 decoded boxes across Warhammer Age of Sigmar. 1 with a tracked best price.
 

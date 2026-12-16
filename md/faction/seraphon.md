@@ -2,7 +2,7 @@
 
 Celestial lizardmen, Saurus muscle backed by skink ambushers and beasts of the jungle. The Sunblooded Prowlers pack 31 models into one Spearhead; judged on cost per model, because Spearhead has no points.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/seraphon
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/seraphon
 
 10 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 5 with a tracked best price.
 

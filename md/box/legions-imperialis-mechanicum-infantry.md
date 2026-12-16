@@ -2,7 +2,7 @@
 
 Mechanicum · Legions Imperialis · Formation · 2025 · Current
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-infantry
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-infantry
 
 ## Verdict: GREAT VALUE
 
@@ -48,7 +48,7 @@ GREAT VALUE: 11.72 points per dollar at $36.00, 32.1% under MSRP. Numbers this s
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $53.00 | Launch/last-verified MSRP, Formation box (epic scale, no rules). No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/legions-imperialis-mechanicum-infantry-2025) |
-| Miniature Market | $47.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/legions-imperialis-mechanicum-infantry-gw-03-78.html) |
+| Miniature Market | $47.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/legions-imperialis-mechanicum-infantry-gw-03-78.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
 | Walmart | $36.00 | In stock, Rapid Productz (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/14914919394) |

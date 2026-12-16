@@ -2,7 +2,7 @@
 
 The Skull-tribe Slaughterers Khorne team, Bloodborn Marauder Linemen, all four Bloodseekers and Khorngors; the Bloodspawn is a separate purchase. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skull-tribe-slaughterers
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skull-tribe-slaughterers
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

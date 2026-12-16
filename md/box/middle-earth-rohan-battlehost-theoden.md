@@ -2,7 +2,7 @@
 
 Rohan · Middle-earth Strategy Battle Game · Battlehost · 2026 · Current
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/middle-earth-rohan-battlehost-theoden
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/middle-earth-rohan-battlehost-theoden
 
 ## Verdict: GREAT VALUE
 

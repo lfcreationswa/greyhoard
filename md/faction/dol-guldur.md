@@ -2,7 +2,7 @@
 
 The dark fortress of Mirkwood in the Middle-earth Strategy Battle Game, Bolg and the Hunter Orcs of Azog's Hunters. Middle-earth points are true army points in their own system, never mixed into other games' rankings.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dol-guldur
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dol-guldur
 
 1 decoded boxes across Middle-earth Strategy Battle Game. 1 with a tracked best price.
 

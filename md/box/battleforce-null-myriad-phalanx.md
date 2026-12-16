@@ -2,7 +2,7 @@
 
 Ossiarch Bonereapers · Warhammer Age of Sigmar · Battleforce · 2026 · Discontinued
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-null-myriad-phalanx
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-null-myriad-phalanx
 
 ## Verdict: GREAT VALUE
 

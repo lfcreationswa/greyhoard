@@ -2,7 +2,7 @@
 
 Chaos Knights · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-helhunt-lance
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-helhunt-lance
 
 ## Verdict: GREAT VALUE
 

@@ -2,7 +2,7 @@
 
 Blades of Khorne · Warhammer Age of Sigmar · Regiment of Renown · 2025 · Discontinued
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/the-red-revelation
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/the-red-revelation
 
 ## Verdict: GREAT VALUE
 

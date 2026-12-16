@@ -2,7 +2,7 @@
 
 Wood Elf Realms · Warhammer: The Old World · Battalion · 2025 · Current
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-wood-elf-realms
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-wood-elf-realms
 
 ## Verdict: GREAT VALUE
 

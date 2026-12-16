@@ -2,7 +2,7 @@
 
 Pyregheists · Warcry · Boxed Game · 2024 · Discontinued
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-pyre-and-flood
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-pyre-and-flood
 
 ## Verdict: GREAT VALUE
 

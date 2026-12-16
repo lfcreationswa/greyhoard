@@ -2,7 +2,7 @@
 
 Sigmar's golden host is the poster army of Age of Sigmar and the deepest catalogue on this site, with thirty-three boxes across Age of Sigmar, Warcry and Warhammer Underworlds. Starter sets, launch boxes, Spearheads and warbands all compete for the same wallet. That depth is a trap as much as a gift: older starter contents often duplicate what newer boxes include. Compare verdicts across eras before buying twice.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/stormcast-eternals
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/stormcast-eternals
 
 33 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 14 with a tracked best price.
 

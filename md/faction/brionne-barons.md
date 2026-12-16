@@ -2,7 +2,7 @@
 
 The Bretonnian team of Blood Bowl's Third Season, Grail Knight Blitzers, Knight Catchers and Throwers, and Squire Linemen. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/brionne-barons
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/brionne-barons
 
 2 decoded boxes across Blood Bowl. 2 with a tracked best price.
 

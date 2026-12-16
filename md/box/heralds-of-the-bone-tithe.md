@@ -2,7 +2,7 @@
 
 Ossiarch Bonereapers · Warhammer Age of Sigmar · Regiment of Renown · 2026 · Current
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/heralds-of-the-bone-tithe
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/heralds-of-the-bone-tithe
 
 ## Verdict: GREAT VALUE
 
@@ -42,7 +42,7 @@ GREAT VALUE: 4.71 points per dollar at $82.88, 15% under MSRP, and 33.4% under b
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $97.50 | MSRP baseline, limited Regiment of Renown, while stocks last. No affiliate program. MSRP corrected Dec 11, 2026, see the Corrections Log. |
-| Miniature Market | $82.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Ossiarch-Bonereapers-Heralds-of-the-Bone-Tithe/GW-94-43-2026) |
+| Miniature Market | $82.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Ossiarch-Bonereapers-Heralds-of-the-Bone-Tithe/GW-94-43-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified Not used in USD value math. |
 | Walmart | $82.88 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Sportsamerica Sports Cards, checked Dec 15, 2026, ZIP 98446; search also surfaced a $90.09 offer from Fun Times [Listing](https://www.walmart.com/ip/19653123953) |

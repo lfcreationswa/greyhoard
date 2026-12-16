@@ -2,7 +2,7 @@
 
 Mechanicum · Legions Imperialis · Combat Force · 2025 · Current
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-combat-force
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-combat-force
 
 ## Verdict: GREAT VALUE
 
@@ -58,7 +58,7 @@ GREAT VALUE: 9.59 points per dollar at $148.45, 16.1% under MSRP. Numbers this s
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP, Evergreen Combat Force (epic scale, no rules). No affiliate program. MSRP corrected Dec 11, 2026, see the Corrections Log. [Listing](https://www.warhammer.com/en-GB/shop/legions-imperialis-mechanicum-combat-force-2025) |
-| Miniature Market | $150.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/miniatures-games/games-workshop.html?filter-inStock=1&limit=100&order=price-desc) |
+| Miniature Market | $150.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Legions-Imperialis-Mechanicum-Combat-Force/GW-03-96) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet-only figures not published) |
 | Walmart | $148.45 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/18194269451) |

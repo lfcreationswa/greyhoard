@@ -2,7 +2,7 @@
 
 Giant hungry ogors and their gnoblar hangers-on, trawling battlefields for scrap and meat. The Scrapglutt is 31 models of it, judged on cost per model, because Spearhead has no points.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ogor-mawtribes
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ogor-mawtribes
 
 8 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 1 with a tracked best price.
 

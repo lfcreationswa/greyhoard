@@ -2,7 +2,7 @@
 
 Soul-stealing aelves of the deep, riding Akhelian eels around Namarti infantry. The Start Collecting! box is the older, cheaper way in, Spearhead has no points, so its boxes are judged on cost per model and separate-kit saving.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/idoneth-deepkin
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/idoneth-deepkin
 
 7 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 1 with a tracked best price.
 

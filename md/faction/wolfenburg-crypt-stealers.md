@@ -2,7 +2,7 @@
 
 The Wolfenburg Crypt-stealers Necromantic Horror team, Zombies, Ghoul Runners, Wraiths, Werewolves and Flesh Golems, every positional at roster maximum. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/wolfenburg-crypt-stealers
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/wolfenburg-crypt-stealers
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

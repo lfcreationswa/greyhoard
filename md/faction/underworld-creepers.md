@@ -2,7 +2,7 @@
 
 The Underworld Creepers, Underworld Goblin Linemen mixed with Skaven Clanrats and positionals on Second Season fees. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underworld-creepers
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underworld-creepers
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

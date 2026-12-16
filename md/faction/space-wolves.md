@@ -2,7 +2,7 @@
 
 The Rout is a saga-flavoured Marine Chapter that mixes conventional Space Marine units with Wulfen, Wolf Guard Terminators and cavalry. Twelve boxes are catalogued across Warhammer 40,000 and Kill Team, from Start Collecting sets to recent Battleforces. That spread means value varies wildly by era and box type. Chapter-specific units drive the savings, so a box full of generic Marines deserves extra scrutiny.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-wolves
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-wolves
 
 12 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 

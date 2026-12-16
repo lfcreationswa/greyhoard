@@ -2,7 +2,7 @@
 
 Solar Auxilia · Legions Imperialis · Battle Group · 2025 · Current
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-solar-auxilia-combined-arms-battle-group
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-solar-auxilia-combined-arms-battle-group
 
 ## Verdict: GREAT VALUE
 
@@ -55,7 +55,7 @@ GREAT VALUE: 10.52 points per dollar at $182.75, 15% under MSRP. Numbers this st
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $215.00 | Launch/last-verified MSRP, While-stocks-last Battle Group (epic scale, no rules). No affiliate program |
-| Miniature Market | $182.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Legions-Imperialis-Solar-Auxilia-Combined-Arms-Battle-Group/GW-03-81-2025) |
+| Miniature Market | $182.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Legions-Imperialis-Solar-Auxilia-Combined-Arms-Battle-Group/GW-03-81-2025) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
 | Walmart | $182.75 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/19045901098) |

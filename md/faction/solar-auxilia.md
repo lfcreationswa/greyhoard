@@ -2,7 +2,7 @@
 
 The elite mortal cohorts of the Heresy, at 28mm and at epic Legions Imperialis scale. Their 28mm Battle Group was strictly limited and is discontinued; the epic Combat Force is evergreen. Points are their own system, never mixed into 40K rankings.
 
-Data as of December 15, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/solar-auxilia
+Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/solar-auxilia
 
 7 decoded boxes across Legions Imperialis, Warhammer: The Horus Heresy. 5 with a tracked best price.
 
