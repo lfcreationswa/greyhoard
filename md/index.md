@@ -39,7 +39,7 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 7. [Battleforce: Court of the Undying King](https://greyhoard.com/box/battleforce-court-of-the-undying-king.md) (Nighthaunt, Warhammer Age of Sigmar): GREAT VALUE, best tracked $216.75 vs MSRP $255.00
 8. [The Blacktalons](https://greyhoard.com/box/warcry-the-blacktalons.md) (The Blacktalons, Warcry): GREAT VALUE, best tracked $69.70 vs MSRP $82.00
 9. [Warhammer 40,000: Armageddon (11th Edition Launch Box)](https://greyhoard.com/box/armageddon-11e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $250.75 vs MSRP $295.00
-10. [Warhammer 40,000: Ultimate Starter Set (10th Edition)](https://greyhoard.com/box/ultimate-starter-10e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $187.00 vs MSRP $220.00
+10. [Spearhead: Lumineth Realm-lords - Hurakan Vanguard](https://greyhoard.com/box/sp-lumineth-hurakan.md) (Lumineth Realm-lords, Warhammer Age of Sigmar): GREAT VALUE, best tracked $128.95 vs MSRP $156.00
 
 ## Factions (markdown)
 

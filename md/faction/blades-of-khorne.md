@@ -10,7 +10,7 @@ Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [The Red Revelation](https://greyhoard.com/box/the-red-revelation.md) | Regiment of Renown | Discontinued | 16 | 350 | $94.00 | $79.90 | GREAT VALUE |
+| [The Red Revelation](https://greyhoard.com/box/the-red-revelation) | Regiment of Renown | Discontinued | 16 | 350 | $94.00 | $79.90 | GREAT VALUE |
 | [Spearhead: Blades of Khorne - Bloodbound Gore Pilgrims](https://greyhoard.com/box/bloodbound-gore-pilgrims) | Spearhead | Discontinued | 24 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Goreblade Warband](https://greyhoard.com/box/goreblade-warband-2025) | Army Box | Current | 19 | n/a | $105.00 | $105.00 | FAIR VALUE |
 | [Realm of Chaos: Wrath and Rapture](https://greyhoard.com/box/realm-of-chaos-wrath-and-rapture) | Battlebox | Discontinued | 38 | 970 | $160.00 | not tracked | NOT SCORED |
