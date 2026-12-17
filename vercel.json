@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.greyhoard.com"
+        }
+      ],
+      "destination": "https://greyhoard.com/:path*",
+      "statusCode": 308
+    },
+    {
       "source": "/guides",
       "destination": "/books",
       "statusCode": 301
@@ -13,10 +24,6 @@
   ],
   "rewrites": [
     {
-      "source": "/.well-known/security.txt",
-      "destination": "/security.txt"
-    },
-    {
       "source": "/index.md",
       "destination": "/md/index.md"
     },
@@ -27,6 +34,10 @@
     {
       "source": "/box/:id.md",
       "destination": "/md/box/:id.md"
+    },
+    {
+      "source": "/.well-known/security.txt",
+      "destination": "/security.txt"
     },
     {
       "source": "/box/:id",
@@ -103,10 +114,6 @@
     {
       "source": "/terms",
       "destination": "/snap/terms.html"
-    },
-    {
-      "source": "/((?!api/|assets/|js/|css/|snap/|robots\\.txt|sitemap\\.xml|llms\\.txt|rss\\.xml|ads\\.txt|favicon\\.ico|.*\\.[a-zA-Z0-9]+$).*)",
-      "destination": "/index.html"
     }
   ],
   "headers": [
