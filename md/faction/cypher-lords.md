@@ -2,7 +2,7 @@
 
 The Cypher Lords, mirror-masked Chaos duellists bound by mind-magic, a Warcry warband from the 2019 launch wave. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/cypher-lords
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/cypher-lords
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

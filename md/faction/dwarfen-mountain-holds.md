@@ -2,7 +2,7 @@
 
 The stubborn clans of the World's Edge Mountains, Dwarf Warriors, Quarrellers and Gyrocopters holding the line. Their battalion is judged on true army points, cost per model and separate-kit saving; Old World points are their own system.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dwarfen-mountain-holds
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dwarfen-mountain-holds
 
 1 decoded boxes across Warhammer: The Old World. 1 with a tracked best price.
 

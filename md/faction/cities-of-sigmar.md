@@ -2,7 +2,7 @@
 
 The free cities' mortal defenders combine human infantry and artillery with duardin and aelven allies in one coalition army. Fifteen boxes are catalogued across Age of Sigmar and Warhammer Underworlds, including three Spearheads and three Regiments of Renown. Mixed-alliance contents can strand units if your list leans one way. Gunline boxes reward patience; check that a box's units support the same battle plan.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/cities-of-sigmar
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/cities-of-sigmar
 
 15 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 6 with a tracked best price.
 

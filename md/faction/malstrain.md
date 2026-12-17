@@ -2,7 +2,7 @@
 
 The Malstrain, Genestealer-corrupted horrors of Hive Secundus, an arbitrator/opposition force rather than a standard founding gang. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/malstrain
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/malstrain
 
 1 decoded boxes across Necromunda. 1 with a tracked best price.
 

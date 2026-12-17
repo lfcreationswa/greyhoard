@@ -2,7 +2,7 @@
 
 The Scarcrag Snivellers Goblin team, twelve multi-part Goblin Linemen, with Trolls and Secret Weapons as separate purchases. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/scarcrag-snivellers
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/scarcrag-snivellers
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

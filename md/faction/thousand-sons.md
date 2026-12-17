@@ -2,7 +2,7 @@
 
 Sorcerers and Rubric Marines make this a compact, elite, psychic-heavy army where a handful of expensive units do most of the work. Eight boxes are catalogued across Warhammer 40,000 and Kill Team, including Combat Patrols, Battleforces and a Boarding Patrol. Low model counts push cost per model up, so points per dollar is the fairer headline. Character-heavy boxes deserve care, because duplicate sorcerers rarely earn their place twice.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/thousand-sons
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/thousand-sons
 
 8 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 

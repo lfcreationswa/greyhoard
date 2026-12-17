@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Core Set · 2023 · Current
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-core-set
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-core-set
 
 ## Verdict: GREAT VALUE
 
@@ -60,7 +60,7 @@ GREAT VALUE: 9.15 points per dollar at $187.01, 13% under MSRP. Numbers this str
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $215.00 | Last-verified MSRP (launch price in the notes), Two-army core set with rulebook (epic scale). No affiliate program |
-| Miniature Market | $187.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/legions-imperialis-epic-battles-age-darkness-gw-03-01.html) |
+| Miniature Market | $187.99 | In stock, product page checked Dec 17, 2026 [Listing](https://www.miniaturemarket.com/legions-imperialis-epic-battles-age-darkness-gw-03-01.html) |
 | Noble Knight Games | - | No exact core-set page surfaced Dec 10, 2026 (rulebook/kit listings only; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
 | Walmart | $187.01 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5204825568) |

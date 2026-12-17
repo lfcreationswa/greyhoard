@@ -2,7 +2,7 @@
 
 Nurgle's Rotters, Rotters, Pestigors and Bloaters on the box's own 2016-edition hiring fees; the Rotspawn is a separate purchase. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/nurgles-rotters
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/nurgles-rotters
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Adeptus Custodes · Warhammer 40,000 · Combat Patrol · 2026 · Current
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/combat-patrol-adeptus-custodes-2026
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/combat-patrol-adeptus-custodes-2026
 
 ## Verdict: GREAT VALUE
 

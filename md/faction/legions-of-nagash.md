@@ -2,7 +2,7 @@
 
 Nagash's old legions, Necromancer, Grave Guard and Skeleton Warriors in a Warcry legacy pack. The faction has since dissolved into Soulblight Gravelords in Age of Sigmar, and its Warcry points use the superseded pre-Soulblight roster, flagged in the record.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/legions-of-nagash
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/legions-of-nagash
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

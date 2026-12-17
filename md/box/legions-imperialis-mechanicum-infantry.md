@@ -2,7 +2,7 @@
 
 Mechanicum · Legions Imperialis · Formation · 2025 · Current
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-infantry
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-infantry
 
 ## Verdict: GREAT VALUE
 

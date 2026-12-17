@@ -2,7 +2,7 @@
 
 The flesh is weak. Medusa's sons replace it with steel and settle arguments with overlapping fields of fire, a Techmarine, ten Heavy Intercessors and twin Firestrike turrets. Thirteen models, zero sentiment.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/iron-hands
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/iron-hands
 
 2 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

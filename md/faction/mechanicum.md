@@ -2,7 +2,7 @@
 
 The priesthood of Mars at epic Legions Imperialis scale, Tech-Thralls, Thallax and battle-automata in Combat Forces, Battle Groups and formation boxes, usable loyalist or as Dark Mechanicum. Legions Imperialis points are their own system and are never mixed into 40K or Horus Heresy rankings.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mechanicum
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mechanicum
 
 4 decoded boxes across Legions Imperialis. 4 with a tracked best price.
 

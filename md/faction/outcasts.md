@@ -2,7 +2,7 @@
 
 The Outcasts of Necromunda, Hive Scum rabble and underhive rejects outside the Houses. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/outcasts
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/outcasts
 
 2 decoded boxes across Necromunda. 1 with a tracked best price.
 

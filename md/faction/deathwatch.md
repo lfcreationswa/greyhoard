@@ -2,7 +2,7 @@
 
 The alien-hunters. Veterans seconded from a hundred Chapters, repainted black save for one silver arm, dropped in by Corvus Blackstar to kill the xenos threat before it knows they are there. Small, elite, and built around flexible Kill Teams.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/deathwatch
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/deathwatch
 
 5 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 

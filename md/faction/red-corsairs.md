@@ -2,7 +2,7 @@
 
 Chaos pirates of the Maelstrom, the Red Corsairs are a recent addition with just two catalogued boxes, a Combat Patrol and a Battleforce, both from 2026. A two-box range leaves nowhere to hide: each verdict is effectively a verdict on starting the faction. New-range boxes can price above what their contents justify once discounts settle. Compare both boxes carefully before committing to either.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/red-corsairs
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/red-corsairs
 
 2 decoded boxes across Warhammer 40,000. 2 with a tracked best price.
 

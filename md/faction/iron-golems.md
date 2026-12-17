@@ -2,7 +2,7 @@
 
 The Iron Golems, Chaos duardin-forged armoured fighters of the Eightpoints, a Warcry warband first released in the 2019 Starter Set. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 16, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/iron-golems
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/iron-golems
 
 2 decoded boxes across Warcry. 0 with a tracked best price.
 
