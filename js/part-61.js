@@ -40,6 +40,21 @@ function ghMetaFor(page,arg){
  var m=M[page]||M.home;return[m[0],m[1],m[2],false]}
 function ghCrumb(items,url){var node={"@type":"BreadcrumbList","itemListElement":items.map(function(c,i){var li={"@type":"ListItem","position":i+1,"name":ghClean(c[0])};if(c[1])li.item="https://greyhoard.com"+c[1];return li})};if(url)node["@id"]=url+"#breadcrumb";return node}
 function ghBoxList(list,name){return{"@type":"ItemList","name":name,"numberOfItems":list.length,"itemListElement":list.map(function(b,i){return{"@type":"ListItem","position":i+1,"name":ghClean(b.name),"url":"https://greyhoard.com/box/"+b.id}})}}
+
+/* FAQPage schema (Build A, Dec 17, 2026): generated ONLY from question
+   headings and answer text already visible on the page. Blog posts parse
+   their own body; hub/game/methodology Q&A pairs are the verbatim visible
+   panel text. Pages with no visible question get no FAQ markup. */
+function ghFAQStrip(s){return ghClean(String(s||"").replace(/<[^>]+>/g,""))}
+function ghFAQParse(body){
+ var out=[];var re=/<h[234][^>]*>([\s\S]*?)<\/h[234]>/g;var m;
+ while((m=re.exec(body))){var q=ghFAQStrip(m[1]);if(!/\?$/.test(q))continue;
+  var rest=body.slice(re.lastIndex);var pm=/<p[^>]*>([\s\S]*?)<\/p>/.exec(rest);if(!pm)continue;
+  var a=ghFAQStrip(pm[1]);if(a&&!out.some(function(x){return x[0]===q}))out.push([q,a])}
+ return out}
+function ghFAQNode(url,pairs){if(!pairs||!pairs.length)return null;
+ return{"@type":"FAQPage","@id":url+"#faq","mainEntity":pairs.map(function(p){return{"@type":"Question","name":p[0],"acceptedAnswer":{"@type":"Answer","text":p[1]}}})}}
+var GH_FAQ_STATIC={"best": [["What is the cheapest Warhammer 40,000 box per point?", "Combat Patrol: Grey Knights, at 4.64 points per dollar. Two-army launch boxes post higher numbers on paper, but half their points belong to an army you may not play."]], "kill-team": [["Which Kill Team box is best value per miniature?", "Kill Team: Ratlings, at $4.50 per miniature: 11 models for a best tracked $49.46 checked Dec 12, 2026, 31% under MSRP and a GREAT VALUE verdict. The median current Kill Team box runs $6.99 per miniature across the 25 I track with live prices. Cost per model flatters large cheap teams, so treat it as a starting filter, not a verdict on elite teams that field fewer, stronger operatives."]], "aos": [["Is a Spearhead box cheaper than buying separately?", "Yes, by a wide margin. Across the 21 current Spearhead boxes with both a tracked price and a separate-kit total as of Dec 13, 2026, the median saving against buying the units separately is 42.3%. Yndrasta's Spearhead is the extreme case at $132.60 checked Dec 13 against $263 of separate kits, half price. Spearhead uses no points, so judge these boxes on that saving and cost per model, and check you actually want every unit in the box before the discount decides for you. Full guide: Is a Spearhead box cheaper than buying separately?"]], "methodology": [["Can you buy Warhammer cheaper than Games Workshop direct?", "Yes, and usually by about 15%. As of Dec 13, 2026, 245 of the 258 current boxes I track with a live price, 95%, are available below Games Workshop MSRP at an independent retailer, with a median discount of 15.0%. Games Workshop sells at MSRP and does not discount, so the saving comes from retailers like Miniature Market and Noble Knight, and occasionally deeper from marketplace sellers. Every price on this site is dated, and out-of-stock prices are labelled rather than passed off as live."]]};
 function ghSchemaFor(page,arg){
  if(page==="best-value")page="best";
  var graph=[
@@ -65,15 +80,19 @@ function ghSchemaFor(page,arg){
  else if(page==="game"&&arg){var g=GAMES.filter(function(x){return x.id===arg})[0];
   if(g){var glist=BOXES.filter(function(x){return x.game===g.id});
    if(g.id==="warhammer-fantasy"){var owlist=BOXES.filter(function(b){return b.game==="old-world"});collection("Warhammer Fantasy","Warhammer Fantasy novels catalogued on GreyHoard, plus Warhammer: The Old World boxes decoded with contents, points and honest value verdicts.","/game/"+g.id,ghBoxList(owlist,"Warhammer: The Old World boxes decoded by GreyHoard"),[["Home","/"],["Browse Boxes","/browse"],["Warhammer Fantasy","/game/warhammer-fantasy"]])}
-   else collection(g.name+" Boxes",glist.length+" "+g.name+" boxes decoded: contents, points, cost per model and honest value verdicts. "+g.tagline,"/game/"+g.id,ghBoxList(glist,g.name+" boxes decoded by GreyHoard"),[["Home","/"],["Browse Boxes","/browse"],[g.name,"/game/"+g.id]])}}
+   else collection(g.name+" Boxes",glist.length+" "+g.name+" boxes decoded: contents, points, cost per model and honest value verdicts. "+g.tagline,"/game/"+g.id,ghBoxList(glist,g.name+" boxes decoded by GreyHoard"),[["Home","/"],["Browse Boxes","/browse"],[g.name,"/game/"+g.id]]);
+   var gfaq=ghFAQNode("https://greyhoard.com/game/"+g.id,GH_FAQ_STATIC[g.id==="kill-team"?"kill-team":g.id==="age-of-sigmar"?"aos":""]);if(gfaq)graph.push(gfaq)}}
  else if((page==="blog"||page==="books")&&arg&&GUIDES.filter(function(x){return x.slug===arg})[0]){
   var gd=GUIDES.filter(function(x){return x.slug===arg})[0];var gurl="https://greyhoard.com/blog/"+gd.slug;
   var post={"@type":"BlogPosting","@id":gurl+"#article","url":gurl,"headline":ghClean(gd.title),"description":ghClean(gd.dek),"author":author,"publisher":{"@id":"https://greyhoard.com/#lfcreations"},"isPartOf":{"@type":"Blog","@id":"https://greyhoard.com/blog","name":"GreyHoard Blog","url":"https://greyhoard.com/blog"},"mainEntityOfPage":{"@type":"WebPage","@id":gurl},"inLanguage":"en","breadcrumb":{"@id":gurl+"#breadcrumb"}};
   if(gd.date)post.datePublished=gd.date;
   graph.push(post);
-  graph.push(ghCrumb([["Home","/"],["Blog","/blog"],[gd.title,"/blog/"+gd.slug]],gurl))}
+  graph.push(ghCrumb([["Home","/"],["Blog","/blog"],[gd.title,"/blog/"+gd.slug]],gurl));
+  var bpairs=ghFAQParse(gd.body||"");var bt=ghClean(gd.title);
+  if(/\?$/.test(bt)&&!bpairs.some(function(x){return x[0]===bt}))bpairs.unshift([bt,ghClean(gd.dek)]);
+  var bfaq=ghFAQNode(gurl,bpairs);if(bfaq)graph.push(bfaq)}
  else if(page==="browse"){collection("Browse Boxes","Search "+BOXES.length+" decoded miniature wargaming boxes. Filter by faction, game, type, verdict, model count, year, retailer and status.","/browse",ghBoxList(BOXES,"GreyHoard decoded boxes"),[["Home","/"],["Browse Boxes","/browse"]])}
- else if(page==="best"){collection("Best Value","Every decoded box ranked by points per dollar, cross-checked on cost per model and separate-kit savings, with honest GREAT, GOOD, FAIR and POOR value verdicts.","/best-value",null,[["Home","/"],["Best Value","/best-value"]])}
+ else if(page==="best"){collection("Best Value","Every decoded box ranked by points per dollar, cross-checked on cost per model and separate-kit savings, with honest GREAT, GOOD, FAIR and POOR value verdicts.","/best-value",null,[["Home","/"],["Best Value","/best-value"]]);var qfaq=ghFAQNode("https://greyhoard.com/best-value",GH_FAQ_STATIC["best"]);if(qfaq)graph.push(qfaq)}
  else if(page==="factions"){collection("Factions","Every faction gets a searchable database: all boxes, best and worst value, newest releases, and a sortable comparison table.","/factions",{"@type":"ItemList","name":"GreyHoard factions","numberOfItems":FACTIONS.length,"itemListElement":FACTIONS.map(function(f,i){return{"@type":"ListItem","position":i+1,"name":ghClean(f.name),"url":"https://greyhoard.com/faction/"+f.id}})},[["Home","/"],["Factions","/factions"]])}
  else if(page==="blog"){collection("GreyHoard Blog","Buying advice and value guides by Ambrose Vail: Combat Patrols, Battleforces, points per dollar and starting each faction for less.","/blog",{"@type":"ItemList","name":"GreyHoard blog guides","numberOfItems":GUIDES.length,"itemListElement":GUIDES.map(function(g,i){return{"@type":"ListItem","position":i+1,"name":ghClean(g.title),"url":"https://greyhoard.com/blog/"+g.slug}})},[["Home","/"],["Blog","/blog"]])}
  else if(page==="books"){var blist=BOOKS.filter(function(bk){return bk.url}).slice(0,100);
@@ -81,11 +100,11 @@ function ghSchemaFor(page,arg){
  else if(page==="author"){var aurl="https://greyhoard.com/author";
   graph.push({"@type":"ProfilePage","@id":aurl+"#webpage","url":aurl,"name":"Ambrose Vail","description":"Ambrose Vail is a contributing writer at GreyHoard, covering miniature wargaming box value, contents and points per dollar.","isPartOf":site,"mainEntity":{"@id":"https://greyhoard.com/#ambrose-vail"},"breadcrumb":{"@id":aurl+"#breadcrumb"}});
   graph.push(ghCrumb([["Home","/"],["About","/about"],["Author","/author"]],aurl))}
-   else if(page==="value-index"){var vurl="https://greyhoard.com/value-index";graph.push({"@type":"Article","@id":vurl+"#article","url":vurl,"headline":"The GreyHoard Value Index: What a Warhammer Point Costs (December 2026)","description":"What a Warhammer point costs by game and faction, computed from 816 decoded boxes and 305 tracked prices.","author":author,"publisher":{"@id":"https://greyhoard.com/#lfcreations"},"datePublished":"2026-12-13","isPartOf":site,"breadcrumb":{"@id":vurl+"#breadcrumb"}});graph.push(ghCrumb([["Home","/"],["Value Index","/value-index"]],vurl))}
+   else if(page==="value-index"){var vurl="https://greyhoard.com/value-index";graph.push({"@type":"Article","@id":vurl+"#article","url":vurl,"headline":"The GreyHoard Value Index: What a Warhammer Point Costs (December 2026)","description":"What a Warhammer point costs by game and faction, computed from 816 decoded boxes and 305 tracked prices.","author":author,"publisher":{"@id":"https://greyhoard.com/#lfcreations"},"datePublished":"2026-12-13","isPartOf":site,"breadcrumb":{"@id":vurl+"#breadcrumb"}});graph.push(ghCrumb([["Home","/"],["Value Index","/value-index"]],vurl));var vfaq=ghFAQNode(vurl,ghFAQParse(valueIndexHTML()));if(vfaq)graph.push(vfaq)}
 else if(page==="home"||!page){graph.push(ghBoxList(BOXES,"GreyHoard decoded boxes"))}
  else{var m=ghMetaFor(page,arg);var purl="https://greyhoard.com"+m[2];
   var pnode={"@type":page==="about"?"AboutPage":page==="contact"?"ContactPage":"WebPage","@id":purl+"#webpage","url":purl,"name":ghClean(m[0].replace(/\s*\|\s*GreyHoard.*$/,"")),"description":ghTrunc(m[1],300),"isPartOf":site};
-  var plabel=ghClean(m[0].replace(/\s*\|\s*GreyHoard.*$/,""));pnode.breadcrumb={"@id":purl+"#breadcrumb"};graph.push(pnode);graph.push(ghCrumb([["Home","/"],[plabel,m[2]]],purl))}
+  var plabel=ghClean(m[0].replace(/\s*\|\s*GreyHoard.*$/,""));pnode.breadcrumb={"@id":purl+"#breadcrumb"};graph.push(pnode);graph.push(ghCrumb([["Home","/"],[plabel,m[2]]],purl));if(page==="methodology"){var mfaq=ghFAQNode(purl,GH_FAQ_STATIC["methodology"]);if(mfaq)graph.push(mfaq)}}
  return{"@context":"https://schema.org","@graph":graph}}
 function ghSetSchema(page,arg){try{var el=document.getElementById("gh-jsonld");if(!el){el=document.createElement("script");el.type="application/ld+json";el.id="gh-jsonld";document.head.appendChild(el)}el.textContent=JSON.stringify(ghSchemaFor(page,arg))}catch(e){}}
 function ghRewrite(root){if(!root||!root.querySelectorAll)return;
