@@ -10,12 +10,12 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Khorne Daemonkin](https://greyhoard.com/box/battleforce-khorne-daemonkin) | Battleforce | Discontinued | 38 | 715 | $250.00 | $206.99 | GREAT VALUE |
-| [Combat Patrol: World Eaters](https://greyhoard.com/box/cp-world-eaters) | Combat Patrol | Current | 22 | 485 | $177.00 | $150.99 | GOOD VALUE |
+| [Battleforce: Khorne Daemonkin](https://greyhoard.com/box/battleforce-khorne-daemonkin.md) | Battleforce | Discontinued | 38 | 715 | $250.00 | $206.99 | GREAT VALUE |
+| [Combat Patrol: World Eaters](https://greyhoard.com/box/cp-world-eaters.md) | Combat Patrol | Current | 22 | 485 | $177.00 | $150.99 | GOOD VALUE |
 | [Battleforce: Exalted of the Red Angel](https://greyhoard.com/box/battleforce-exalted-of-the-red-angel) | Battleforce | Discontinued | 17 | 800 | $230.00 | not tracked | NOT SCORED |
 | [Battleforce: Gorestorm Slaughterpack](https://greyhoard.com/box/battleforce-gorestorm-slaughterpack) | Battleforce | Discontinued | 30 | 585 | $240.00 | not tracked | NOT SCORED |
 | [Combat Patrol: World Eaters (2023)](https://greyhoard.com/box/combat-patrol-world-eaters-2023) | Combat Patrol | Discontinued | 31 | 510 | $160.00 | not tracked | NOT SCORED |
-| [Kill Team: Goremongers](https://greyhoard.com/box/kill-team-goremongers) | Kill Team | Current | 8 | n/a | $65.00 | $61.99 | FAIR VALUE |
+| [Kill Team: Goremongers](https://greyhoard.com/box/kill-team-goremongers.md) | Kill Team | Current | 8 | n/a | $65.00 | $61.99 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Beastmen Brayherds: Battle March Army](https://greyhoard.com/box/beastmen-brayherds-battle-march-army) | Battle March Army | Current | 52 | 600 | $170.00 | $144.50 | GREAT VALUE |
+| [Beastmen Brayherds: Battle March Army](https://greyhoard.com/box/beastmen-brayherds-battle-march-army.md) | Battle March Army | Current | 52 | 600 | $170.00 | $144.50 | GREAT VALUE |
 | [Battalion: Beastmen Brayherds](https://greyhoard.com/box/battalion-beastmen-brayherds) | Battalion | Current | 61 | 565 | $195.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

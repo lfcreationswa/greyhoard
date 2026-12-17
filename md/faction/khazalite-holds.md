@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Khazalite Holds Army Set](https://greyhoard.com/box/khazalite-holds-army-set) | Army Box | Current | 15 | 590 | $210.00 | $178.50 | GOOD VALUE |
+| [Khazalite Holds Army Set](https://greyhoard.com/box/khazalite-holds-army-set.md) | Army Box | Current | 15 | 590 | $210.00 | $178.50 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

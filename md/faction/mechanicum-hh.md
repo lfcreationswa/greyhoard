@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Force: Mechanicum](https://greyhoard.com/box/hh-cf-mechanicum) | Combat Force | Current | 9 | n/a | $177.00 | $150.45 | GOOD VALUE |
+| [Combat Force: Mechanicum](https://greyhoard.com/box/hh-cf-mechanicum.md) | Combat Force | Current | 9 | n/a | $177.00 | $150.45 | GOOD VALUE |
 | [Mechanicum Battle Group](https://greyhoard.com/box/hh-mechanicum) | Battle Group | Discontinued | 29 | n/a | $210.00 | not tracked | NOT SCORED |
 | [Mechanicum Heavy Support Force](https://greyhoard.com/box/hh-mechanicum-heavy-support-force) | Battle Group | Discontinued | 3 | n/a | $185.00 | not tracked | NOT SCORED |
 | [Mechanicum Skitarii Battle Group](https://greyhoard.com/box/hh-mechanicum-skitarii-battle-group) | Battle Group | Discontinued | 18 | n/a | $140.00 | not tracked | NOT SCORED |

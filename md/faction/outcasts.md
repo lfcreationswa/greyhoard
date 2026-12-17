@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Hive Scum](https://greyhoard.com/box/necromunda-hive-scum) | Reinforcement Box | Current | 4 | n/a | $22.00 | $18.70 | GOOD VALUE |
+| [Necromunda: Hive Scum](https://greyhoard.com/box/necromunda-hive-scum.md) | Reinforcement Box | Current | 4 | n/a | $22.00 | $18.70 | GOOD VALUE |
 | [Necromunda: Underhive Outcasts Gang](https://greyhoard.com/box/necromunda-underhive-outcasts-gang) | Gang Box | Discontinued | 12 | n/a | $42.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

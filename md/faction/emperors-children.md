@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Emperor's Children](https://greyhoard.com/box/cp-emperors-children) | Combat Patrol | Current | 17 | 455 | $177.00 | $150.99 | GOOD VALUE |
-| [Emperor's Children Army Set - Champions of Slaanesh](https://greyhoard.com/box/ec-army-set) | Army Box | Discontinued | 33 | 690 | $230.00 | $230.00 | GOOD VALUE |
+| [Combat Patrol: Emperor's Children](https://greyhoard.com/box/cp-emperors-children.md) | Combat Patrol | Current | 17 | 455 | $177.00 | $150.99 | GOOD VALUE |
+| [Emperor's Children Army Set - Champions of Slaanesh](https://greyhoard.com/box/ec-army-set.md) | Army Box | Discontinued | 33 | 690 | $230.00 | $230.00 | GOOD VALUE |
 | [Battleforce: Lords of Excess](https://greyhoard.com/box/battleforce-lords-of-excess) | Battleforce | Discontinued | 33 | 835 | $250.00 | not tracked | NOT SCORED |
 | [Battleforce: Blissbound Warband](https://greyhoard.com/box/blissbound-warband) | Battleforce | Discontinued | 13 | 655 | $250.00 | not tracked | NOT SCORED |
 

@@ -10,14 +10,14 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Aeldari](https://greyhoard.com/box/cp-aeldari-v) | Combat Patrol | Current | 21 | 430 | $177.00 | $144.51 | FAIR VALUE |
+| [Combat Patrol: Aeldari](https://greyhoard.com/box/cp-aeldari-v.md) | Combat Patrol | Current | 21 | 430 | $177.00 | $144.51 | FAIR VALUE |
 | [Battleforce: Asuryani Bladehost](https://greyhoard.com/box/battleforce-asuryani-bladehost) | Battleforce | Discontinued | 21 | 760 | $170.00 | not tracked | NOT SCORED |
 | [Blood of the Phoenix](https://greyhoard.com/box/blood-of-the-phoenix) | Battlebox | Discontinued | 25 | 790 | $230.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Aeldari](https://greyhoard.com/box/boarding-patrol-aeldari) | Boarding Patrol | Discontinued | 26 | 425 | $130.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Aeldari (2022)](https://greyhoard.com/box/combat-patrol-aeldari-2022) | Combat Patrol | Discontinued | 18 | 445 | $150.00 | not tracked | NOT SCORED |
 | [Craftworlds Vanguard Detachment](https://greyhoard.com/box/craftworlds-vanguard-detachment) | Apocalypse Detachment | Discontinued | 18 | 735 | $170.00 | not tracked | NOT SCORED |
 | [Eldritch Omens](https://greyhoard.com/box/eldritch-omens) | Battlebox | Discontinued | 16 | 565 | $200.00 | not tracked | NOT SCORED |
-| [Kill Team: Blades of Khaine](https://greyhoard.com/box/kill-team-blades-of-khaine) | Kill Team | Current | 10 | n/a | $84.00 | $71.40 | GOOD VALUE |
+| [Kill Team: Blades of Khaine](https://greyhoard.com/box/kill-team-blades-of-khaine.md) | Kill Team | Current | 10 | n/a | $84.00 | $71.40 | GOOD VALUE |
 | [Start Collecting! Craftworlds](https://greyhoard.com/box/start-collecting-craftworlds) | Start Collecting! | Discontinued | 8 | 410 | $90.00 | not tracked | NOT SCORED |
 | [Start Collecting! Eldar](https://greyhoard.com/box/start-collecting-eldar) | Start Collecting! | Discontinued | 5 | 280 | $85.00 | not tracked | NOT SCORED |
 

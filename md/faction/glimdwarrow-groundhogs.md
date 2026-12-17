@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Gnome Team - Glimdwarrow Groundhogs](https://greyhoard.com/box/blood-bowl-gnome-team-glimdwarrow-groundhogs) | Team Box | Current | 14 | 630000 | $58.00 | $49.30 | GOOD VALUE |
+| [Gnome Team - Glimdwarrow Groundhogs](https://greyhoard.com/box/blood-bowl-gnome-team-glimdwarrow-groundhogs.md) | Team Box | Current | 14 | 630000 | $58.00 | $49.30 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

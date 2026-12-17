@@ -11,7 +11,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Warcry: Heart of Ghur](https://greyhoard.com/box/warcry-heart-of-ghur) | Boxed Game | Discontinued | 20 | n/a | $230.00 | not tracked | NOT SCORED |
-| [Warcry: Horns of Hashut](https://greyhoard.com/box/warcry-horns-of-hashut) | Warband Box | Discontinued | 10 | n/a | $62.50 | $62.50 | FAIR VALUE |
+| [Warcry: Horns of Hashut](https://greyhoard.com/box/warcry-horns-of-hashut.md) | Warband Box | Discontinued | 10 | n/a | $62.50 | $62.50 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Tomb Kings Team - Nehekhara Nightmares](https://greyhoard.com/box/blood-bowl-tomb-kings-team-nehekhara-nightmares) | Team Box | Current | 14 | 1000000 | $58.00 | $47.95 | GOOD VALUE |
+| [Tomb Kings Team - Nehekhara Nightmares](https://greyhoard.com/box/blood-bowl-tomb-kings-team-nehekhara-nightmares.md) | Team Box | Current | 14 | 1000000 | $58.00 | $47.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

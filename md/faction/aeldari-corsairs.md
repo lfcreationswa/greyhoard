@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Aeldari Corsairs](https://greyhoard.com/box/cp-aeldari-corsairs) | Combat Patrol | Current | 17 | 375 | $177.00 | $144.50 | FAIR VALUE |
-| [Battleforce: Eldritch Raiders](https://greyhoard.com/box/eldritch-raiders) | Battleforce | Discontinued | 23 | 495 | $255.00 | $219.95 | POOR VALUE |
+| [Combat Patrol: Aeldari Corsairs](https://greyhoard.com/box/cp-aeldari-corsairs.md) | Combat Patrol | Current | 17 | 375 | $177.00 | $144.50 | FAIR VALUE |
+| [Battleforce: Eldritch Raiders](https://greyhoard.com/box/eldritch-raiders.md) | Battleforce | Discontinued | 23 | 495 | $255.00 | $219.95 | POOR VALUE |
 | [Kill Team: Corsair Voidscarred](https://greyhoard.com/box/kill-team-corsair-voidscarred) | Kill Team | Discontinued | 10 | n/a | $70.00 | not tracked | NOT SCORED |
 | [Kill Team: Nachmund](https://greyhoard.com/box/kill-team-nachmund) | Kill Team | Discontinued | 20 | n/a | $195.00 | not tracked | NOT SCORED |
 

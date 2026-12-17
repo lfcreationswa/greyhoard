@@ -10,9 +10,9 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Night Lords](https://greyhoard.com/box/cp-night-lords) | Combat Patrol | Current | 17 | 445 | $177.00 | $149.99 | FAIR VALUE |
-| [Kill Team: Murderwing](https://greyhoard.com/box/kill-team-murderwing) | Kill Team | Current | 6 | n/a | $84.00 | $69.70 | GOOD VALUE |
-| [Kill Team: Nemesis Claw](https://greyhoard.com/box/kill-team-nemesis-claw) | Kill Team | Current | 10 | n/a | $81.00 | $65.95 | GOOD VALUE |
+| [Combat Patrol: Night Lords](https://greyhoard.com/box/cp-night-lords.md) | Combat Patrol | Current | 17 | 445 | $177.00 | $149.99 | FAIR VALUE |
+| [Kill Team: Murderwing](https://greyhoard.com/box/kill-team-murderwing.md) | Kill Team | Current | 6 | n/a | $84.00 | $69.70 | GOOD VALUE |
+| [Kill Team: Nemesis Claw](https://greyhoard.com/box/kill-team-nemesis-claw.md) | Kill Team | Current | 10 | n/a | $81.00 | $65.95 | GOOD VALUE |
 | [Kill Team: Nightmare](https://greyhoard.com/box/kill-team-nightmare) | Kill Team | Discontinued | 20 | n/a | $145.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

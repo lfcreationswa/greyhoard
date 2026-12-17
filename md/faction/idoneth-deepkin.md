@@ -13,7 +13,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Deepsurge Raiding Party](https://greyhoard.com/box/deepsurge-raiding-party) | Battleforce | Discontinued | 26 | 780 | $170.00 | not tracked | NOT SCORED |
 | [Fury of the Deep](https://greyhoard.com/box/fury-of-the-deep) | Battlebox | Discontinued | 43 | 830 | $170.00 | not tracked | NOT SCORED |
 | [Spearhead: Idoneth Deepkin - Soulraid Hunt](https://greyhoard.com/box/soulraid-hunt) | Spearhead | Discontinued | 15 | n/a | $140.00 | not tracked | NOT SCORED |
-| [Spearhead: Idoneth Deepkin - Akhelian Tide Guard](https://greyhoard.com/box/sp-idoneth-tide-guard) | Spearhead | Current | 17 | n/a | $156.00 | $127.51 | GREAT VALUE |
+| [Spearhead: Idoneth Deepkin - Akhelian Tide Guard](https://greyhoard.com/box/sp-idoneth-tide-guard.md) | Spearhead | Current | 17 | n/a | $156.00 | $127.51 | GREAT VALUE |
 | [Start Collecting! Idoneth Deepkin](https://greyhoard.com/box/start-collecting-idoneth-deepkin) | Start Collecting! | Discontinued | 14 | 340 | $90.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Deathgorge](https://greyhoard.com/box/warhammer-underworlds-deathgorge) | Core Set | Discontinued | 7 | n/a | $95.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Elathain's Soulraid](https://greyhoard.com/box/warhammer-underworlds-elathains-soulraid) | Warband Box | Discontinued | 5 | n/a | $40.00 | not tracked | NOT SCORED |

@@ -10,9 +10,9 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: The Decadent Host](https://greyhoard.com/box/battleforce-the-decadent-host) | Battleforce | Discontinued | 25 | 820 | $215.00 | $182.75 | GREAT VALUE |
-| [Accursed Reflection](https://greyhoard.com/box/accursed-reflection) | Regiment of Renown | Current | 4 | 130 | $82.00 | $70.65 | POOR VALUE |
-| [Spearhead: Hedonites of Slaanesh - Epicurean Revellers](https://greyhoard.com/box/aos-spearhead-hedonites-epicurean-revellers) | Spearhead | Current | 31 | n/a | $156.00 | $132.60 | GOOD VALUE |
+| [Battleforce: The Decadent Host](https://greyhoard.com/box/battleforce-the-decadent-host.md) | Battleforce | Discontinued | 25 | 820 | $215.00 | $182.75 | GREAT VALUE |
+| [Accursed Reflection](https://greyhoard.com/box/accursed-reflection.md) | Regiment of Renown | Current | 4 | 130 | $82.00 | $70.65 | POOR VALUE |
+| [Spearhead: Hedonites of Slaanesh - Epicurean Revellers](https://greyhoard.com/box/aos-spearhead-hedonites-epicurean-revellers.md) | Spearhead | Current | 31 | n/a | $156.00 | $132.60 | GOOD VALUE |
 | [Spearhead: Hedonites of Slaanesh - Blades of the Lurid Dream](https://greyhoard.com/box/aos-spearhead-hedonites-of-slaanesh-blades-of-the-lurid-dream) | Spearhead | Discontinued | 20 | n/a | $150.00 | not tracked | NOT SCORED |
 | [Battleforce: Sybarite Blade-Carnival](https://greyhoard.com/box/battleforce-sybarite-blade-carnival) | Battleforce | Discontinued | 30 | 800 | $210.00 | not tracked | NOT SCORED |
 | [Warcry: Slaanesh Sybarites](https://greyhoard.com/box/warcry-slaanesh-sybarites) | Warband Box | Discontinued | 16 | 1615 | $80.00 | not tracked | NOT SCORED |

@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Stomper Tribe](https://greyhoard.com/box/stomper-tribe) | Value bundle | Current | 4 | 790 | $280.00 | $238.00 | GOOD VALUE |
-| [Brawlers of Behemat](https://greyhoard.com/box/brawlers-of-behemat) | Boxed Game | Current | 2 | 740 | $315.00 | $267.75 | FAIR VALUE |
+| [Stomper Tribe](https://greyhoard.com/box/stomper-tribe.md) | Value bundle | Current | 4 | 790 | $280.00 | $238.00 | GOOD VALUE |
+| [Brawlers of Behemat](https://greyhoard.com/box/brawlers-of-behemat.md) | Boxed Game | Current | 2 | 740 | $315.00 | $267.75 | FAIR VALUE |
 | [Spearhead: Sons of Behemat - Wallsmasher Stomp](https://greyhoard.com/box/aos-spearhead-sons-of-behemat-wallsmasher-stomp) | Spearhead | Current | 3 | n/a | $177.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Night Goblin Team - Eight Peaks Loonatics](https://greyhoard.com/box/blood-bowl-night-goblin-team-eight-peaks-loonatics) | Team Box | Current | 14 | 850000 | $60.00 | $51.00 | GOOD VALUE |
+| [Night Goblin Team - Eight Peaks Loonatics](https://greyhoard.com/box/blood-bowl-night-goblin-team-eight-peaks-loonatics.md) | Team Box | Current | 14 | 850000 | $60.00 | $51.00 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Orc Team - Gouged Eye](https://greyhoard.com/box/blood-bowl-orc-team-gouged-eye) | Team Box | Current | 12 | 760000 | $58.00 | $52.20 | FAIR VALUE |
+| [Orc Team - Gouged Eye](https://greyhoard.com/box/blood-bowl-orc-team-gouged-eye.md) | Team Box | Current | 12 | 760000 | $58.00 | $52.20 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

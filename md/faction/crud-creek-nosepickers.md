@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Snotling Team - Crud Creek Nosepickers](https://greyhoard.com/box/blood-bowl-snotling-team-crud-creek-nosepickers) | Team Box | Current | 20 | 530000 | $58.00 | $49.99 | FAIR VALUE |
+| [Snotling Team - Crud Creek Nosepickers](https://greyhoard.com/box/blood-bowl-snotling-team-crud-creek-nosepickers.md) | Team Box | Current | 20 | 530000 | $58.00 | $49.99 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

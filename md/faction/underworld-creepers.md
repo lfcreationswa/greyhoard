@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Underworld Denizens Team - Underworld Creepers](https://greyhoard.com/box/blood-bowl-underworld-denizens-team-underworld-creepers) | Team Box | Current | 12 | 650000 | $58.00 | $47.95 | GOOD VALUE |
+| [Underworld Denizens Team - Underworld Creepers](https://greyhoard.com/box/blood-bowl-underworld-denizens-team-underworld-creepers.md) | Team Box | Current | 12 | 650000 | $58.00 | $47.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

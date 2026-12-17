@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Astra Militarum Platoon](https://greyhoard.com/box/astra-militarum-platoon) | Battleforce | Current | 20 | 605 | $265.00 | $223.04 | FAIR VALUE |
-| [Combat Patrol: Astra Militarum](https://greyhoard.com/box/cp-astra-v) | Combat Patrol | Current | 25 | 285 | $177.00 | $144.95 | POOR VALUE |
+| [Battleforce: Astra Militarum Platoon](https://greyhoard.com/box/astra-militarum-platoon.md) | Battleforce | Current | 20 | 605 | $265.00 | $223.04 | FAIR VALUE |
+| [Combat Patrol: Astra Militarum](https://greyhoard.com/box/cp-astra-v.md) | Combat Patrol | Current | 25 | 285 | $177.00 | $144.95 | POOR VALUE |
 | [Armageddon Battalion: Astra Militarum](https://greyhoard.com/box/armageddon-battalion-astra-militarum) | Battalion | Discontinued | 14 | 505 | $255.00 | not tracked | NOT SCORED |
 | [Battleforce: Cadian Defence Force](https://greyhoard.com/box/astra-army) | Battleforce | Discontinued | 27 | 680 | $230.00 | not tracked | NOT SCORED |
 | [Astra Militarum Spearhead Detachment](https://greyhoard.com/box/astra-militarum-spearhead-detachment) | Apocalypse Detachment | Discontinued | 12 | 680 | $170.00 | not tracked | NOT SCORED |
@@ -24,14 +24,14 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Kill Team: Kasrkin](https://greyhoard.com/box/kill-team-kasrkin) | Kill Team | Discontinued | 10 | n/a | $69.00 | not tracked | NOT SCORED |
 | [Kill Team: Octarius](https://greyhoard.com/box/kill-team-octarius) | Kill Team | Discontinued | 23 | n/a | $199.00 | not tracked | NOT SCORED |
 | [Kill Team: Shadowvaults](https://greyhoard.com/box/kill-team-shadowvaults) | Kill Team | Discontinued | 18 | n/a | $185.00 | not tracked | NOT SCORED |
-| [Kill Team: Spectre Squad](https://greyhoard.com/box/kill-team-spectre-squad) | Kill Team | Current | 11 | n/a | $72.00 | $61.20 | GOOD VALUE |
+| [Kill Team: Spectre Squad](https://greyhoard.com/box/kill-team-spectre-squad.md) | Kill Team | Current | 11 | n/a | $72.00 | $61.20 | GOOD VALUE |
 | [Kill Team: Starter Set (2022)](https://greyhoard.com/box/kill-team-starter-set-2022) | Kill Team | Discontinued | 23 | n/a | $99.00 | not tracked | NOT SCORED |
 | [Kill Team: Terror on Devlan](https://greyhoard.com/box/kill-team-terror-on-devlan) | Kill Team | Discontinued | 23 | n/a | $165.00 | not tracked | NOT SCORED |
 | [Kill Team: Veteran Guardsmen](https://greyhoard.com/box/kill-team-veteran-guardsmen) | Kill Team | Discontinued | 11 | n/a | $55.00 | not tracked | NOT SCORED |
 | [Battleforce: Krieg Siege Platoon](https://greyhoard.com/box/krieg-siege-platoon) | Battleforce | Discontinued | 34 | 445 | $250.00 | not tracked | NOT SCORED |
 | [Kill Team: Hivestorm](https://greyhoard.com/box/kt-hivestorm) | Kill Team | Discontinued | 22 | n/a | $230.00 | not tracked | NOT SCORED |
 | [Kill Team: Ratlings](https://greyhoard.com/box/kt-ratlings.md) | Kill Team | Current | 11 | n/a | $72.00 | $49.46 | GREAT VALUE |
-| [Kill Team: Tempestus Aquilons](https://greyhoard.com/box/kt-tempestus-aquilons) | Kill Team | Current | 11 | n/a | $72.00 | $61.20 | GOOD VALUE |
+| [Kill Team: Tempestus Aquilons](https://greyhoard.com/box/kt-tempestus-aquilons.md) | Kill Team | Current | 11 | n/a | $72.00 | $61.20 | GOOD VALUE |
 | [Start Collecting! Astra Militarum](https://greyhoard.com/box/start-collecting-astra-militarum) | Start Collecting! | Discontinued | 13 | 255 | $90.00 | not tracked | NOT SCORED |
 | [Start Collecting! Militarum Tempestus](https://greyhoard.com/box/start-collecting-militarum-tempestus) | Start Collecting! | Discontinued | 12 | 265 | $95.00 | not tracked | NOT SCORED |
 

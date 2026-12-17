@@ -10,9 +10,9 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Fjori's Vengeance](https://greyhoard.com/box/fjoris-vengeance) | Regiment of Renown | Current | 7 | 310 | $105.00 | $89.25 | GREAT VALUE |
-| [Spearhead: Fyreslayers - Magmic Fyrd](https://greyhoard.com/box/aos-spearhead-fyreslayers-magmic-fyrd) | Spearhead | Current | 16 | n/a | $156.00 | $132.60 | GREAT VALUE |
-| [Spearhead: Fyreslayers - Saga Axeband](https://greyhoard.com/box/aos-spearhead-fyreslayers-saga-axeband) | Spearhead | Current | 26 | n/a | $156.00 | $127.50 | GOOD VALUE |
+| [Fjori's Vengeance](https://greyhoard.com/box/fjoris-vengeance.md) | Regiment of Renown | Current | 7 | 310 | $105.00 | $89.25 | GREAT VALUE |
+| [Spearhead: Fyreslayers - Magmic Fyrd](https://greyhoard.com/box/aos-spearhead-fyreslayers-magmic-fyrd.md) | Spearhead | Current | 16 | n/a | $156.00 | $132.60 | GREAT VALUE |
+| [Spearhead: Fyreslayers - Saga Axeband](https://greyhoard.com/box/aos-spearhead-fyreslayers-saga-axeband.md) | Spearhead | Current | 26 | n/a | $156.00 | $127.50 | GOOD VALUE |
 | [Fjori's Flamebearers](https://greyhoard.com/box/fjoris-flamebearers) | Regiment of Renown | Discontinued | 21 | 420 | $130.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: The Chosen Axes](https://greyhoard.com/box/warhammer-underworlds-the-chosen-axes) | Warband Box | Discontinued | 4 | n/a | $30.00 | not tracked | NOT SCORED |
 

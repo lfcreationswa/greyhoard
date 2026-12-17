@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Chaos Dwarf Team - Zharr-Naggrund Ziggurats](https://greyhoard.com/box/blood-bowl-chaos-dwarf-team-zharr-naggrund-ziggurats) | Team Box | Current | 14 | 820000 | $58.00 | $47.18 | GOOD VALUE |
+| [Chaos Dwarf Team - Zharr-Naggrund Ziggurats](https://greyhoard.com/box/blood-bowl-chaos-dwarf-team-zharr-naggrund-ziggurats.md) | Team Box | Current | 14 | 820000 | $58.00 | $47.18 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

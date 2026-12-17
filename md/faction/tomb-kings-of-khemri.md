@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Tomb Kings of Khemri: Battle March Army](https://greyhoard.com/box/tomb-kings-of-khemri-battle-march-army) | Battle March Army | Current | 46 | 600 | $190.00 | $161.50 | GREAT VALUE |
-| [Host of Nehekhara Army Reinforcement Set](https://greyhoard.com/box/host-of-nehekhara-army-reinforcement-set) | Army Reinforcement Set | Current | 78 | 570 | $227.50 | $193.39 | FAIR VALUE |
+| [Tomb Kings of Khemri: Battle March Army](https://greyhoard.com/box/tomb-kings-of-khemri-battle-march-army.md) | Battle March Army | Current | 46 | 600 | $190.00 | $161.50 | GREAT VALUE |
+| [Host of Nehekhara Army Reinforcement Set](https://greyhoard.com/box/host-of-nehekhara-army-reinforcement-set.md) | Army Reinforcement Set | Current | 78 | 570 | $227.50 | $193.39 | FAIR VALUE |
 | [Tomb Kings of Khemri Core Box](https://greyhoard.com/box/tomb-kings-of-khemri-core-box) | Core Box | Discontinued | 93 | 1250 | $290.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

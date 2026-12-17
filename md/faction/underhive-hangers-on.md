@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Underhive Hangers-on](https://greyhoard.com/box/necromunda-underhive-hangers-on) | Reinforcement Box | Current | 6 | n/a | $45.00 | $38.25 | GOOD VALUE |
+| [Necromunda: Underhive Hangers-on](https://greyhoard.com/box/necromunda-underhive-hangers-on.md) | Reinforcement Box | Current | 6 | n/a | $45.00 | $38.25 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

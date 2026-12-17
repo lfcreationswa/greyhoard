@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Warcry: Claws of Karanak](https://greyhoard.com/box/warcry-claws-of-karanak) | Warband Box | Discontinued | 8 | 970 | $62.50 | $62.00 | GOOD VALUE |
+| [Warcry: Claws of Karanak](https://greyhoard.com/box/warcry-claws-of-karanak.md) | Warband Box | Discontinued | 8 | 970 | $62.50 | $62.00 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

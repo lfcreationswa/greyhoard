@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Old World Alliance Team - Middenheim Maulers](https://greyhoard.com/box/blood-bowl-old-world-alliance-team-middenheim-maulers) | Team Box | Current | 15 | 960000 | $58.00 | $49.30 | GOOD VALUE |
+| [Old World Alliance Team - Middenheim Maulers](https://greyhoard.com/box/blood-bowl-old-world-alliance-team-middenheim-maulers.md) | Team Box | Current | 15 | 960000 | $58.00 | $49.30 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

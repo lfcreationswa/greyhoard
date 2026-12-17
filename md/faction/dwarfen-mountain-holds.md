@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battalion: Dwarfen Mountain Holds](https://greyhoard.com/box/battalion-dwarfen-mountain-holds) | Battalion | Current | 66 | 664 | $178.50 | $170.00 | GOOD VALUE |
+| [Battalion: Dwarfen Mountain Holds](https://greyhoard.com/box/battalion-dwarfen-mountain-holds.md) | Battalion | Current | 66 | 664 | $178.50 | $170.00 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

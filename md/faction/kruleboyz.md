@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Spearhead: Orruk Warclans - Kruleboyz Swampskulka Gang](https://greyhoard.com/box/aos-spearhead-orruk-warclans-kruleboyz) | Spearhead | Current | 16 | n/a | $156.00 | $132.60 | GREAT VALUE |
+| [Spearhead: Orruk Warclans - Kruleboyz Swampskulka Gang](https://greyhoard.com/box/aos-spearhead-orruk-warclans-kruleboyz.md) | Spearhead | Current | 16 | n/a | $156.00 | $132.60 | GREAT VALUE |
 | [Battleforce: Kruleboyz Swamp-lurkers](https://greyhoard.com/box/battleforce-kruleboyz-swamp-lurkers) | Battleforce | Discontinued | 15 | 640 | $210.00 | not tracked | NOT SCORED |
 | [Big Grikk's Kruleshots](https://greyhoard.com/box/big-grikks-kruleshots) | Regiment of Renown | Discontinued | 7 | 320 | $100.00 | not tracked | NOT SCORED |
 | [Warcry: Kruleboyz](https://greyhoard.com/box/warcry-kruleboyz) | Warband Box | Discontinued | 13 | 1230 | $75.00 | not tracked | NOT SCORED |

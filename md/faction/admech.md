@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Eye of Terror Battalion: Adeptus Mechanicus](https://greyhoard.com/box/eye-of-terror-battalion-adeptus-mechanicus) | Battalion | Current | 3 | 415 | $170.00 | $144.50 | FAIR VALUE |
-| [Combat Patrol: Adeptus Mechanicus](https://greyhoard.com/box/cp-admech) | Combat Patrol | Current | 19 | 275 | $177.00 | $144.50 | POOR VALUE |
+| [Eye of Terror Battalion: Adeptus Mechanicus](https://greyhoard.com/box/eye-of-terror-battalion-adeptus-mechanicus.md) | Battalion | Current | 3 | 415 | $170.00 | $144.50 | FAIR VALUE |
+| [Combat Patrol: Adeptus Mechanicus](https://greyhoard.com/box/cp-admech.md) | Combat Patrol | Current | 19 | 275 | $177.00 | $144.50 | POOR VALUE |
 | [Adeptus Mechanicus Vanguard Detachment](https://greyhoard.com/box/adeptus-mechanicus-vanguard-detachment) | Apocalypse Detachment | Discontinued | 10 | 570 | $170.00 | not tracked | NOT SCORED |
 | [Battleforce: Elimination Maniple](https://greyhoard.com/box/battleforce-elimination-maniple) | Battleforce | Discontinued | 20 | 700 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Fist of the Omnissiah](https://greyhoard.com/box/battleforce-fist-of-the-omnissiah) | Battleforce | Discontinued | 20 | 555 | $170.00 | not tracked | NOT SCORED |
@@ -19,7 +19,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Boarding Patrol: Adeptus Mechanicus](https://greyhoard.com/box/boarding-patrol-adeptus-mechanicus) | Boarding Patrol | Discontinued | 19 | 315 | $140.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Adeptus Mechanicus (2021)](https://greyhoard.com/box/combat-patrol-adeptus-mechanicus-2021) | Combat Patrol | Discontinued | 15 | 410 | $140.00 | not tracked | NOT SCORED |
 | [Forgebane](https://greyhoard.com/box/forgebane) | Battlebox | Discontinued | 27 | 725 | $160.00 | not tracked | NOT SCORED |
-| [Kill Team: Battleclade](https://greyhoard.com/box/kill-team-battleclade) | Kill Team | Current | 10 | n/a | $76.00 | $62.48 | GOOD VALUE |
+| [Kill Team: Battleclade](https://greyhoard.com/box/kill-team-battleclade.md) | Kill Team | Current | 10 | n/a | $76.00 | $62.48 | GOOD VALUE |
 | [Kill Team: Starter Set (2018)](https://greyhoard.com/box/kill-team-starter-set-2018) | Kill Team | Discontinued | 20 | n/a | $130.00 | not tracked | NOT SCORED |
 | [Kill Team: Theta-7 Acquisitus](https://greyhoard.com/box/kill-team-theta-7-acquisitus) | Kill Team | Discontinued | 6 | n/a | $65.00 | not tracked | NOT SCORED |
 | [Kill Team: Typhon](https://greyhoard.com/box/kt-typhon) | Kill Team | Discontinued | 26 | n/a | $170.00 | not tracked | NOT SCORED |

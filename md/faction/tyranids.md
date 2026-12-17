@@ -10,9 +10,9 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Leviathan - Tyranid Half (split)](https://greyhoard.com/box/leviathan-tyranids) | Launch Box | Discontinued | 47 | 720 | $125.00 | $185.00 | POOR VALUE |
-| [Combat Patrol: Tyranid Assault Brood](https://greyhoard.com/box/cp-tyranid-assault-brood) | Combat Patrol | Current | 18 | 410 | $177.00 | $150.99 | FAIR VALUE |
-| [Battleforce: Tyranid Swarm](https://greyhoard.com/box/tyranid-swarm) | Battleforce | Current | 30 | 550 | $265.00 | $216.76 | POOR VALUE |
+| [Leviathan - Tyranid Half (split)](https://greyhoard.com/box/leviathan-tyranids.md) | Launch Box | Discontinued | 47 | 720 | $125.00 | $185.00 | POOR VALUE |
+| [Combat Patrol: Tyranid Assault Brood](https://greyhoard.com/box/cp-tyranid-assault-brood.md) | Combat Patrol | Current | 18 | 410 | $177.00 | $150.99 | FAIR VALUE |
+| [Battleforce: Tyranid Swarm](https://greyhoard.com/box/tyranid-swarm.md) | Battleforce | Current | 30 | 550 | $265.00 | $216.76 | POOR VALUE |
 | [Battleforce: Bioswarm](https://greyhoard.com/box/battleforce-bioswarm) | Battleforce | Discontinued | 46 | 685 | $185.00 | not tracked | NOT SCORED |
 | [Battleforce: Brood Swarm](https://greyhoard.com/box/battleforce-brood-swarm) | Battleforce | Discontinued | 31 | 705 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Onslaught Swarm](https://greyhoard.com/box/battleforce-onslaught-swarm) | Battleforce | Discontinued | 34 | 765 | $230.00 | not tracked | NOT SCORED |
@@ -20,7 +20,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Combat Patrol: Tyranids (2022)](https://greyhoard.com/box/combat-patrol-tyranids-2022) | Combat Patrol | Discontinued | 43 | 470 | $150.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Tyranids](https://greyhoard.com/box/cp-tyranids) | Combat Patrol | Discontinued | 32 | 430 | $160.00 | not tracked | NOT SCORED |
 | [Battleforce: Crusher Stampede](https://greyhoard.com/box/crusher-stampede) | Battleforce | Discontinued | 7 | 720 | $250.00 | not tracked | NOT SCORED |
-| [Kill Team: Raveners](https://greyhoard.com/box/kill-team-raveners) | Kill Team | Current | 5 | n/a | $72.00 | $58.65 | GOOD VALUE |
+| [Kill Team: Raveners](https://greyhoard.com/box/kill-team-raveners.md) | Kill Team | Current | 5 | n/a | $72.00 | $58.65 | GOOD VALUE |
 | [Kill Team: The Writhing Shadow](https://greyhoard.com/box/kill-team-the-writhing-shadow) | Kill Team | Discontinued | 8 | n/a | $50.00 | not tracked | NOT SCORED |
 | [Start Collecting! Tyranids](https://greyhoard.com/box/start-collecting-tyranids) | Start Collecting! | Discontinued | 10 | 300 | $95.00 | not tracked | NOT SCORED |
 | [Start Collecting! Tyranids (2016)](https://greyhoard.com/box/start-collecting-tyranids-2016) | Start Collecting! | Discontinued | 14 | 330 | $85.00 | not tracked | NOT SCORED |

@@ -18,7 +18,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Battleforce: Mortisan Tithe-Echelon](https://greyhoard.com/box/battleforce-mortisan-tithe-echelon) | Battleforce | Discontinued | 27 | 1000 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Praetorian Spearhead](https://greyhoard.com/box/battleforce-praetorian-spearhead) | Battleforce | Discontinued | 31 | 1240 | $220.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Kainan's Reapers](https://greyhoard.com/box/warhammer-underworlds-kainans-reapers) | Warband Box | Discontinued | 6 | n/a | $41.95 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Thanatek's Tithe](https://greyhoard.com/box/warhammer-underworlds-thanateks-tithe) | Warband Box | Current | 5 | n/a | $48.00 | $39.95 | GOOD VALUE |
+| [Warhammer Underworlds: Thanatek's Tithe](https://greyhoard.com/box/warhammer-underworlds-thanateks-tithe.md) | Warband Box | Current | 5 | n/a | $48.00 | $39.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

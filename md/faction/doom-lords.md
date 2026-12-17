@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Chaos Chosen Team - Doom Lords](https://greyhoard.com/box/blood-bowl-chaos-chosen-team-doom-lords) | Team Box | Current | 12 | 880000 | $58.00 | $44.95 | GOOD VALUE |
+| [Chaos Chosen Team - Doom Lords](https://greyhoard.com/box/blood-bowl-chaos-chosen-team-doom-lords.md) | Team Box | Current | 12 | 880000 | $58.00 | $44.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

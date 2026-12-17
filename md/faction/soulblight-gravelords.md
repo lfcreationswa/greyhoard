@@ -15,14 +15,14 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Battleforce: Revenant Legion](https://greyhoard.com/box/battleforce-revenant-legion) | Battleforce | Discontinued | 66 | 830 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Vengorian Court](https://greyhoard.com/box/battleforce-vengorian-court) | Battleforce | Discontinued | 39 | 830 | $220.00 | not tracked | NOT SCORED |
 | [Deathrattle Army Set](https://greyhoard.com/box/deathrattle-army-set) | Army Box | Discontinued | 26 | 560 | $230.00 | not tracked | NOT SCORED |
-| [Spearhead: Soulblight Gravelords - Deathrattle Tomb Host](https://greyhoard.com/box/sp-soulblight-tomb-host) | Spearhead | Current | 36 | n/a | $156.00 | $132.60 | GOOD VALUE |
+| [Spearhead: Soulblight Gravelords - Deathrattle Tomb Host](https://greyhoard.com/box/sp-soulblight-tomb-host.md) | Spearhead | Current | 36 | n/a | $156.00 | $132.60 | GOOD VALUE |
 | [Start Collecting! Skeleton Horde](https://greyhoard.com/box/start-collecting-skeleton-horde) | Start Collecting! | Discontinued | 16 | 710 | $90.00 | not tracked | NOT SCORED |
 | [Start Collecting! Soulblight Gravelords](https://greyhoard.com/box/start-collecting-soulblight-gravelords) | Start Collecting! | Discontinued | 26 | 630 | $95.00 | not tracked | NOT SCORED |
 | [Veremord's Shamblers](https://greyhoard.com/box/veremords-shamblers) | Regiment of Renown | Discontinued | 21 | 210 | $70.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Morbid Minions](https://greyhoard.com/box/warhammer-underworlds-morbid-minions) | Warband Bundle | Current | 24 | n/a | $105.00 | $89.25 | GOOD VALUE |
+| [Warhammer Underworlds: Morbid Minions](https://greyhoard.com/box/warhammer-underworlds-morbid-minions.md) | Warband Bundle | Current | 24 | n/a | $105.00 | $89.25 | GOOD VALUE |
 | [Warhammer Underworlds: Sepulchral Guard](https://greyhoard.com/box/warhammer-underworlds-sepulchral-guard) | Warband Box | Discontinued | 7 | n/a | $30.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: The Crimson Court](https://greyhoard.com/box/warhammer-underworlds-the-crimson-court) | Warband Box | Discontinued | 4 | n/a | $40.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: The Exiled Dead](https://greyhoard.com/box/warhammer-underworlds-the-exiled-dead) | Warband Box | Discontinued | 7 | n/a | $42.00 | $28.55 | GREAT VALUE |
+| [Warhammer Underworlds: The Exiled Dead](https://greyhoard.com/box/warhammer-underworlds-the-exiled-dead.md) | Warband Box | Discontinued | 7 | n/a | $42.00 | $28.55 | GREAT VALUE |
 | [Warhammer Underworlds: Zondara's Gravebreakers](https://greyhoard.com/box/warhammer-underworlds-zondaras-gravebreakers) | Warband Box | Discontinued | 5 | n/a | $42.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

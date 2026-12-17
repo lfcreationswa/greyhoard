@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Lords of the Maelstrom](https://greyhoard.com/box/lords-of-the-maelstrom) | Battleforce | Discontinued | 36 | 680 | $255.00 | $299.95 | POOR VALUE |
-| [Combat Patrol: Red Corsairs](https://greyhoard.com/box/cp-red-corsairs) | Combat Patrol | Current | 17 | 310 | $177.00 | $145.95 | POOR VALUE |
+| [Battleforce: Lords of the Maelstrom](https://greyhoard.com/box/lords-of-the-maelstrom.md) | Battleforce | Discontinued | 36 | 680 | $255.00 | $299.95 | POOR VALUE |
+| [Combat Patrol: Red Corsairs](https://greyhoard.com/box/cp-red-corsairs.md) | Combat Patrol | Current | 17 | 310 | $177.00 | $145.95 | POOR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

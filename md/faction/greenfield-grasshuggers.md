@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Halfling Team - Greenfield Grasshuggers](https://greyhoard.com/box/blood-bowl-halfling-team-greenfield-grasshuggers) | Team Box | Current | 12 | 440000 | $58.00 | $49.30 | GOOD VALUE |
+| [Halfling Team - Greenfield Grasshuggers](https://greyhoard.com/box/blood-bowl-halfling-team-greenfield-grasshuggers.md) | Team Box | Current | 12 | 440000 | $58.00 | $49.30 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Norse Team - Norsca Rampagers](https://greyhoard.com/box/blood-bowl-norse-team-norsca-rampagers) | Team Box | Current | 14 | 920000 | $58.00 | $47.95 | GOOD VALUE |
+| [Norse Team - Norsca Rampagers](https://greyhoard.com/box/blood-bowl-norse-team-norsca-rampagers.md) | Team Box | Current | 14 | 920000 | $58.00 | $47.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

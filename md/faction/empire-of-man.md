@@ -11,7 +11,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Empire of Man: Battle March Army](https://greyhoard.com/box/empire-of-man-battle-march-army.md) | Battle March Army | Current | 56 | 600 | $170.00 | $144.50 | GREAT VALUE |
-| [Empire of Man: Battalion](https://greyhoard.com/box/empire-of-man-battalion) | Battalion | Current | 61 | 625 | $195.00 | $184.99 | GOOD VALUE |
+| [Empire of Man: Battalion](https://greyhoard.com/box/empire-of-man-battalion.md) | Battalion | Current | 61 | 625 | $195.00 | $184.99 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

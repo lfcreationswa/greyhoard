@@ -10,15 +10,15 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Dominion](https://greyhoard.com/box/dominion) | Launch Box | Discontinued | 60 | 1810 | $199.00 | $179.99 | GOOD VALUE |
+| [Dominion](https://greyhoard.com/box/dominion.md) | Launch Box | Discontinued | 60 | 1810 | $199.00 | $179.99 | GOOD VALUE |
 | [Age of Sigmar Starter Set (2024)](https://greyhoard.com/box/age-of-sigmar-starter-set-2024.md) | Starter Set | Current | 35 | 840 | $118.00 | $100.30 | GREAT VALUE |
-| [Skaventide](https://greyhoard.com/box/skaventide) | Launch Box | Current | 74 | 1900 | $265.00 | $264.99 | GOOD VALUE |
-| [Warrior Starter Set](https://greyhoard.com/box/warrior-starter-set) | Starter Set | Discontinued | 18 | 420 | $52.00 | $58.65 | POOR VALUE |
-| [Harbinger Starter Set](https://greyhoard.com/box/harbinger-starter-set) | Starter Set | Discontinued | 32 | 660 | $105.00 | $96.90 | GOOD VALUE |
+| [Skaventide](https://greyhoard.com/box/skaventide.md) | Launch Box | Current | 74 | 1900 | $265.00 | $264.99 | GOOD VALUE |
+| [Warrior Starter Set](https://greyhoard.com/box/warrior-starter-set.md) | Starter Set | Discontinued | 18 | 420 | $52.00 | $58.65 | POOR VALUE |
+| [Harbinger Starter Set](https://greyhoard.com/box/harbinger-starter-set.md) | Starter Set | Discontinued | 32 | 660 | $105.00 | $96.90 | GOOD VALUE |
 | [Age of Sigmar Ultimate Starter Set (2024)](https://greyhoard.com/box/age-of-sigmar-ultimate-starter-set-2024.md) | Starter Set | Current | 37 | 950 | $230.00 | $195.50 | GREAT VALUE |
 | [Battleforce: Annihilation Host](https://greyhoard.com/box/battleforce-annihilation-host.md) | Battleforce | Current | 15 | 970 | $255.00 | $216.99 | GREAT VALUE |
 | [Age of Sigmar Introductory Set (2024)](https://greyhoard.com/box/age-of-sigmar-introductory-set-2024.md) | Starter Set | Current | 25 | 240 | $72.00 | $61.99 | GREAT VALUE |
-| [Extremis Starter Set](https://greyhoard.com/box/extremis-starter-set) | Starter Set | Discontinued | 32 | 660 | $195.00 | $175.00 | GREAT VALUE |
+| [Extremis Starter Set](https://greyhoard.com/box/extremis-starter-set.md) | Starter Set | Discontinued | 32 | 660 | $195.00 | $175.00 | GREAT VALUE |
 | [Battleforce: Thunderstrike Spearhead](https://greyhoard.com/box/battleforce-thunderstrike-spearhead) | Battleforce | Discontinued | 26 | 1000 | $210.00 | not tracked | NOT SCORED |
 | [Exorcism Soulstrike](https://greyhoard.com/box/exorcism-soulstrike) | Battleforce | Discontinued | 22 | n/a | $185.00 | not tracked | NOT SCORED |
 | [Soul Wars](https://greyhoard.com/box/soul-wars) | Launch Box | Discontinued | 52 | n/a | $160.00 | not tracked | NOT SCORED |
@@ -31,11 +31,11 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Warcry: Thunderstrike Stormcast Eternals](https://greyhoard.com/box/warcry-thunderstrike-stormcast-eternals) | Warband Box | Discontinued | 8 | 1170 | $60.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Champions of Dreadfane](https://greyhoard.com/box/warhammer-underworlds-champions-of-dreadfane) | Warband Bundle | Discontinued | 7 | n/a | $55.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Dreadfane](https://greyhoard.com/box/warhammer-underworlds-dreadfane) | Boxed Game | Discontinued | 7 | n/a | $50.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Embergard](https://greyhoard.com/box/warhammer-underworlds-embergard) | Core Set | Current | 8 | n/a | $107.00 | $84.90 | GOOD VALUE |
+| [Warhammer Underworlds: Embergard](https://greyhoard.com/box/warhammer-underworlds-embergard.md) | Core Set | Current | 8 | n/a | $107.00 | $84.90 | GOOD VALUE |
 | [Warhammer Underworlds: Harrowdeep](https://greyhoard.com/box/warhammer-underworlds-harrowdeep.md) | Core Set | Discontinued | 9 | n/a | $95.00 | $67.99 | GREAT VALUE |
 | [Warhammer Underworlds: Nightvault](https://greyhoard.com/box/warhammer-underworlds-nightvault) | Core Set | Discontinued | 10 | n/a | $60.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Rivals of Harrowdeep](https://greyhoard.com/box/warhammer-underworlds-rivals-of-harrowdeep) | Warband Bundle | Discontinued | 9 | n/a | $80.00 | $68.00 | GOOD VALUE |
-| [Warhammer Underworlds: Seekers in Shadow](https://greyhoard.com/box/warhammer-underworlds-seekers-in-shadow) | Warband Bundle | Current | 19 | n/a | $105.00 | $89.25 | GOOD VALUE |
+| [Warhammer Underworlds: Rivals of Harrowdeep](https://greyhoard.com/box/warhammer-underworlds-rivals-of-harrowdeep.md) | Warband Bundle | Discontinued | 9 | n/a | $80.00 | $68.00 | GOOD VALUE |
+| [Warhammer Underworlds: Seekers in Shadow](https://greyhoard.com/box/warhammer-underworlds-seekers-in-shadow.md) | Warband Bundle | Current | 19 | n/a | $105.00 | $89.25 | GOOD VALUE |
 | [Warhammer Underworlds: Shadespire](https://greyhoard.com/box/warhammer-underworlds-shadespire) | Core Set | Discontinued | 8 | n/a | $60.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Starter Set (2023)](https://greyhoard.com/box/warhammer-underworlds-starter-set-2023) | Starter Set | Discontinued | 10 | n/a | $65.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Starter Set (Barnes & Noble variant)](https://greyhoard.com/box/warhammer-underworlds-starter-set-barnes-noble-variant) | Starter Set | Discontinued | 10 | n/a | $60.00 | not tracked | NOT SCORED |

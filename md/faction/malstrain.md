@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Malstrain Genestealer Abomination Gang](https://greyhoard.com/box/necromunda-malstrain-genestealer-abomination-gang) | Gang Box | Current | 10 | n/a | $55.00 | $46.95 | FAIR VALUE |
+| [Necromunda: Malstrain Genestealer Abomination Gang](https://greyhoard.com/box/necromunda-malstrain-genestealer-abomination-gang.md) | Gang Box | Current | 10 | n/a | $55.00 | $46.95 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

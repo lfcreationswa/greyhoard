@@ -10,9 +10,9 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Delaque Gang](https://greyhoard.com/box/necromunda-delaque-gang) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
-| [Necromunda: Delaque Nacht-Ghul, Psy-Gheists & Piscean Spektor](https://greyhoard.com/box/necromunda-delaque-nacht-ghul-psy-gheists-piscean-spektor) | Reinforcement Box | Current | 7 | n/a | $55.00 | $45.99 | GOOD VALUE |
-| [Necromunda: Delaque Underhive Crew](https://greyhoard.com/box/necromunda-delaque-underhive-crew) | Gang Box | Current | 17 | n/a | $97.50 | $82.88 | FAIR VALUE |
+| [Necromunda: Delaque Gang](https://greyhoard.com/box/necromunda-delaque-gang.md) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Delaque Nacht-Ghul, Psy-Gheists & Piscean Spektor](https://greyhoard.com/box/necromunda-delaque-nacht-ghul-psy-gheists-piscean-spektor.md) | Reinforcement Box | Current | 7 | n/a | $55.00 | $45.99 | GOOD VALUE |
+| [Necromunda: Delaque Underhive Crew](https://greyhoard.com/box/necromunda-delaque-underhive-crew.md) | Gang Box | Current | 17 | n/a | $97.50 | $82.88 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

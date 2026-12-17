@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Corpse Grinder Cult Gang](https://greyhoard.com/box/necromunda-corpse-grinder-cult-gang) | Gang Box | Current | 10 | n/a | $55.00 | $45.05 | GOOD VALUE |
+| [Necromunda: Corpse Grinder Cult Gang](https://greyhoard.com/box/necromunda-corpse-grinder-cult-gang.md) | Gang Box | Current | 10 | n/a | $55.00 | $45.05 | GOOD VALUE |
 | [Necromunda: Dark Uprising](https://greyhoard.com/box/necromunda-dark-uprising) | Boxed Game | Discontinued | 26 | n/a | $290.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

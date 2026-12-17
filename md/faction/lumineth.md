@@ -10,13 +10,13 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Iliathan Warhost](https://greyhoard.com/box/battleforce-iliathan-warhost) | Battleforce | Discontinued | 37 | 990 | $250.00 | $214.95 | GREAT VALUE |
+| [Battleforce: Iliathan Warhost](https://greyhoard.com/box/battleforce-iliathan-warhost.md) | Battleforce | Discontinued | 37 | 990 | $250.00 | $214.95 | GREAT VALUE |
 | [Battleforce: Vanari Shining Host](https://greyhoard.com/box/battleforce-vanari-shining-host) | Battleforce | Discontinued | 23 | 810 | $210.00 | not tracked | NOT SCORED |
 | [Spearhead: Lumineth Realm-lords - Glittering Phalanx](https://greyhoard.com/box/glittering-phalanx) | Spearhead | Discontinued | 26 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Spearhead: Lumineth Realm-lords - Hurakan Vanguard](https://greyhoard.com/box/sp-lumineth-hurakan.md) | Spearhead | Current | 17 | n/a | $156.00 | $128.95 | GREAT VALUE |
 | [Warcry: Lumineth Realm-lords](https://greyhoard.com/box/warcry-lumineth-realm-lords) | Warband Box | Discontinued | 15 | 1250 | $80.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Direchasm](https://greyhoard.com/box/warhammer-underworlds-direchasm) | Core Set | Discontinued | 8 | n/a | $75.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Thyrielle's Zephyrites](https://greyhoard.com/box/warhammer-underworlds-thyrielles-zephyrites) | Warband Box | Current | 5 | n/a | $48.00 | $39.95 | GOOD VALUE |
+| [Warhammer Underworlds: Thyrielle's Zephyrites](https://greyhoard.com/box/warhammer-underworlds-thyrielles-zephyrites.md) | Warband Box | Current | 5 | n/a | $48.00 | $39.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

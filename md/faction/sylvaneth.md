@@ -12,15 +12,15 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 |---|---|---|---|---|---|---|---|
 | [Battleforce: Strongroot Grove](https://greyhoard.com/box/battleforce-strongroot-grove.md) | Battleforce | Discontinued | 9 | 1160 | $250.00 | $216.75 | GREAT VALUE |
 | [Battleforce: Outcast Spitegrove](https://greyhoard.com/box/battleforce-outcast-spitegrove.md) | Battleforce | Discontinued | 37 | 1070 | $250.00 | $219.71 | GREAT VALUE |
-| [The Twisted Branch](https://greyhoard.com/box/the-twisted-branch) | Regiment of Renown | Current | 9 | 210 | $77.00 | $65.95 | GOOD VALUE |
+| [The Twisted Branch](https://greyhoard.com/box/the-twisted-branch.md) | Regiment of Renown | Current | 9 | 210 | $77.00 | $65.95 | GOOD VALUE |
 | [Spearhead: Sylvaneth - Bitterbark Copse](https://greyhoard.com/box/aos-spearhead-sylvaneth-bitterbark-copse) | Spearhead | Discontinued | 10 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Battleforce: Revenant Wargrove](https://greyhoard.com/box/battleforce-revenant-wargrove) | Battleforce | Discontinued | 29 | n/a | $210.00 | not tracked | NOT SCORED |
 | [Elthwin's Thorns](https://greyhoard.com/box/elthwins-thorns) | Regiment of Renown | Discontinued | 6 | 200 | $70.00 | not tracked | NOT SCORED |
-| [Spearhead: Sylvaneth - Spitewing Flight](https://greyhoard.com/box/sp-sylvaneth-spitewing) | Spearhead | Current | 12 | n/a | $156.00 | $128.95 | GREAT VALUE |
+| [Spearhead: Sylvaneth - Spitewing Flight](https://greyhoard.com/box/sp-sylvaneth-spitewing.md) | Spearhead | Current | 12 | n/a | $156.00 | $128.95 | GREAT VALUE |
 | [Start Collecting! Sylvaneth](https://greyhoard.com/box/start-collecting-sylvaneth) | Start Collecting! | Discontinued | 18 | n/a | $90.00 | not tracked | NOT SCORED |
 | [Warcry: Sylvaneth](https://greyhoard.com/box/warcry-sylvaneth) | Warband Box | Discontinued | 8 | 925 | $75.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Beastgrave](https://greyhoard.com/box/warhammer-underworlds-beastgrave) | Core Set | Discontinued | 11 | n/a | $70.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Spitewood](https://greyhoard.com/box/warhammer-underworlds-spitewood) | Boxed Expansion | Current | 8 | n/a | $85.00 | $75.65 | FAIR VALUE |
+| [Warhammer Underworlds: Spitewood](https://greyhoard.com/box/warhammer-underworlds-spitewood.md) | Boxed Expansion | Current | 8 | n/a | $85.00 | $75.65 | FAIR VALUE |
 | [Warhammer Underworlds: Ylthari's Guardians](https://greyhoard.com/box/warhammer-underworlds-yltharis-guardians) | Warband Box | Discontinued | 4 | n/a | $30.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

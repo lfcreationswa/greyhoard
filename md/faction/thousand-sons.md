@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Thousand Sons](https://greyhoard.com/box/cp-thousand-sons) | Combat Patrol | Current | 15 | 490 | $177.00 | $144.95 | GOOD VALUE |
-| [Combat Patrol: Thousand Sons (2022)](https://greyhoard.com/box/combat-patrol-thousand-sons-2022) | Combat Patrol | Discontinued | 26 | 435 | $150.00 | $174.72 | POOR VALUE |
+| [Combat Patrol: Thousand Sons](https://greyhoard.com/box/cp-thousand-sons.md) | Combat Patrol | Current | 15 | 490 | $177.00 | $144.95 | GOOD VALUE |
+| [Combat Patrol: Thousand Sons (2022)](https://greyhoard.com/box/combat-patrol-thousand-sons-2022.md) | Combat Patrol | Discontinued | 26 | 435 | $150.00 | $174.72 | POOR VALUE |
 | [Battleforce: Court of the Crimson King](https://greyhoard.com/box/battleforce-court-of-the-crimson-king) | Battleforce | Discontinued | 24 | 1120 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Sekhmet Coven](https://greyhoard.com/box/battleforce-sekhmet-coven) | Battleforce | Discontinued | 15 | 950 | $250.00 | not tracked | NOT SCORED |
 | [Battleforce: Warpflame Thrallband](https://greyhoard.com/box/battleforce-warpflame-thrallband) | Battleforce | Discontinued | 22 | 855 | $210.00 | not tracked | NOT SCORED |

@@ -1,0 +1,54 @@
+# Combat Patrol: Thousand Sons
+
+Thousand Sons · Warhammer 40,000 · Combat Patrol · 2025 · Current
+
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-thousand-sons
+
+## Verdict: GOOD VALUE
+
+GOOD VALUE: 3.38 points per dollar at $144.95, 18.1% under MSRP, and 7.7% under buying the contents separately. Solid math without needing every model in the box to earn its place.
+
+| Measure | Value |
+|---|---|
+| Models | 15 |
+| Points | 490 |
+| Games Workshop MSRP | $177.00 |
+| Best tracked price | $144.95 |
+| Discount vs MSRP | 18.1% |
+| Points per dollar | 3.38 |
+| Cost per model | $9.66 |
+| Buying contents separately | $157.10 |
+| Faction | [Thousand Sons](https://greyhoard.com/faction/thousand-sons.md) |
+
+## Contents
+
+| Unit | Models | Points |
+|---|---|---|
+| Daemon Prince | 1 | 185 |
+| Tzaangor Shaman | 1 | 65 |
+| Rubric Marines | 10 | 190 |
+| Tzaangor Enlightened | 3 | 50 |
+
+## Strengths
+
+- 490 points from just 15 models, a Daemon Prince does heavy lifting
+- Rubric Marines are the core every Thousand Sons list starts from
+
+## Watch out
+
+- The separate-kit total covers only the kits with a listed price, so the true total is higher
+- Only 15 models, cost per model is the highest of the in-stock patrols here
+
+## Tracked retailers
+
+| Retailer | Price | Note |
+|---|---|---|
+| Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-thousand-sons-2025) |
+| Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not a live in-stock price. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-thousand-sons-gw-73-362.html) |
+| Noble Knight Games | - | Only an out-of-print listing of the older 2022 box was found, not used |
+| Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-thousand-sons) |
+| Walmart | $144.95 | In stock (Walmart Marketplace Seller): theCARDbank Collectibles, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/16505473496) |
+
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F8BVJ69F?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+
+As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

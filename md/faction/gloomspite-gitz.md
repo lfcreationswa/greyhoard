@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Gitmob Army Set](https://greyhoard.com/box/gitmob-army-set) | Army Box | Discontinued | 9 | 470 | $230.00 | $202.94 | POOR VALUE |
+| [Gitmob Army Set](https://greyhoard.com/box/gitmob-army-set.md) | Army Box | Discontinued | 9 | 470 | $230.00 | $202.94 | POOR VALUE |
 | [Spearhead: Gloomspite Gitz - Bad Moon Madmob](https://greyhoard.com/box/aos-spearhead-gloomspite-gitz-bad-moon-madmob) | Spearhead | Discontinued | 34 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Spearhead: Gloomspite Gitz - Snarlpack Huntaz](https://greyhoard.com/box/aos-spearhead-gloomspite-snarlpack-huntaz.md) | Spearhead | Current | 11 | n/a | $156.00 | $132.60 | GREAT VALUE |
 | [Battleforce: Dankhold Rampage](https://greyhoard.com/box/battleforce-dankhold-rampage) | Battleforce | Discontinued | 11 | 980 | $250.00 | not tracked | NOT SCORED |
@@ -22,9 +22,9 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Start Collecting! Gloomspite Gitz](https://greyhoard.com/box/start-collecting-gloomspite-gitz) | Start Collecting! | Discontinued | 16 | 340 | $95.00 | not tracked | NOT SCORED |
 | [Trugg's Great Troggherd](https://greyhoard.com/box/truggs-great-troggherd) | Value bundle | Discontinued | 7 | 680 | $150.00 | not tracked | NOT SCORED |
 | [Warcry: Gloomspite Gitz](https://greyhoard.com/box/warcry-gloomspite-gitz) | Warband Box | Discontinued | 13 | 2250 | $50.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Borgit's Beastgrabbaz](https://greyhoard.com/box/warhammer-underworlds-borgits-beastgrabbaz) | Warband Box | Current | 5 | n/a | $44.00 | $39.95 | FAIR VALUE |
-| [Warhammer Underworlds: Brutes and Bandits](https://greyhoard.com/box/warhammer-underworlds-brutes-and-bandits) | Warband Bundle | Current | 20 | n/a | $105.00 | $89.25 | GOOD VALUE |
-| [Warhammer Underworlds: Gitz and Goliaths](https://greyhoard.com/box/warhammer-underworlds-gitz-and-goliaths) | Warband Bundle | Current | 22 | n/a | $105.00 | $89.25 | GOOD VALUE |
+| [Warhammer Underworlds: Borgit's Beastgrabbaz](https://greyhoard.com/box/warhammer-underworlds-borgits-beastgrabbaz.md) | Warband Box | Current | 5 | n/a | $44.00 | $39.95 | FAIR VALUE |
+| [Warhammer Underworlds: Brutes and Bandits](https://greyhoard.com/box/warhammer-underworlds-brutes-and-bandits.md) | Warband Bundle | Current | 20 | n/a | $105.00 | $89.25 | GOOD VALUE |
+| [Warhammer Underworlds: Gitz and Goliaths](https://greyhoard.com/box/warhammer-underworlds-gitz-and-goliaths.md) | Warband Bundle | Current | 22 | n/a | $105.00 | $89.25 | GOOD VALUE |
 | [Warhammer Underworlds: Grinkrak's Looncourt](https://greyhoard.com/box/warhammer-underworlds-grinkraks-looncourt) | Warband Box | Discontinued | 7 | n/a | $42.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Mollog's Mob](https://greyhoard.com/box/warhammer-underworlds-mollogs-mob) | Warband Box | Discontinued | 4 | n/a | $30.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Rippa's Snarlfangs](https://greyhoard.com/box/warhammer-underworlds-rippas-snarlfangs) | Warband Box | Discontinued | 3 | n/a | $30.00 | not tracked | NOT SCORED |

@@ -15,7 +15,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Carrion Empire](https://greyhoard.com/box/carrion-empire) | Battlebox | Discontinued | 33 | 1090 | $160.00 | not tracked | NOT SCORED |
 | [Flesh-eater Courts Army Set](https://greyhoard.com/box/flesh-eater-courts-army-set) | Army Box | Discontinued | 25 | 630 | $200.00 | not tracked | NOT SCORED |
 | [Jerrion's Delegation](https://greyhoard.com/box/jerrions-delegation) | Regiment of Renown | Discontinued | 27 | 480 | $130.00 | not tracked | NOT SCORED |
-| [Spearhead: Flesh-eater Courts - Charnel Watch](https://greyhoard.com/box/sp-fec-charnel-watch) | Spearhead | Current | 17 | n/a | $156.00 | $132.60 | GOOD VALUE |
+| [Spearhead: Flesh-eater Courts - Charnel Watch](https://greyhoard.com/box/sp-fec-charnel-watch.md) | Spearhead | Current | 17 | n/a | $156.00 | $132.60 | GOOD VALUE |
 | [Start Collecting! Flesh-eater Courts](https://greyhoard.com/box/start-collecting-flesh-eater-courts) | Start Collecting! | Discontinued | 14 | n/a | $90.00 | not tracked | NOT SCORED |
 | [The Scarlet Jury](https://greyhoard.com/box/the-scarlet-jury) | Regiment of Renown | Discontinued | 12 | 300 | $94.00 | not tracked | NOT SCORED |
 | [Warcry: Flesh-Eater Courts](https://greyhoard.com/box/warcry-flesh-eater-courts) | Warband Box | Discontinued | 13 | 1355 | $60.00 | not tracked | NOT SCORED |

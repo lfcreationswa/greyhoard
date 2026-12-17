@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Dark Angels](https://greyhoard.com/box/cp-dark-angels) | Combat Patrol | Current | 19 | 450 | $177.00 | $144.50 | GOOD VALUE |
+| [Combat Patrol: Dark Angels](https://greyhoard.com/box/cp-dark-angels.md) | Combat Patrol | Current | 19 | 450 | $177.00 | $144.50 | GOOD VALUE |
 | [Combat Patrol: Dark Angels (2021)](https://greyhoard.com/box/combat-patrol-dark-angels-2021) | Combat Patrol | Discontinued | 10 | 450 | $140.00 | not tracked | NOT SCORED |
 | [Deathwing Assault](https://greyhoard.com/box/deathwing-assault-2024) | Army Box | Discontinued | 16 | 755 | $220.00 | not tracked | NOT SCORED |
 | [Battleforce: Inner Circle Task Force](https://greyhoard.com/box/inner-circle-task-force) | Battleforce | Discontinued | 22 | 1150 | $240.00 | not tracked | NOT SCORED |

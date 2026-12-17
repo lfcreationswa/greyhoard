@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Black Templars](https://greyhoard.com/box/cp-black-templars) | Combat Patrol | Current | 19 | 485 | $177.00 | $144.51 | GOOD VALUE |
+| [Combat Patrol: Black Templars](https://greyhoard.com/box/cp-black-templars.md) | Combat Patrol | Current | 19 | 485 | $177.00 | $144.51 | GOOD VALUE |
 | [Black Templars Army Set](https://greyhoard.com/box/black-templars-army-set) | Army Box | Discontinued | 13 | 520 | $199.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Black Templars (2021)](https://greyhoard.com/box/combat-patrol-black-templars-2021) | Combat Patrol | Discontinued | 17 | 410 | $140.00 | not tracked | NOT SCORED |
 

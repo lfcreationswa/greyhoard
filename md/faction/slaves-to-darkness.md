@@ -10,10 +10,10 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Warcry: Chaotic Beasts](https://greyhoard.com/box/warcry-chaotic-beasts) | Thrall Box | Discontinued | 12 | 1080 | $45.00 | $60.00 | POOR VALUE |
+| [Warcry: Chaotic Beasts](https://greyhoard.com/box/warcry-chaotic-beasts.md) | Thrall Box | Discontinued | 12 | 1080 | $45.00 | $60.00 | POOR VALUE |
 | [Battleforce: Legion of Damnation](https://greyhoard.com/box/battleforce-legion-of-damnation.md) | Battleforce | Current | 24 | 1090 | $255.00 | $216.75 | GREAT VALUE |
 | [Abraxia's Varanspear](https://greyhoard.com/box/abraxias-varanspear) | Value bundle | Discontinued | 4 | 520 | $160.00 | not tracked | NOT SCORED |
-| [Spearhead: Slaves to Darkness - Bloodwind Legion](https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion) | Spearhead | Discontinued | 17 | n/a | $145.00 | $132.60 | GOOD VALUE |
+| [Spearhead: Slaves to Darkness - Bloodwind Legion](https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion.md) | Spearhead | Discontinued | 17 | n/a | $145.00 | $132.60 | GOOD VALUE |
 | [Battleforce: Warhorde of Eternus](https://greyhoard.com/box/battleforce-warhorde-of-eternus) | Battleforce | Discontinued | 24 | 980 | $220.00 | not tracked | NOT SCORED |
 | [Darkoath Army Set](https://greyhoard.com/box/darkoath-army-set) | Army Box | Discontinued | 27 | 500 | $200.00 | not tracked | NOT SCORED |
 | [Godsworn Warband](https://greyhoard.com/box/godsworn-warband) | Battleforce | Discontinued | 29 | n/a | $170.00 | not tracked | NOT SCORED |
@@ -22,11 +22,11 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | [Spearhead: Slaves to Darkness - Darkoath Raiders](https://greyhoard.com/box/sp-slaves-darkoath.md) | Spearhead | Current | 26 | n/a | $156.00 | $112.10 | GREAT VALUE |
 | [Start Collecting! Slaves to Darkness](https://greyhoard.com/box/start-collecting-slaves-to-darkness) | Start Collecting! | Discontinued | 16 | 600 | $95.00 | not tracked | NOT SCORED |
 | [Start Collecting! Slaves to Darkness](https://greyhoard.com/box/start-collecting-slaves-to-darkness-2016) | Start Collecting! | Discontinued | 19 | n/a | $90.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Despoilers and Daemons](https://greyhoard.com/box/warhammer-underworlds-despoilers-and-daemons) | Warband Bundle | Current | 16 | n/a | $105.00 | $89.25 | GOOD VALUE |
+| [Warhammer Underworlds: Despoilers and Daemons](https://greyhoard.com/box/warhammer-underworlds-despoilers-and-daemons.md) | Warband Bundle | Current | 16 | n/a | $105.00 | $89.25 | GOOD VALUE |
 | [Warhammer Underworlds: Gnarlwood](https://greyhoard.com/box/warhammer-underworlds-gnarlwood) | Core Set | Discontinued | 9 | n/a | $95.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Godsworn Hunt](https://greyhoard.com/box/warhammer-underworlds-godsworn-hunt) | Warband Box | Discontinued | 6 | n/a | $30.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Khagra's Ravagers](https://greyhoard.com/box/warhammer-underworlds-khagras-ravagers) | Warband Box | Discontinued | 4 | n/a | $40.00 | not tracked | NOT SCORED |
-| [Warhammer Underworlds: Reavers of Ruin](https://greyhoard.com/box/warhammer-underworlds-reavers-of-ruin) | Warband Bundle | Current | 15 | n/a | $105.00 | $89.25 | GOOD VALUE |
+| [Warhammer Underworlds: Reavers of Ruin](https://greyhoard.com/box/warhammer-underworlds-reavers-of-ruin.md) | Warband Bundle | Current | 15 | n/a | $105.00 | $89.25 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

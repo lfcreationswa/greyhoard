@@ -10,14 +10,14 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Leagues of Votann](https://greyhoard.com/box/cp-votann) | Combat Patrol | Current | 19 | 365 | $177.00 | $130.04 | FAIR VALUE |
-| [Battleforce: Cthonian Prospect](https://greyhoard.com/box/cthonian-prospect) | Battleforce | Discontinued | 21 | 505 | $250.00 | $209.99 | POOR VALUE |
+| [Combat Patrol: Leagues of Votann](https://greyhoard.com/box/cp-votann.md) | Combat Patrol | Current | 19 | 365 | $177.00 | $130.04 | FAIR VALUE |
+| [Battleforce: Cthonian Prospect](https://greyhoard.com/box/cthonian-prospect.md) | Battleforce | Discontinued | 21 | 505 | $250.00 | $209.99 | POOR VALUE |
 | [Battleforce: Defenders of the Ancestors](https://greyhoard.com/box/battleforce-defenders-of-the-ancestors) | Battleforce | Discontinued | 16 | 735 | $230.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Leagues of Votann](https://greyhoard.com/box/boarding-patrol-leagues-of-votann) | Boarding Patrol | Discontinued | 21 | 375 | $140.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Leagues of Votann (2022)](https://greyhoard.com/box/combat-patrol-leagues-of-votann-2022) | Combat Patrol | Discontinued | 19 | 340 | $150.00 | not tracked | NOT SCORED |
 | [Kill Team: Gallowfall](https://greyhoard.com/box/kill-team-gallowfall) | Kill Team | Discontinued | 20 | n/a | $185.00 | not tracked | NOT SCORED |
 | [Kill Team: Hearthkyn Salvagers](https://greyhoard.com/box/kill-team-hearthkyn-salvagers) | Kill Team | Discontinued | 10 | n/a | $72.00 | not tracked | NOT SCORED |
-| [Kill Team: Hernkyn Yaegirs](https://greyhoard.com/box/kill-team-hernkyn-yaegirs) | Kill Team | Current | 10 | n/a | $72.00 | $59.95 | GOOD VALUE |
+| [Kill Team: Hernkyn Yaegirs](https://greyhoard.com/box/kill-team-hernkyn-yaegirs.md) | Kill Team | Current | 10 | n/a | $72.00 | $59.95 | GOOD VALUE |
 | [Kill Team: Termination](https://greyhoard.com/box/kill-team-termination) | Kill Team | Discontinued | 25 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Leagues of Votann Army Set](https://greyhoard.com/box/leagues-of-votann-army-set) | Army Box | Discontinued | 25 | 405 | $200.00 | not tracked | NOT SCORED |
 | [The Maelstrom Battalion: Leagues of Votann](https://greyhoard.com/box/maelstrom-battalion-leagues-of-votann) | Battalion | Discontinued | 10 | 280 | $170.00 | not tracked | NOT SCORED |

@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Bretonnian Team - Brionne Barons](https://greyhoard.com/box/blood-bowl-bretonnian-team-brionne-barons) | Team Box | Current | 12 | 840000 | $58.00 | $49.29 | GOOD VALUE |
-| [Blood Bowl: Third Season Edition](https://greyhoard.com/box/blood-bowl-third-season-edition) | Boxed Game | Current | 26 | 1840000 | $151.00 | $128.99 | FAIR VALUE |
+| [Bretonnian Team - Brionne Barons](https://greyhoard.com/box/blood-bowl-bretonnian-team-brionne-barons.md) | Team Box | Current | 12 | 840000 | $58.00 | $49.29 | GOOD VALUE |
+| [Blood Bowl: Third Season Edition](https://greyhoard.com/box/blood-bowl-third-season-edition.md) | Boxed Game | Current | 26 | 1840000 | $151.00 | $128.99 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

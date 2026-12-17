@@ -1,0 +1,52 @@
+# Necromunda: Orlock Gang
+
+House Orlock · Necromunda · Gang Box · 2018 · Current
+
+Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-gang
+
+## Verdict: GOOD VALUE
+
+GOOD VALUE: $46.75 is 15% under MSRP ($55.00). Solid math without needing every model in the box to earn its place.
+
+| Measure | Value |
+|---|---|
+| Models | 10 |
+| Points | n/a for this game or mode |
+| Games Workshop MSRP | $55.00 |
+| Best tracked price | $46.75 |
+| Discount vs MSRP | 15.0% |
+| Cost per model | $4.67 |
+| Faction | [House Orlock](https://greyhoard.com/faction/house-orlock.md) |
+
+## Contents
+
+| Unit | Models | Points |
+|---|---|---|
+| Orlock Gang fighters | 10 | - |
+
+## Strengths
+
+- Full 10-fighter House Orlock gang core with a deep weapon sprue (combat shotguns, heavy stubbers, harpoon launchers, servoclaws)
+- Long-lived kit still current in the 2026 edition and reused in the Underhive Crew bundle
+- Best verified price $46.75 sits under the $55 MSRP
+
+## Watch out
+
+- No leader/champion-specific models in the box, specialists come from separate kits
+- 2018 sculpts; newer Orlock kits (Road Warriors, Road Sergeants) are separate purchases
+- Credit value is build-dependent, so no points total can be shown
+
+## Tracked retailers
+
+| Retailer | Price | Note |
+|---|---|---|
+| Games Workshop | $55.00 | Last-verified MSRP, Gang Box. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/Necromunda-Orlock-Gang-2018) |
+| Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
+| Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
+| Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
+| Walmart | $46.75 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/222807662) |
+| Gamers Guild AZ | $46.75 | In stock, product page checked Dec 15, 2026 [Listing](https://www.gamersguildusa.com/products/necromunda-orlock-gang-generic) |
+
+Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B079N62B1W?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
+
+As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

@@ -11,7 +11,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Rohan Battlehost (Théoden)](https://greyhoard.com/box/middle-earth-rohan-battlehost-theoden.md) | Battlehost | Current | 32 | 386 | $100.00 | $85.00 | GREAT VALUE |
-| [The Lord of the Rings: The War of the Rohirrim - Battle of Edoras](https://greyhoard.com/box/middle-earth-battle-of-edoras) | Starter Set | Current | 56 | 773 | $230.00 | $198.48 | GREAT VALUE |
+| [The Lord of the Rings: The War of the Rohirrim - Battle of Edoras](https://greyhoard.com/box/middle-earth-battle-of-edoras.md) | Starter Set | Current | 56 | 773 | $230.00 | $198.48 | GREAT VALUE |
 | [The Lord of the Rings: Battle of Pelennor Fields](https://greyhoard.com/box/middle-earth-battle-of-pelennor-fields) | Starter Set | Discontinued | 84 | 1296 | $150.00 | not tracked | NOT SCORED |
 | [Rohan Battlehost (Éomer, 2022)](https://greyhoard.com/box/middle-earth-rohan-battlehost-eomer) | Battlehost | Discontinued | 32 | 417 | $85.00 | not tracked | NOT SCORED |
 

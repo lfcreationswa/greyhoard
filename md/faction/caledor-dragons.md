@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [High Elf Team - Caledor Dragons](https://greyhoard.com/box/blood-bowl-high-elf-team-caledor-dragons) | Team Box | Current | 12 | 1010000 | $58.00 | $47.95 | GOOD VALUE |
+| [High Elf Team - Caledor Dragons](https://greyhoard.com/box/blood-bowl-high-elf-team-caledor-dragons.md) | Team Box | Current | 12 | 1010000 | $58.00 | $47.95 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

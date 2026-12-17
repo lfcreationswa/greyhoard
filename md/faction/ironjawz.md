@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Grunta Stampede](https://greyhoard.com/box/battleforce-grunta-stampede) | Battleforce | Current | 8 | 790 | $255.00 | $216.75 | GREAT VALUE |
-| [Spearhead: Orruk Warclans - Ironjawz Bigmob](https://greyhoard.com/box/aos-spearhead-ironjawz-bigmob) | Spearhead | Current | 19 | n/a | $156.00 | $132.60 | GOOD VALUE |
+| [Battleforce: Grunta Stampede](https://greyhoard.com/box/battleforce-grunta-stampede.md) | Battleforce | Current | 8 | 790 | $255.00 | $216.75 | GREAT VALUE |
+| [Spearhead: Orruk Warclans - Ironjawz Bigmob](https://greyhoard.com/box/aos-spearhead-ironjawz-bigmob.md) | Spearhead | Current | 19 | n/a | $156.00 | $132.60 | GOOD VALUE |
 | [Battleforce: Wrekkamob](https://greyhoard.com/box/battleforce-wrekkamob) | Battleforce | Discontinued | 27 | 770 | $240.00 | not tracked | NOT SCORED |
 | [Start Collecting! Ironjawz](https://greyhoard.com/box/start-collecting-ironjawz) | Start Collecting! | Discontinued | 14 | 430 | $95.00 | not tracked | NOT SCORED |
 | [Warcry: Ironjawz](https://greyhoard.com/box/warcry-ironjawz) | Warband Box | Discontinued | 10 | 1355 | $60.00 | not tracked | NOT SCORED |

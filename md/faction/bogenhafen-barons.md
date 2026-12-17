@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Imperial Nobility Team - Bögenhafen Barons](https://greyhoard.com/box/blood-bowl-imperial-nobility-team-bogenhafen-barons) | Team Box | Current | 12 | 900000 | $58.00 | $46.42 | GOOD VALUE |
+| [Imperial Nobility Team - Bögenhafen Barons](https://greyhoard.com/box/blood-bowl-imperial-nobility-team-bogenhafen-barons.md) | Team Box | Current | 12 | 900000 | $58.00 | $46.42 | GOOD VALUE |
 | [Blood Bowl: Second Season Edition](https://greyhoard.com/box/blood-bowl-second-season-edition) | Boxed Game | Discontinued | 30 | 2525000 | $140.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

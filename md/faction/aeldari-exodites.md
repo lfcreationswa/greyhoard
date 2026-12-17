@@ -11,7 +11,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Kill Team: Exodite](https://greyhoard.com/box/kill-team-exodite) | Kill Team | Discontinued | 20 | n/a | $165.00 | not tracked | NOT SCORED |
-| [Kill Team: Exodite Dragon Masters](https://greyhoard.com/box/kill-team-exodite-dragon-masters) | Kill Team | Pre-order | 5 | n/a | $81.00 | $68.99 | FAIR VALUE |
+| [Kill Team: Exodite Dragon Masters](https://greyhoard.com/box/kill-team-exodite-dragon-masters.md) | Kill Team | Pre-order | 5 | n/a | $81.00 | $68.99 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

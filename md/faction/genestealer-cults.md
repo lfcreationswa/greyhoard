@@ -10,12 +10,12 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Genestealer Cults](https://greyhoard.com/box/cp-genestealer-cults) | Combat Patrol | Current | 17 | 375 | $177.00 | $136.89 | FAIR VALUE |
+| [Combat Patrol: Genestealer Cults](https://greyhoard.com/box/cp-genestealer-cults.md) | Combat Patrol | Current | 17 | 375 | $177.00 | $136.89 | FAIR VALUE |
 | [Battleforce: Biosantic Broodsurge](https://greyhoard.com/box/battleforce-biosantic-broodsurge) | Battleforce | Discontinued | 29 | 725 | $215.00 | not tracked | NOT SCORED |
 | [Battleforce: Insurrection](https://greyhoard.com/box/battleforce-insurrection) | Battleforce | Discontinued | 32 | 510 | $170.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Genestealer Cults](https://greyhoard.com/box/boarding-patrol-genestealer-cults) | Boarding Patrol | Discontinued | 17 | 425 | $125.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Genestealer Cults (2022)](https://greyhoard.com/box/combat-patrol-genestealer-cults-2022) | Combat Patrol | Discontinued | 32 | 510 | $150.00 | not tracked | NOT SCORED |
-| [Kill Team: Brood Brothers](https://greyhoard.com/box/kill-team-brood-brothers) | Kill Team | Current | 10 | n/a | $72.00 | $61.20 | GOOD VALUE |
+| [Kill Team: Brood Brothers](https://greyhoard.com/box/kill-team-brood-brothers.md) | Kill Team | Current | 10 | n/a | $72.00 | $61.20 | GOOD VALUE |
 | [Kill Team: Starn's Disciples](https://greyhoard.com/box/kill-team-starns-disciples) | Kill Team | Discontinued | 6 | n/a | $65.00 | not tracked | NOT SCORED |
 | [Start Collecting! Genestealer Cults](https://greyhoard.com/box/start-collecting-genestealer-cults) | Start Collecting! | Discontinued | 17 | 280 | $95.00 | not tracked | NOT SCORED |
 

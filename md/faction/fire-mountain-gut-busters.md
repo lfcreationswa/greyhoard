@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Ogre Team - Fire Mountain Gut Busters](https://greyhoard.com/box/blood-bowl-ogre-team-fire-mountain-gut-busters) | Team Box | Current | 16 | 810000 | $58.00 | $49.30 | GOOD VALUE |
+| [Ogre Team - Fire Mountain Gut Busters](https://greyhoard.com/box/blood-bowl-ogre-team-fire-mountain-gut-busters.md) | Team Box | Current | 16 | 810000 | $58.00 | $49.30 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

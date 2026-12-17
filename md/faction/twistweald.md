@@ -10,7 +10,7 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Warcry: Twistweald](https://greyhoard.com/box/warcry-twistweald) | Warband Box | Discontinued | 8 | 985 | $62.50 | $65.00 | POOR VALUE |
+| [Warcry: Twistweald](https://greyhoard.com/box/warcry-twistweald.md) | Warband Box | Discontinued | 8 | 985 | $62.50 | $65.00 | POOR VALUE |
 | [Warcry: Briar and Bone](https://greyhoard.com/box/warcry-briar-and-bone) | Boxed Game | Discontinued | 16 | 1980 | $140.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

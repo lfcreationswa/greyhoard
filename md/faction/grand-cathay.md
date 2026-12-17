@@ -10,8 +10,8 @@ Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Armies of Grand Cathay: Battle March Army](https://greyhoard.com/box/armies-of-grand-cathay-battle-march-army) | Battle March Army | Current | 36 | 597 | $190.00 | $161.99 | GREAT VALUE |
-| [Defenders of the Great Bastion Army Reinforcement Set](https://greyhoard.com/box/defenders-of-the-great-bastion-army-reinforcement-set) | Army Reinforcement Set | Current | 53 | 473 | $215.00 | $182.75 | POOR VALUE |
+| [Armies of Grand Cathay: Battle March Army](https://greyhoard.com/box/armies-of-grand-cathay-battle-march-army.md) | Battle March Army | Current | 36 | 597 | $190.00 | $161.99 | GREAT VALUE |
+| [Defenders of the Great Bastion Army Reinforcement Set](https://greyhoard.com/box/defenders-of-the-great-bastion-army-reinforcement-set.md) | Army Reinforcement Set | Current | 53 | 473 | $215.00 | $182.75 | POOR VALUE |
 | [Battalion: Grand Cathay](https://greyhoard.com/box/battalion-grand-cathay) | Battalion | Current | 50 | 770 | $195.00 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
