@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.greyhoard.com"
+        }
+      ],
+      "destination": "https://greyhoard.com/",
+      "statusCode": 308
+    },
+    {
       "source": "/:path*",
       "has": [
         {
