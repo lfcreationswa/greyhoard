@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Gloomspite Gitz box to start with?
 
-The best-value Gloomspite Gitz box GreyHoard tracks right now is Spearhead: Gloomspite Gitz — Snarlpack Huntaz, rated GREAT VALUE at $132.60, checked Dec 15, 2026. It contains 11 models. The cheapest current Gloomspite Gitz box is Warhammer Underworlds: Borgit's Beastgrabbaz at $39.95, checked Dec 17, 2026.
+The best-value Gloomspite Gitz box GreyHoard tracks right now is Spearhead: Gloomspite Gitz — Snarlpack Huntaz, rated GREAT VALUE at $132.60, checked Dec 18, 2026. It contains 11 models. The cheapest current Gloomspite Gitz box is Warhammer Underworlds: Borgit's Beastgrabbaz at $39.95, checked Dec 17, 2026.
 
 20 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 5 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Gloomspite Gitz box GreyHoard tracks right now is Spearhead: Gloo
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Gitmob Army Set](https://greyhoard.com/box/gitmob-army-set.md) | Army Box | Discontinued | 9 | 470 | $230.00 | $202.94 | POOR VALUE |
+| [Gitmob Army Set](https://greyhoard.com/box/gitmob-army-set.md) | Army Box | Discontinued | 9 | 470 | $230.00 | $202.93 | POOR VALUE |
 | [Spearhead: Gloomspite Gitz - Bad Moon Madmob](https://greyhoard.com/box/aos-spearhead-gloomspite-gitz-bad-moon-madmob) | Spearhead | Discontinued | 34 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Spearhead: Gloomspite Gitz - Snarlpack Huntaz](https://greyhoard.com/box/aos-spearhead-gloomspite-snarlpack-huntaz.md) | Spearhead | Current | 11 | n/a | $156.00 | $132.60 | GREAT VALUE |
 | [Battleforce: Dankhold Rampage](https://greyhoard.com/box/battleforce-dankhold-rampage) | Battleforce | Discontinued | 11 | 980 | $250.00 | not tracked | NOT SCORED |

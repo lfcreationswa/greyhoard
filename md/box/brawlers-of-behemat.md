@@ -43,7 +43,7 @@ FAIR VALUE: 2.76 points per dollar at $267.75, 15% under MSRP, and 41.2% under b
 | Miniature Market | $267.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Sons-of-Behemat-Brawlers-of-Behemat/GW-93-14-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $267.75 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 15, 2026. Walmart search_products ZIP 98446 checked Dec 15, 2026: genuine exact listing 'Sons of Behemat - Brawlers of Behemat', marketplace seller Zentra, LLC, $267.75, in stock [Listing](https://www.walmart.com/ip/21115507139) |
+| Walmart | $267.75 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 18, 2026. Walmart search_products ZIP 98446 checked Dec 18, 2026: genuine exact listing 'Sons of Behemat - Brawlers of Behemat', marketplace seller Zentra, LLC, $267.75, in stock [Listing](https://www.walmart.com/ip/21115507139) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HJ49RSNB?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

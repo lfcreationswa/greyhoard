@@ -6,14 +6,14 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: POOR VALUE
 
-POOR VALUE: only 2.32 points per dollar at $202.94, 11.8% under MSRP, and 38.9% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
+POOR VALUE: only 2.32 points per dollar at $202.93, 11.8% under MSRP, and 38.9% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
 | Measure | Value |
 |---|---|
 | Models | 9 |
 | Points | 470 |
 | Games Workshop MSRP | $230.00 |
-| Best tracked price | $202.94 |
+| Best tracked price | $202.93 |
 | Discount vs MSRP | 11.8% |
 | Points per dollar | 2.32 |
 | Cost per model | $22.55 |
@@ -45,7 +45,7 @@ POOR VALUE: only 2.32 points per dollar at $202.94, 11.8% under MSRP, and 38.9% 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $202.94 | In stock (Walmart Marketplace Seller): Fun Times, Walmart Marketplace listing checked Dec 15, 2026. get_product_details confirms exact contents and Model 5011921226344, in stock, free shipping [Listing](https://www.walmart.com/ip/15185905537) |
+| Walmart | $202.93 | In stock (Walmart Marketplace Seller): Collectors Expedition, Walmart Marketplace listing checked Dec 18, 2026. get_product_details confirms exact contents and Model 5011921226344, in stock, free shipping [Listing](https://www.walmart.com/ip/15185905537) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DV5KGY2S?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

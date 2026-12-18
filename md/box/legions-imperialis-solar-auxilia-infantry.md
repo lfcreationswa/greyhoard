@@ -50,7 +50,7 @@ GREAT VALUE: 5.22 points per dollar at $46.75, 11.8% under MSRP. Numbers this st
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $47.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148097149/Solar-Auxilia-Infantry) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
-| Walmart | $46.75 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5209627794) |
+| Walmart | $46.75 | In stock, Champion Card Collector (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5209627794) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CN72GKF1?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

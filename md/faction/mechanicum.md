@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Mechanicum (Legions Imperialis) box to start with?
 
-The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry, rated GREAT VALUE at $36.00, checked Dec 15, 2026. It contains 32 models and 422 points.
+The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry, rated GREAT VALUE at $36.00, checked Dec 18, 2026. It contains 32 models and 422 points.
 
 4 decoded boxes across Legions Imperialis. 4 with a tracked best price.
 
@@ -15,8 +15,8 @@ The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry,
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Mechanicum Infantry](https://greyhoard.com/box/legions-imperialis-mechanicum-infantry.md) | Formation | Current | 32 | 422 | $53.00 | $36.00 | GREAT VALUE |
+| [Mechanicum Battle-Automata](https://greyhoard.com/box/legions-imperialis-mechanicum-battle-automata.md) | Formation | Current | 12 | 430 | $53.00 | $44.20 | GREAT VALUE |
 | [Mechanicum Combat Force](https://greyhoard.com/box/legions-imperialis-mechanicum-combat-force.md) | Combat Force | Current | 60 | 1424 | $177.00 | $148.45 | GREAT VALUE |
-| [Mechanicum Battle-Automata](https://greyhoard.com/box/legions-imperialis-mechanicum-battle-automata.md) | Formation | Current | 12 | 430 | $53.00 | $44.99 | GREAT VALUE |
 | [Mechanicum Battle Group](https://greyhoard.com/box/legions-imperialis-mechanicum-battle-group.md) | Battle Group | Discontinued | 56 | 1278 | $160.00 | $160.00 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

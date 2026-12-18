@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Ossiarch Bonereapers box to start with?
 
-The best-value Ossiarch Bonereapers box GreyHoard tracks right now is Heralds of the Bone-Tithe, rated GREAT VALUE at $82.88, checked Dec 15, 2026. It contains 14 models. The cheapest current Ossiarch Bonereapers box is Warhammer Underworlds: Thanatek's Tithe at $39.95, checked Dec 13, 2026.
+The best-value Ossiarch Bonereapers box GreyHoard tracks right now is Heralds of the Bone-Tithe, rated GREAT VALUE at $82.88, checked Dec 18, 2026. It contains 14 models. The cheapest current Ossiarch Bonereapers box is Warhammer Underworlds: Thanatek's Tithe at $39.95, checked Dec 13, 2026.
 
 9 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 4 with a tracked best price.
 

@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Wolfenburg Crypt-stealers (Necromantic Horror) box to start with?
 
-The best-value Wolfenburg Crypt-stealers (Necromantic Horror) box GreyHoard tracks right now is Necromantic Horror Team — Wolfenburg Crypt-stealers, rated GOOD VALUE at $49.30, checked Dec 15, 2026. It contains 14 models and 1,060,000 points.
+The best-value Wolfenburg Crypt-stealers (Necromantic Horror) box GreyHoard tracks right now is Necromantic Horror Team — Wolfenburg Crypt-stealers, rated GOOD VALUE at $49.30, checked Dec 18, 2026. It contains 14 models and 1,060,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

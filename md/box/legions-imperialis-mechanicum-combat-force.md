@@ -61,7 +61,7 @@ GREAT VALUE: 9.59 points per dollar at $148.45, 16.1% under MSRP. Numbers this s
 | Miniature Market | $150.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Legions-Imperialis-Mechanicum-Combat-Force/GW-03-96) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet-only figures not published) |
-| Walmart | $148.45 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/18194269451) |
+| Walmart | $148.45 | In stock, Steelspire Trading (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/18194269451) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FT3ZGPNS?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -47,7 +47,7 @@ FAIR VALUE: $62.50 is at MSRP, priced about where its contents say it should be.
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $62.50 | In stock, YOUNGEVER Wal (Walmart Marketplace Seller), ZIP 98446, checked Dec 15, 2026; exact listing, details-verified with the search offer. The $62.50 YOUNGEVER Wal offer first seen Dec 10, 2026 is now the listing offer, rechecked Dec 15, 2026 [Listing](https://www.walmart.com/ip/2950311334) |
+| Walmart | $62.50 | In stock, Little Big Wars LLC (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; exact listing, details-verified with the search offer. The $62.50 YOUNGEVER Wal offer first seen Dec 18, 2026 is now the listing offer, rechecked Dec 18, 2026 [Listing](https://www.walmart.com/ip/2950311334) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0BN1YGBJT?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

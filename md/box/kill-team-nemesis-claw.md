@@ -43,7 +43,7 @@ GOOD VALUE: $65.95 is 18.6% under MSRP ($81.00). Solid math without needing ever
 | Miniature Market | $68.99 | Out of stock, product page checked Dec 16, 2026; last-seen price, not a live price [Listing](https://www.miniaturemarket.com/warhammer-40k-kill-team-chaos-space-marines-nemesis-claw-gw-103-43.html) |
 | Noble Knight Games | $65.95 | In stock, product page checked Dec 16, 2026. This is the best price used for the value math. [Listing](https://www.nobleknight.com/P/2148198382/Nemesis-Claw) |
 | Element Games (UK) | £41.65 | In stock (10+ at check), UK price in GBP (RRP £49.00), checked Dec 16, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/seasonal/starting-kill-team/kill-team-nemesis-claw-2024) |
-| Walmart | $69.17 | In stock (Walmart Marketplace Seller): Sebago Distribution, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/12148073700) |
+| Walmart | $69.53 | In stock (Walmart Marketplace Seller): Sebago Distribution, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/12148073700) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DH4WPSSJ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

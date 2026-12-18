@@ -55,7 +55,7 @@ GOOD VALUE: 10.06 points per dollar at $179.99, 9.6% under MSRP. Solid math with
 | Miniature Market | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); used copies never priced |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified. Not used in USD value math. |
-| Walmart | $179.99 | In stock (Walmart Marketplace Seller): Radar Toys and Collectibles, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/148881176) |
+| Walmart | $179.99 | In stock (Walmart Marketplace Seller): Radar Toys and Collectibles, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/148881176) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B097F8GZQH?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

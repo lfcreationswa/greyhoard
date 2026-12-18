@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Grey Knights box to start with?
 
-The best-value Grey Knights box GreyHoard tracks right now is Combat Patrol: Grey Knights, rated GREAT VALUE at $144.95, checked Dec 15, 2026. It contains 17 models and 670 points.
+The best-value Grey Knights box GreyHoard tracks right now is Combat Patrol: Grey Knights, rated GREAT VALUE at $150.45, checked Dec 18, 2026. It contains 17 models and 670 points.
 
 5 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Grey Knights box GreyHoard tracks right now is Combat Patrol: Gre
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Grey Knights](https://greyhoard.com/box/cp-grey-knights.md) | Combat Patrol | Current | 17 | 670 | $177.00 | $144.95 | GREAT VALUE |
+| [Combat Patrol: Grey Knights](https://greyhoard.com/box/cp-grey-knights.md) | Combat Patrol | Current | 17 | 670 | $177.00 | $150.45 | GREAT VALUE |
 | [Battleforce: Sanctic Conclave](https://greyhoard.com/box/battleforce-sanctic-conclave) | Battleforce | Discontinued | 31 | 1090 | $240.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Grey Knights](https://greyhoard.com/box/boarding-patrol-grey-knights) | Boarding Patrol | Discontinued | 16 | 540 | $115.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Grey Knights (2022)](https://greyhoard.com/box/combat-patrol-grey-knights-2022) | Combat Patrol | Discontinued | 12 | 590 | $150.00 | not tracked | NOT SCORED |

@@ -44,7 +44,7 @@ GREAT VALUE: 3.87 points per dollar at $61.99, 13.9% under MSRP. Numbers this st
 | Miniature Market | $61.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/age-sigmar-introductory-set-gw-80-15-2024.html) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) ; no GBP figure published as verified |
-| Walmart | $72.00 | In stock (Walmart Marketplace Seller): Blick Art Materials, Walmart Marketplace listing checked Dec 15, 2026. Walmart connector ZIP 98446 Dec 15, 2026: exact listing $72.00, Blick Art Materials (third-party/marketplace), in stock, above $69 MSRP, excluded from best by price [Listing](https://www.walmart.com/ip/21047307238) |
+| Walmart | $72.00 | In stock (Walmart Marketplace Seller): Blick Art Materials, Walmart Marketplace listing checked Dec 18, 2026. Walmart connector ZIP 98446 Dec 18, 2026: exact listing $72.00, Blick Art Materials (third-party/marketplace), in stock, above $69 MSRP, excluded from best by price [Listing](https://www.walmart.com/ip/21047307238) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D9W4GDXD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

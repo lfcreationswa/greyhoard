@@ -48,7 +48,7 @@ GOOD VALUE: 15.65 points per dollar at $62.00, 0.8% under MSRP. Solid math witho
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $62.00 | In stock, War Battle Games (Walmart Marketplace Seller), ZIP 98446, checked Dec 15, 2026; contents details-verified (Packlord, Hound of Wrath, 2 Brutalisers, 4 Blood Whelps), packaging may be the later AoS rebox of the same sprues [Listing](https://www.walmart.com/ip/20317552193) |
+| Walmart | $62.00 | In stock, War Battle Games (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; contents details-verified (Packlord, Hound of Wrath, 2 Brutalisers, 4 Blood Whelps), packaging may be the later AoS rebox of the same sprues [Listing](https://www.walmart.com/ip/20317552193) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0C4PDMXZV?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

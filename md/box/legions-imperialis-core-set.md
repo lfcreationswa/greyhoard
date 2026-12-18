@@ -6,14 +6,14 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 9.15 points per dollar at $187.01, 13% under MSRP. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 9.15 points per dollar at $187.00, 13% under MSRP. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 61 |
 | Points | 1711 |
 | Games Workshop MSRP | $215.00 |
-| Best tracked price | $187.01 |
+| Best tracked price | $187.00 |
 | Discount vs MSRP | 13.0% |
 | Points per dollar | 9.15 |
 | Cost per model | $3.07 |
@@ -47,7 +47,7 @@ GREAT VALUE: 9.15 points per dollar at $187.01, 13% under MSRP. Numbers this str
 
 - Complete two-player starter: two armies, 2 Warhound Titans, 240-page rulebook and all gaming accessories
 - 223 miniatures / 61 models, by far the cheapest way into epic-scale Heresy at launch pricing
-- Best verified $187.01 is 13% under the $215 last-verified MSRP
+- Best verified $187.00 is 13% under the $215 last-verified MSRP
 
 ## Watch out
 
@@ -63,7 +63,7 @@ GREAT VALUE: 9.15 points per dollar at $187.01, 13% under MSRP. Numbers this str
 | Miniature Market | $187.99 | In stock, product page checked Dec 17, 2026 [Listing](https://www.miniaturemarket.com/legions-imperialis-epic-battles-age-darkness-gw-03-01.html) |
 | Noble Knight Games | - | No exact core-set page surfaced Dec 10, 2026 (rulebook/kit listings only; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
-| Walmart | $187.01 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5204825568) |
+| Walmart | $187.00 | In stock, Sebago Distribution (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5204825568) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CN754NS3?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -50,7 +50,7 @@ GREAT VALUE: 4.61 points per dollar at $214.95, 14% under MSRP, and 43.1% under 
 | Miniature Market | - | Not listed, no exact product page found in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $214.95 | In stock (new) Dec 10, 2026. Checked Dec 13, 2026. [Listing](https://www.nobleknight.com/P/2148411028/Battleforce---Iliathan-Warhost) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
-| Walmart | $216.76 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 15, 2026, ZIP 98446; listing title misspells Iliathan as 'Ilithan' [Listing](https://www.walmart.com/ip/19624003688) |
+| Walmart | $216.75 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446; listing title misspells Iliathan as 'Ilithan' [Listing](https://www.walmart.com/ip/19624003688) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GL3QHSSY?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

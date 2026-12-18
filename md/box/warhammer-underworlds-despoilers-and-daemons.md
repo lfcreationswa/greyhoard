@@ -59,7 +59,7 @@ GOOD VALUE: $89.25 is 15% under MSRP ($105.00). Solid math without needing every
 | Miniature Market | $89.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/warhammer-underworlds-chaos-warbands-despoilers-daemons-gw-34-005.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $89.25 | In stock, Zentra, LLC (Walmart Marketplace Seller), ZIP 98446, checked Dec 15, 2026; exact listing [Listing](https://www.walmart.com/ip/14379357309) |
+| Walmart | $89.25 | In stock, Zentra, LLC (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; exact listing [Listing](https://www.walmart.com/ip/14379357309) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DNFQGCCM?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -6,17 +6,17 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: FAIR VALUE
 
-FAIR VALUE: 2.71 points per dollar at $223.04, 15.8% under MSRP, and 40.4% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
+FAIR VALUE: 2.69 points per dollar at $225.25, 15% under MSRP, and 39.8% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
 | Measure | Value |
 |---|---|
 | Models | 20 |
 | Points | 605 |
 | Games Workshop MSRP | $265.00 |
-| Best tracked price | $223.04 |
-| Discount vs MSRP | 15.8% |
-| Points per dollar | 2.71 |
-| Cost per model | $11.15 |
+| Best tracked price | $225.25 |
+| Discount vs MSRP | 15.0% |
+| Points per dollar | 2.69 |
+| Cost per model | $11.26 |
 | Buying contents separately | $374.00 |
 | Faction | [Astra Militarum](https://greyhoard.com/faction/astra.md) |
 
@@ -34,7 +34,7 @@ FAIR VALUE: 2.71 points per dollar at $223.04, 15.8% under MSRP, and 40.4% under
 ## Strengths
 
 - Best combined-arms mix of the four 11th-edition boxes: infantry, command, artillery and a Rogal Dorn centrepiece
-- Largest separate-kit saving of the four: $374 launch-era total vs $223.04 best price
+- Largest separate-kit saving of the four: $374 launch-era total vs $225.25 best price
 
 ## Watch out
 
@@ -49,7 +49,7 @@ FAIR VALUE: 2.71 points per dollar at $223.04, 15.8% under MSRP, and 40.4% under
 | Miniature Market | $225.99 | In stock, product page checked Dec 15, 2026 (retail $265.00) [Listing](https://www.miniaturemarket.com/Warhammer-40K-Battleforce-Astra-Militarum-Platoon/GW-47-48-2026) |
 | Noble Knight Games | $229.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148490419/Battleforce---Astra-Militarum-Platoon) |
 | Element Games (UK) | £132.00 | In stock (10+ at check), UK price in GBP (RRP £165.00), checked Dec 15, 2026. Not used in USD value math. [Listing](https://www.elementgames.co.uk/battleforce-astra-militarum-platoon) |
-| Walmart | $223.04 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/20570751311) |
+| Walmart | $225.25 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/20570751311) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H6C7D3YZ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -48,7 +48,7 @@ GREAT VALUE: 8.82 points per dollar at $85.00, 15% under MSRP. Numbers this stro
 | Miniature Market | $85.00 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Middle-Earth-SBG-The-Hobbit-Mirkwood-Battlehost/GW-30-111-2026) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (site-scoped + targeted search); not proven unlisted. |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026 (site-scoped + targeted search); not proven unlisted. |
-| Walmart | $85.00 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Paper or Plastic, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/21076372923) |
+| Walmart | $85.00 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Paper or Plastic, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/21076372923) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HJ45SPML?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

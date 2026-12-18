@@ -47,7 +47,7 @@ GOOD VALUE: $45.95 is 16.5% under MSRP ($55.00). Solid math without needing ever
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $45.95 | In stock, product page checked Dec 17, 2026 [Listing](https://au.nobleknight.com/P/2148481732/Van-Saar-Tek-Hunters?SS=AUD) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $46.75 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/9842369196) |
+| Walmart | $46.75 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/9842369196) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DD4134T3?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

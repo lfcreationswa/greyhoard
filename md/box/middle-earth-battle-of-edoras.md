@@ -6,17 +6,17 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 3.89 points per dollar at $198.48, 13.7% under MSRP. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 3.89 points per dollar at $198.55, 13.7% under MSRP. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 56 |
 | Points | 773 |
 | Games Workshop MSRP | $230.00 |
-| Best tracked price | $198.48 |
+| Best tracked price | $198.55 |
 | Discount vs MSRP | 13.7% |
 | Points per dollar | 3.89 |
-| Cost per model | $3.54 |
+| Cost per model | $3.55 |
 | Faction | [Rohan](https://greyhoard.com/faction/rohan.md) |
 
 ## Contents
@@ -38,7 +38,7 @@ GREAT VALUE: 3.89 points per dollar at $198.48, 13.7% under MSRP. Numbers this s
 
 - Complete two-player starter: two balanced armies, full 176-page hardback rules manual, terrain, playmat, dice and accessories
 - 56 all-new miniatures including foot and mounted versions of Haleth, Háma, Wulf and Targg
-- Separate-kit inputs ($266 before terrain) already exceed the $230 last-verified MSRP; best verified $198.48 is a further 14% under
+- Separate-kit inputs ($266 before terrain) already exceed the $230 last-verified MSRP; best verified $198.55 is a further 14% under
 
 ## Watch out
 
@@ -54,7 +54,7 @@ GREAT VALUE: 3.89 points per dollar at $198.48, 13.7% under MSRP. Numbers this s
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; a Dec 2024 deal article's $187 pre-order price is not a current verified page) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
-| Walmart | $198.48 | In stock, Steelspire Trading (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/14494650555) |
+| Walmart | $198.55 | In stock, Steelspire Trading (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/14494650555) |
 | Cardhaus Games | $204.00 | In stock, product page checked Dec 15, 2026 [Listing](https://www.cardhaus.com/the-lord-of-the-rings-the-war-of-the-rohirrim-battle-of-edoras/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DP36KQCC?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

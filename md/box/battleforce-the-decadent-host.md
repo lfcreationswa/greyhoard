@@ -6,14 +6,14 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 4.49 points per dollar at $182.75, 15% under MSRP, and 43.1% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 4.49 points per dollar at $182.76, 15% under MSRP, and 43.1% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 25 |
 | Points | 820 |
 | Games Workshop MSRP | $215.00 |
-| Best tracked price | $182.75 |
+| Best tracked price | $182.76 |
 | Discount vs MSRP | 15.0% |
 | Points per dollar | 4.49 |
 | Cost per model | $7.31 |
@@ -48,7 +48,7 @@ GREAT VALUE: 4.49 points per dollar at $182.75, 15% under MSRP, and 43.1% under 
 | Miniature Market | - | Not listed, no exact product page found in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | Not listed, no exact product page found in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
-| Walmart | $182.75 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 15, 2026, ZIP 98446; listing title says 'Spearhead' but its contents spec verifies the exact 25-model Decadent Host box [Listing](https://www.walmart.com/ip/20591605179) |
+| Walmart | $182.76 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446; listing title says 'Spearhead' but its contents spec verifies the exact 25-model Decadent Host box [Listing](https://www.walmart.com/ip/20591605179) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H5D94NCQ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

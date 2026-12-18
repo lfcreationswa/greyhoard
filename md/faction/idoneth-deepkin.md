@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Idoneth Deepkin box to start with?
 
-The best-value Idoneth Deepkin box GreyHoard tracks right now is Spearhead: Idoneth Deepkin — Akhelian Tide Guard, rated GREAT VALUE at $127.51, checked Dec 15, 2026. It contains 17 models.
+The best-value Idoneth Deepkin box GreyHoard tracks right now is Spearhead: Idoneth Deepkin — Akhelian Tide Guard, rated GREAT VALUE at $127.51, checked Dec 18, 2026. It contains 17 models.
 
 7 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 1 with a tracked best price.
 

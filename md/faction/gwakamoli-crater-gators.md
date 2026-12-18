@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Gwaka'moli Crater Gators (Lizardmen) box to start with?
 
-The best-value Gwaka'moli Crater Gators (Lizardmen) box GreyHoard tracks right now is Lizardmen Team — Gwaka'moli Crater Gators, rated GOOD VALUE at $49.30, checked Dec 15, 2026. It contains 12 models and 860,000 points.
+The best-value Gwaka'moli Crater Gators (Lizardmen) box GreyHoard tracks right now is Lizardmen Team — Gwaka'moli Crater Gators, rated GOOD VALUE at $49.30, checked Dec 18, 2026. It contains 12 models and 860,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

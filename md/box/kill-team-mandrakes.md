@@ -42,7 +42,7 @@ GOOD VALUE: $71.40 is 15% under MSRP ($84.00). Solid math without needing every 
 | Miniature Market | $71.99 | Out of stock, product page checked Dec 16, 2026; last-seen price, not a live price [Listing](https://www.miniaturemarket.com/warhammer-40k-kill-team-drukhari-mandrakes-gw-103-42.html) |
 | Noble Knight Games | $73.95 | In stock, only 1 left, product page checked Dec 16, 2026 [Listing](https://www.nobleknight.com/P/2148198376/Mandrakes) |
 | Element Games (UK) | £43.36 | In stock (10+ at check), UK price in GBP (RRP £51.00), checked Dec 16, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/seasonal/starting-kill-team/kill-team-mandrakes) |
-| Walmart | $71.40 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/12126722360) |
+| Walmart | $71.40 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/12126722360) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DH4WXJ4G?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

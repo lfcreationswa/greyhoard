@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Zharr-Naggrund Ziggurats (Chaos Dwarf) box to start with?
 
-The best-value Zharr-Naggrund Ziggurats (Chaos Dwarf) box GreyHoard tracks right now is Chaos Dwarf Team — Zharr-Naggrund Ziggurats, rated GOOD VALUE at $47.18, checked Dec 15, 2026. It contains 14 models and 820,000 points.
+The best-value Zharr-Naggrund Ziggurats (Chaos Dwarf) box GreyHoard tracks right now is Chaos Dwarf Team — Zharr-Naggrund Ziggurats, rated GOOD VALUE at $47.18, checked Dec 18, 2026. It contains 14 models and 820,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

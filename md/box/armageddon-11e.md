@@ -61,7 +61,7 @@ GREAT VALUE: 5.88 points per dollar at $250.75, 15% under MSRP, and 58.1% under 
 | Miniature Market | $250.99 | No out-of-stock flag right now. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Armageddon/GW-40-01-2026) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £166.50 | In stock (10+ In Stock. Dispatch due: Today at check), UK price in GBP (RRP £185.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/warhammer-40000-armageddon/warhammer-40000-armageddon-english-) |
-| Walmart | $250.75 | In stock (Walmart Marketplace Seller): Toynado Alley, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/20418110738) |
+| Walmart | $250.75 | In stock (Walmart Marketplace Seller): Toynado Alley, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/20418110738) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H3HSYVBD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

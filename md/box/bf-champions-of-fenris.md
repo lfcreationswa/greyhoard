@@ -46,7 +46,7 @@ GREAT VALUE: 3.88 points per dollar at $216.75, 15% under MSRP, and 36.3% under 
 | Miniature Market | $216.99 | New Arrival, no out-of-stock flag right now. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Space-Wolves-Battleforce-Champions-of-Fenris-New-Arrival/GW-53-34-2026) |
 | Noble Knight Games | $229.95 | In stock, product page checked Dec 14, 2026 [Listing](https://www.nobleknight.com/P/2148558905/Battleforce---Champions-of-Fenris) |
 | Element Games (UK) | £136.00 | No longer distributed to Element Games, Games Workshop direct only; UK price in GBP, checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/games-workshop/warhammer-40k/space-wolves/space-wolves-battleforce-champions-of-fenris) |
-| Walmart | $216.75 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/21407524792) |
+| Walmart | $216.75 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/21407524792) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR3H8ZKD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

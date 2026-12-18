@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Hedonites of Slaanesh box to start with?
 
-The best-value Hedonites of Slaanesh box GreyHoard tracks right now is Spearhead: Hedonites of Slaanesh — Epicurean Revellers, rated GOOD VALUE at $132.60, checked Dec 15, 2026. It contains 31 models. The cheapest current Hedonites of Slaanesh box is Accursed Reflection at $70.65, checked Dec 15, 2026.
+The best-value Hedonites of Slaanesh box GreyHoard tracks right now is Spearhead: Hedonites of Slaanesh — Epicurean Revellers, rated GOOD VALUE at $132.60, checked Dec 15, 2026. It contains 31 models. The cheapest current Hedonites of Slaanesh box is Accursed Reflection at $70.65, checked Dec 18, 2026.
 
 6 decoded boxes across Warhammer Age of Sigmar, Warcry. 3 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Hedonites of Slaanesh box GreyHoard tracks right now is Spearhead
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: The Decadent Host](https://greyhoard.com/box/battleforce-the-decadent-host.md) | Battleforce | Discontinued | 25 | 820 | $215.00 | $182.75 | GREAT VALUE |
+| [Battleforce: The Decadent Host](https://greyhoard.com/box/battleforce-the-decadent-host.md) | Battleforce | Discontinued | 25 | 820 | $215.00 | $182.76 | GREAT VALUE |
 | [Accursed Reflection](https://greyhoard.com/box/accursed-reflection.md) | Regiment of Renown | Current | 4 | 130 | $82.00 | $70.65 | POOR VALUE |
 | [Spearhead: Hedonites of Slaanesh - Epicurean Revellers](https://greyhoard.com/box/aos-spearhead-hedonites-epicurean-revellers.md) | Spearhead | Current | 31 | n/a | $156.00 | $132.60 | GOOD VALUE |
 | [Spearhead: Hedonites of Slaanesh - Blades of the Lurid Dream](https://greyhoard.com/box/aos-spearhead-hedonites-of-slaanesh-blades-of-the-lurid-dream) | Spearhead | Discontinued | 20 | n/a | $150.00 | not tracked | NOT SCORED |

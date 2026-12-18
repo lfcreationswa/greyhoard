@@ -44,7 +44,7 @@ GOOD VALUE: $67.76 is 16.3% under MSRP ($81.00). Solid math without needing ever
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Walmart | $68.35 | In stock, Steelspire Trading (Walmart Marketplace Seller), checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/18740660878) |
+| Walmart | $68.85 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/18740660878) |
 | Cardhaus Games | $68.85 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://www.cardhaus.com/warhammer-40k-kill-team-canoptek-circle/) |
 | Rogue Traders Gaming | $67.76 | In stock, product page checked Dec 15, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/kill-team-canoptek-circle) |
 

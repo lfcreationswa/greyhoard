@@ -6,16 +6,16 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GOOD VALUE
 
-GOOD VALUE: 38.9% under buying the contents separately ($193.50 against $316.50 in separate kits), 15.9% under MSRP. Solid math without needing every model in the box to earn its place.
+GOOD VALUE: 38.2% under buying the contents separately ($195.50 against $316.50 in separate kits), 15% under MSRP. Solid math without needing every model in the box to earn its place.
 
 | Measure | Value |
 |---|---|
 | Models | 32 |
 | Points | n/a for this game or mode |
 | Games Workshop MSRP | $230.00 |
-| Best tracked price | $193.50 |
-| Discount vs MSRP | 15.9% |
-| Cost per model | $6.05 |
+| Best tracked price | $195.50 |
+| Discount vs MSRP | 15.0% |
+| Cost per model | $6.11 |
 | Buying contents separately | $316.50 |
 | Faction | [Legiones Astartes](https://greyhoard.com/faction/legiones-astartes.md) |
 
@@ -47,7 +47,7 @@ GOOD VALUE: 38.9% under buying the contents separately ($193.50 against $316.50 
 | Miniature Market | $195.99 | Out of stock, product page checked Dec 17, 2026; last-seen price, not a live price [Listing](https://www.miniaturemarket.com/Warhammer-Horus-Heresy-Legiones-Astartes-Maximus-Battle-Group/GW-31-176-2026) |
 | Noble Knight Games | $198.95 | Out of stock, product page checked Dec 16, 2026; last-seen price, not a live price [Listing](https://www.nobleknight.com/P/2148490423/Maximus-Battle-Group) |
 | Element Games (UK) | £119.00 | In stock (10+ at check), UK price in GBP (RRP £140.00), checked Dec 16, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/horus-heresy-miniatures/legiones-astartes-maximus-battle-group) |
-| Walmart | $193.50 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/20570701387) |
+| Walmart | $195.50 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/20570701387) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H6C6F9G2?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

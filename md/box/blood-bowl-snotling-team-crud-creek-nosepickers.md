@@ -48,7 +48,7 @@ FAIR VALUE: $49.99 is 13.8% under MSRP ($58.00), priced about where its contents
 | Miniature Market | $49.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/gw-202-01.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $54.81 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Izzi's Gym, checked Dec 15, 2026, ZIP 98446; a second exact listing at $58.00 (Little Shop of Magic) also surfaced [Listing](https://www.walmart.com/ip/915201959) |
+| Walmart | $54.81 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Izzi's Gym, checked Dec 18, 2026, ZIP 98446; a second exact listing at $58.00 (Little Shop of Magic) also surfaced [Listing](https://www.walmart.com/ip/915201959) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B08GJ34V6Y?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Black Templars box to start with?
 
-The best-value Black Templars box GreyHoard tracks right now is Combat Patrol: Black Templars, rated GOOD VALUE at $144.51, checked Dec 15, 2026. It contains 19 models and 485 points.
+The best-value Black Templars box GreyHoard tracks right now is Combat Patrol: Black Templars, rated GREAT VALUE at $139.95, checked Dec 18, 2026. It contains 19 models and 485 points.
 
 3 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Black Templars box GreyHoard tracks right now is Combat Patrol: B
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Black Templars](https://greyhoard.com/box/cp-black-templars.md) | Combat Patrol | Current | 19 | 485 | $177.00 | $144.51 | GOOD VALUE |
+| [Combat Patrol: Black Templars](https://greyhoard.com/box/cp-black-templars.md) | Combat Patrol | Current | 19 | 485 | $177.00 | $139.95 | GREAT VALUE |
 | [Black Templars Army Set](https://greyhoard.com/box/black-templars-army-set) | Army Box | Discontinued | 13 | 520 | $199.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Black Templars (2021)](https://greyhoard.com/box/combat-patrol-black-templars-2021) | Combat Patrol | Discontinued | 17 | 410 | $140.00 | not tracked | NOT SCORED |
 

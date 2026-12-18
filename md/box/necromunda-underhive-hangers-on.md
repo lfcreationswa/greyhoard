@@ -49,7 +49,7 @@ GOOD VALUE: $38.25 is 15% under MSRP ($45.00). Solid math without needing every 
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $39.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148383646/Underhive-Hangers-On) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $38.25 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/18980403478) |
+| Walmart | $38.25 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/18980403478) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FY43Q6RY?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

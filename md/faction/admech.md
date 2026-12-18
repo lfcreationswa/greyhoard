@@ -15,7 +15,7 @@ The best-value Adeptus Mechanicus box GreyHoard tracks right now is Kill Team: B
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Eye of Terror Battalion: Adeptus Mechanicus](https://greyhoard.com/box/eye-of-terror-battalion-adeptus-mechanicus.md) | Battalion | Current | 3 | 415 | $170.00 | $144.50 | FAIR VALUE |
-| [Combat Patrol: Adeptus Mechanicus](https://greyhoard.com/box/cp-admech.md) | Combat Patrol | Current | 19 | 275 | $177.00 | $144.50 | POOR VALUE |
+| [Combat Patrol: Adeptus Mechanicus](https://greyhoard.com/box/cp-admech.md) | Combat Patrol | Current | 19 | 275 | $177.00 | $150.45 | POOR VALUE |
 | [Adeptus Mechanicus Vanguard Detachment](https://greyhoard.com/box/adeptus-mechanicus-vanguard-detachment) | Apocalypse Detachment | Discontinued | 10 | 570 | $170.00 | not tracked | NOT SCORED |
 | [Battleforce: Elimination Maniple](https://greyhoard.com/box/battleforce-elimination-maniple) | Battleforce | Discontinued | 20 | 700 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Fist of the Omnissiah](https://greyhoard.com/box/battleforce-fist-of-the-omnissiah) | Battleforce | Discontinued | 20 | 555 | $170.00 | not tracked | NOT SCORED |

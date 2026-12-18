@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Ironjawz box to start with?
 
-The best-value Ironjawz box GreyHoard tracks right now is Battleforce: Grunta Stampede, rated GREAT VALUE at $216.75, checked Dec 15, 2026. It contains 8 models. The cheapest current Ironjawz box is Spearhead: Orruk Warclans — Ironjawz Bigmob at $132.60, checked Dec 15, 2026.
+The best-value Ironjawz box GreyHoard tracks right now is Battleforce: Grunta Stampede, rated GREAT VALUE at $216.75, checked Dec 15, 2026. It contains 8 models. The cheapest current Ironjawz box is Spearhead: Orruk Warclans — Ironjawz Bigmob at $132.60, checked Dec 18, 2026.
 
 7 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 2 with a tracked best price.
 

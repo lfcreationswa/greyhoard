@@ -42,7 +42,7 @@ GOOD VALUE: $58.65 is 18.5% under MSRP ($72.00). Solid math without needing ever
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Walmart | $61.20 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/17827124589) |
+| Walmart | $61.20 | In stock, Champion Card Collector (Walmart Marketplace Seller), checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/17827124589) |
 | Second City Games | $58.65 | In stock, product page checked Dec 15, 2026 [Listing](https://secondcitygames.com/products/kill-team-raveners) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FNR75WNM?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

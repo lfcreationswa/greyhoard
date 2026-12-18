@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Necrons box to start with?
 
-The best-value Necrons box GreyHoard tracks right now is Battleforce: Disciples of the Nekrosor, rated GREAT VALUE at $216.75, checked Dec 15, 2026. It contains 20 models and 880 points. The cheapest current Necrons box is Kill Team: Canoptek Circle at $67.76, checked Dec 15, 2026.
+The best-value Necrons box GreyHoard tracks right now is Battleforce: Disciples of the Nekrosor, rated GREAT VALUE at $216.75, checked Dec 18, 2026. It contains 20 models and 880 points. The cheapest current Necrons box is Kill Team: Canoptek Circle at $67.76, checked Dec 15, 2026.
 
 18 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 
@@ -15,7 +15,7 @@ The best-value Necrons box GreyHoard tracks right now is Battleforce: Disciples 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Battleforce: Disciples of the Nekrosor](https://greyhoard.com/box/bf-disciples-of-the-nekrosor.md) | Battleforce | Current | 20 | 880 | $255.00 | $216.75 | GREAT VALUE |
-| [Combat Patrol: Necrons](https://greyhoard.com/box/cp-necrons-v.md) | Combat Patrol | Current | 19 | 420 | $177.00 | $144.95 | FAIR VALUE |
+| [Combat Patrol: Necrons](https://greyhoard.com/box/cp-necrons-v.md) | Combat Patrol | Current | 19 | 420 | $177.00 | $139.95 | GOOD VALUE |
 | [Battleforce: Necron Host](https://greyhoard.com/box/necron-host.md) | Battleforce | Current | 37 | 640 | $265.00 | $225.25 | FAIR VALUE |
 | [Necrons: Royal Court](https://greyhoard.com/box/necrons-royal-court.md) | Army Box | Current | 5 | 290 | $135.00 | $121.50 | POOR VALUE |
 | [500 Worlds Battalion: Necrons](https://greyhoard.com/box/500-worlds-battalion-necrons) | Battalion | Discontinued | 11 | 330 | $170.00 | not tracked | NOT SCORED |

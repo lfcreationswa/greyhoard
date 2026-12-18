@@ -47,7 +47,7 @@ GOOD VALUE: $46.75 is 15% under MSRP ($55.00). Solid math without needing every 
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $49.95 | New, in stock, checked Dec 17, 2026 (exact page on ca.nobleknight.com, USD price; used never counts) [Listing](https://ca.nobleknight.com/P/2148520926/Escher-Blades-of-the-Matriarch) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $46.75 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Paper or Plastic, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/21027071685) |
+| Walmart | $46.75 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Paper or Plastic, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/21027071685) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HHFFWMFZ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

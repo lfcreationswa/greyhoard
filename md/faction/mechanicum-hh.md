@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Mechanicum (Horus Heresy) box to start with?
 
-The best-value Mechanicum box GreyHoard tracks right now is Combat Force: Mechanicum, rated GOOD VALUE at $150.45, checked Dec 15, 2026. It contains 9 models.
+The best-value Mechanicum box GreyHoard tracks right now is Combat Force: Mechanicum, rated GOOD VALUE at $150.45, checked Dec 18, 2026. It contains 9 models.
 
 4 decoded boxes across Warhammer: The Horus Heresy. 1 with a tracked best price.
 

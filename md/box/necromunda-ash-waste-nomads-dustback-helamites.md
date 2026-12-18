@@ -4,18 +4,18 @@ Ash Waste Nomads · Necromunda · Vehicle Box · 2022 · Current
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ash-waste-nomads-dustback-helamites
 
-## Verdict: FAIR VALUE
+## Verdict: GOOD VALUE
 
-FAIR VALUE: $47.99 is 12.7% under MSRP ($55.00), priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
+GOOD VALUE: $46.75 is 15% under MSRP ($55.00). Solid math without needing every model in the box to earn its place.
 
 | Measure | Value |
 |---|---|
 | Models | 4 |
 | Points | n/a for this game or mode |
 | Games Workshop MSRP | $55.00 |
-| Best tracked price | $47.99 |
-| Discount vs MSRP | 12.7% |
-| Cost per model | $12.00 |
+| Best tracked price | $46.75 |
+| Discount vs MSRP | 15.0% |
+| Cost per model | $11.69 |
 | Faction | [Ash Waste Nomads](https://greyhoard.com/faction/ash-waste-nomads.md) |
 
 ## Contents
@@ -44,7 +44,7 @@ FAIR VALUE: $47.99 is 12.7% under MSRP ($55.00), priced about where its contents
 | Miniature Market | $47.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/gw-300-97.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $55.00 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Little Big Wars LLC, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/610847915) |
+| Walmart | $46.75 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Little Big Wars LLC, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/610847915) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B09YV7SQYQ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

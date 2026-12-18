@@ -48,7 +48,7 @@ GOOD VALUE: 3.05 points per dollar at $150.99, 14.7% under MSRP, and 53.0% under
 | Miniature Market | $150.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-40K-Getting-Started-with-Space-Marines/GW-60-52-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $157.94 | In stock (Walmart Marketplace Seller): Fun Times, $157.94, exact listing verified at ZIP 98446, checked Dec 15, 2026, shipping; contents/paints/brush/spreader/booklet confirmed via get_product_details [Listing](https://www.walmart.com/ip/20703314570) |
+| Walmart | $157.94 | In stock (Walmart Marketplace Seller): Fun Times, $157.94, exact listing verified at ZIP 98446, checked Dec 18, 2026, shipping; contents/paints/brush/spreader/booklet confirmed via get_product_details [Listing](https://www.walmart.com/ip/20703314570) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H9MCMMF4?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

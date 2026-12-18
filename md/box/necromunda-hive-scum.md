@@ -44,7 +44,7 @@ GOOD VALUE: $18.70 is 15% under MSRP ($22.00). Solid math without needing every 
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $19.95 | In stock, product page checked Dec 17, 2026 [Listing](https://www.nobleknight.com/P/2147953292/Hive-Scum) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $18.70 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/110116154) |
+| Walmart | $18.70 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/110116154) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B09QXMSZGF?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -51,7 +51,7 @@ FAIR VALUE: $75.65 is 11% under MSRP ($85.00), priced about where its contents s
 | Miniature Market | $75.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Underworlds-Spitewood/GW-109-39) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $75.65 | In stock, Zentra, LLC (Walmart Marketplace Seller), ZIP 98446, checked Dec 15, 2026; exact listing [Listing](https://www.walmart.com/ip/18433274567) |
+| Walmart | $75.65 | In stock, Zentra, LLC (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; exact listing [Listing](https://www.walmart.com/ip/18433274567) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FT44MGL1?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

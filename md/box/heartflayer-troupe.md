@@ -46,6 +46,6 @@ FAIR VALUE: 23.9% under buying the contents separately ($150.00 against $197.00 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $150.00 | In stock, Little Shop of Magic (Walmart Marketplace Seller), checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/1380510666) |
+| Walmart | $150.00 | In stock, Little Shop of Magic (Walmart Marketplace Seller), checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/1380510666) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

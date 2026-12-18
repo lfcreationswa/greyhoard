@@ -46,7 +46,7 @@ GREAT VALUE: 14.07 points per dollar at $139.99, 24.3% under MSRP. Numbers this 
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $139.99 | In stock, Goodbye Retail (Walmart Marketplace Seller), ZIP 98446, checked Dec 15, 2026; exact listing, details-verified via connector [Listing](https://www.walmart.com/ip/1197342014) |
+| Walmart | $139.99 | In stock, Goodbye Retail (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; exact listing, details-verified via connector [Listing](https://www.walmart.com/ip/1197342014) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0BVGM4BT9?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

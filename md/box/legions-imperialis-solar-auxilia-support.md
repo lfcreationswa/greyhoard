@@ -6,17 +6,17 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 8.04 points per dollar at $45.05, 15% under MSRP. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 7.88 points per dollar at $45.95, 13.3% under MSRP. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 28 |
 | Points | 362 |
 | Games Workshop MSRP | $53.00 |
-| Best tracked price | $45.05 |
-| Discount vs MSRP | 15.0% |
-| Points per dollar | 8.04 |
-| Cost per model | $1.61 |
+| Best tracked price | $45.95 |
+| Discount vs MSRP | 13.3% |
+| Points per dollar | 7.88 |
+| Cost per model | $1.64 |
 | Faction | [Solar Auxilia](https://greyhoard.com/faction/solar-auxilia.md) |
 
 ## Contents
@@ -31,7 +31,7 @@ GREAT VALUE: 8.04 points per dollar at $45.05, 15% under MSRP. Numbers this stro
 
 - 362 points (Feb 2024 values), the highest points-per-box of the four formation boxes
 - 12 Rapiers in three builds, 12 Tarantulas and 4 Cyclops demolition drones
-- Best verified $45.05 is 15% under the $53 last-verified MSRP
+- Best verified $45.95 is 13% under the $53 last-verified MSRP
 
 ## Watch out
 
@@ -47,7 +47,7 @@ GREAT VALUE: 8.04 points per dollar at $45.05, 15% under MSRP. Numbers this stro
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $45.95 | In stock, product page checked Dec 16, 2026 [Listing](https://www.nobleknight.com/P/2148118465/Solar-Auxilia-Support) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
-| Walmart | $45.05 | In stock, Sportsamerica Sports Cards (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5422700983) |
+| Walmart | $48.70 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5422700983) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CVS5ZQM6?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Daughters of Khaine box to start with?
 
-The best-value Daughters of Khaine box GreyHoard tracks right now is The Crimson Lash, rated GOOD VALUE at $65.49, checked Dec 15, 2026. It contains 11 models. The cheapest current Daughters of Khaine box is Warhammer Underworlds: Knives of the Crone at $41.99, checked Dec 13, 2026.
+The best-value Daughters of Khaine box GreyHoard tracks right now is The Crimson Lash, rated GOOD VALUE at $65.49, checked Dec 18, 2026. It contains 11 models. The cheapest current Daughters of Khaine box is Warhammer Underworlds: Knives of the Crone at $41.99, checked Dec 13, 2026.
 
 15 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 5 with a tracked best price.
 
@@ -22,7 +22,7 @@ The best-value Daughters of Khaine box GreyHoard tracks right now is The Crimson
 | [Spearhead: Daughters of Khaine - Heartflayer Troupe](https://greyhoard.com/box/heartflayer-troupe.md) | Spearhead | Discontinued | 21 | n/a | $150.00 | $150.00 | FAIR VALUE |
 | [Krethusa's Cronehost](https://greyhoard.com/box/krethusas-cronehost) | Value bundle | Discontinued | 16 | 480 | $112.00 | not tracked | NOT SCORED |
 | [Shadow and Pain](https://greyhoard.com/box/shadow-and-pain) | Battlebox | Discontinued | 38 | 1090 | $170.00 | not tracked | NOT SCORED |
-| [Spearhead: Daughters of Khaine - Khainite Shadow Coven](https://greyhoard.com/box/sp-daughters-khaine.md) | Spearhead | Current | 22 | n/a | $156.00 | $127.66 | GOOD VALUE |
+| [Spearhead: Daughters of Khaine - Khainite Shadow Coven](https://greyhoard.com/box/sp-daughters-khaine.md) | Spearhead | Current | 22 | n/a | $156.00 | $127.65 | GOOD VALUE |
 | [Warcry: Daughters of Khaine](https://greyhoard.com/box/warcry-daughters-of-khaine) | Warband Box | Discontinued | 15 | 1555 | $80.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Gryselle's Arenai](https://greyhoard.com/box/warhammer-underworlds-gryselles-arenai) | Warband Box | Discontinued | 5 | n/a | $44.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Knives of the Crone](https://greyhoard.com/box/warhammer-underworlds-knives-of-the-crone.md) | Warband Box | Current | 4 | n/a | $44.00 | $41.99 | FAIR VALUE |

@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Drakfang Thirsters (Vampire) box to start with?
 
-The best-value Drakfang Thirsters (Vampire) box GreyHoard tracks right now is Vampire Team — Drakfang Thirsters, rated GOOD VALUE at $47.00, checked Dec 15, 2026. It contains 14 models and 960,000 points.
+The best-value Drakfang Thirsters (Vampire) box GreyHoard tracks right now is Vampire Team — Drakfang Thirsters, rated GOOD VALUE at $47.00, checked Dec 18, 2026. It contains 14 models and 960,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

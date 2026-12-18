@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Empire of Man box to start with?
 
-The best-value Empire of Man box GreyHoard tracks right now is Empire of Man: Battle March Army, rated GREAT VALUE at $144.50, checked Dec 15, 2026. It contains 56 models and 600 points.
+The best-value Empire of Man box GreyHoard tracks right now is Empire of Man: Battle March Army, rated GREAT VALUE at $144.50, checked Dec 18, 2026. It contains 56 models and 600 points.
 
 2 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 

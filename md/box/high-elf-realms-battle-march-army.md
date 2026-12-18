@@ -49,7 +49,7 @@ GREAT VALUE: 4.15 points per dollar at $144.50, 15% under MSRP. Numbers this str
 | Miniature Market | $144.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-The-Old-World-High-Elf-Realms-Battle-March-Army-New-Arrival/GW-13-23-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $144.50 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20966959230) |
+| Walmart | $144.50 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20966959230) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HG937N86?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

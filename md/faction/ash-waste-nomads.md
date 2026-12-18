@@ -14,7 +14,7 @@ The best-value Ash Waste Nomads box GreyHoard tracks right now is Necromunda: Sh
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Necromunda: Ash Waste Nomads Dustback Helamites](https://greyhoard.com/box/necromunda-ash-waste-nomads-dustback-helamites.md) | Vehicle Box | Current | 4 | n/a | $55.00 | $47.99 | FAIR VALUE |
+| [Necromunda: Ash Waste Nomads Dustback Helamites](https://greyhoard.com/box/necromunda-ash-waste-nomads-dustback-helamites.md) | Vehicle Box | Current | 4 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Ash Waste Nomads War Party](https://greyhoard.com/box/necromunda-ash-waste-nomads-war-party.md) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Ash Wastes](https://greyhoard.com/box/necromunda-ash-wastes) | Boxed Game | Discontinued | 26 | n/a | $299.00 | not tracked | NOT SCORED |
 | [Necromunda: Ashwing Helamites](https://greyhoard.com/box/necromunda-ashwing-helamites.md) | Mount Box | Current | 3 | n/a | $55.00 | $46.75 | GOOD VALUE |

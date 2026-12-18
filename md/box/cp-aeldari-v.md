@@ -6,16 +6,16 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: FAIR VALUE
 
-FAIR VALUE: 2.98 points per dollar at $144.51, 18.4% under MSRP, and 31.0% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
+FAIR VALUE: 2.98 points per dollar at $144.50, 18.4% under MSRP, and 31.0% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Aeldari is 430 points from 21 models, rated FAIR VALUE at $144.51, checked Dec 15, 2026.
+Combat Patrol: Aeldari is 430 points from 21 models, rated FAIR VALUE at $144.50, checked Dec 18, 2026.
 
 | Measure | Value |
 |---|---|
 | Models | 21 |
 | Points | 430 |
 | Games Workshop MSRP | $177.00 |
-| Best tracked price | $144.51 |
+| Best tracked price | $144.50 |
 | Discount vs MSRP | 18.4% |
 | Points per dollar | 2.98 |
 | Cost per model | $6.88 |
@@ -49,7 +49,7 @@ Combat Patrol: Aeldari is 430 points from 21 models, rated FAIR VALUE at $144.51
 | Miniature Market | $150.99 | In stock, product page checked Dec 14, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-aeldari-gw-73-462.html) |
 | Noble Knight Games | - | Used copies only right now, not used as a price |
 | Element Games (UK) | £92.65 | In stock (10+ In Stock at check), UK price in GBP (RRP £109.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-aeldari) |
-| Walmart | $144.51 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/15523316960) |
+| Walmart | $144.50 | In stock (Walmart Marketplace Seller): Izzi's Gym, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/15523316960) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DYFB9D4G?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

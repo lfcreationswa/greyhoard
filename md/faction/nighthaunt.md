@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Nighthaunt box to start with?
 
-The best-value Nighthaunt box GreyHoard tracks right now is Battleforce: Court of the Undying King, rated GREAT VALUE at $216.75, checked Dec 15, 2026. It contains 33 models. The cheapest current Nighthaunt box is Warhammer Underworlds: Revenants of the Realms at $89.25, checked Dec 15, 2026.
+The best-value Nighthaunt box GreyHoard tracks right now is Battleforce: Court of the Undying King, rated GREAT VALUE at $216.75, checked Dec 15, 2026. It contains 33 models. The cheapest current Nighthaunt box is Warhammer Underworlds: Revenants of the Realms at $89.25, checked Dec 18, 2026.
 
 8 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 3 with a tracked best price.
 

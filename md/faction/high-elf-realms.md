@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best High Elf Realms box to start with?
 
-The best-value High Elf Realms box GreyHoard tracks right now is Battalion: High Elf Realms, rated GREAT VALUE at $165.75, checked Dec 15, 2026. It contains 66 models and 694 points. The cheapest current High Elf Realms box is High Elf Realms: Battle March Army at $144.50, checked Dec 15, 2026.
+The best-value High Elf Realms box GreyHoard tracks right now is Battalion: High Elf Realms, rated GREAT VALUE at $165.75, checked Dec 15, 2026. It contains 66 models and 694 points. The cheapest current High Elf Realms box is High Elf Realms: Battle March Army at $144.50, checked Dec 18, 2026.
 
 2 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 

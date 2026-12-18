@@ -43,7 +43,7 @@ GOOD VALUE: $61.20 is 15% under MSRP ($72.00). Solid math without needing every 
 | Miniature Market | $61.99 | Out of stock, category-listing evidence only; the individual product page was not opened, so this is NOT the metric basis. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/kill-team-tempestus-aquilons-gw-103-52.html) |
 | Noble Knight Games | $62.95 | In stock (Mint/New, only 2 left), product page opened Dec 14, 2026. [Listing](https://www.nobleknight.com/P/2148239648/Tempestus-Aquilons) |
 | Element Games (UK) | £37.39 | In stock (10+ at check), UK price in GBP (RRP £44.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/kill-team/kill-team-tempestus-aquilons) |
-| Walmart | $61.20 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/14571322255) |
+| Walmart | $61.20 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/14571322255) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DPMX422X?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

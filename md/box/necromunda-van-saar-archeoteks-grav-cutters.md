@@ -45,7 +45,7 @@ GOOD VALUE: $45.99 is 16.4% under MSRP ($55.00). Solid math without needing ever
 | Miniature Market | $45.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/gw-300-71.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $48.70 | In stock Dec 15, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/436741282) |
+| Walmart | $48.70 | In stock Dec 18, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/436741282) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B08QDS2BF9?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

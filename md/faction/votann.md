@@ -14,7 +14,7 @@ The best-value Leagues of Votann box GreyHoard tracks right now is Kill Team: He
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Leagues of Votann](https://greyhoard.com/box/cp-votann.md) | Combat Patrol | Current | 19 | 365 | $177.00 | $130.04 | FAIR VALUE |
+| [Combat Patrol: Leagues of Votann](https://greyhoard.com/box/cp-votann.md) | Combat Patrol | Current | 19 | 365 | $177.00 | $144.51 | POOR VALUE |
 | [Battleforce: Cthonian Prospect](https://greyhoard.com/box/cthonian-prospect.md) | Battleforce | Discontinued | 21 | 505 | $250.00 | $209.99 | POOR VALUE |
 | [Battleforce: Defenders of the Ancestors](https://greyhoard.com/box/battleforce-defenders-of-the-ancestors) | Battleforce | Discontinued | 16 | 735 | $230.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Leagues of Votann](https://greyhoard.com/box/boarding-patrol-leagues-of-votann) | Boarding Patrol | Discontinued | 21 | 375 | $140.00 | not tracked | NOT SCORED |

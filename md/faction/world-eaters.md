@@ -14,7 +14,7 @@ The best-value World Eaters box GreyHoard tracks right now is Combat Patrol: Wor
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Khorne Daemonkin](https://greyhoard.com/box/battleforce-khorne-daemonkin.md) | Battleforce | Discontinued | 38 | 715 | $250.00 | $206.99 | GREAT VALUE |
+| [Battleforce: Khorne Daemonkin](https://greyhoard.com/box/battleforce-khorne-daemonkin.md) | Battleforce | Discontinued | 38 | 715 | $250.00 | $214.95 | GOOD VALUE |
 | [Combat Patrol: World Eaters](https://greyhoard.com/box/cp-world-eaters.md) | Combat Patrol | Current | 22 | 485 | $177.00 | $150.99 | GOOD VALUE |
 | [Battleforce: Exalted of the Red Angel](https://greyhoard.com/box/battleforce-exalted-of-the-red-angel) | Battleforce | Discontinued | 17 | 800 | $230.00 | not tracked | NOT SCORED |
 | [Battleforce: Gorestorm Slaughterpack](https://greyhoard.com/box/battleforce-gorestorm-slaughterpack) | Battleforce | Discontinued | 30 | 585 | $240.00 | not tracked | NOT SCORED |

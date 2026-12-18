@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Greenfield Grasshuggers (Halfling) box to start with?
 
-The best-value Greenfield Grasshuggers (Halfling) box GreyHoard tracks right now is Halfling Team — Greenfield Grasshuggers, rated GOOD VALUE at $49.30, checked Dec 15, 2026. It contains 12 models and 440,000 points.
+The best-value Greenfield Grasshuggers (Halfling) box GreyHoard tracks right now is Halfling Team — Greenfield Grasshuggers, rated GOOD VALUE at $49.30, checked Dec 18, 2026. It contains 12 models and 440,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

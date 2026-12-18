@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Kruleboyz box to start with?
 
-The best-value Kruleboyz box GreyHoard tracks right now is Spearhead: Orruk Warclans — Kruleboyz Swampskulka Gang, rated GREAT VALUE at $132.60, checked Dec 15, 2026. It contains 16 models.
+The best-value Kruleboyz box GreyHoard tracks right now is Spearhead: Orruk Warclans — Kruleboyz Swampskulka Gang, rated GREAT VALUE at $132.60, checked Dec 18, 2026. It contains 16 models.
 
 5 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 1 with a tracked best price.
 

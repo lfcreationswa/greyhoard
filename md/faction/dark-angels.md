@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Dark Angels box to start with?
 
-The best-value Dark Angels box GreyHoard tracks right now is Combat Patrol: Dark Angels, rated GOOD VALUE at $144.50, checked Dec 15, 2026. It contains 19 models and 450 points.
+The best-value Dark Angels box GreyHoard tracks right now is Combat Patrol: Dark Angels, rated GOOD VALUE at $139.95, checked Dec 18, 2026. It contains 19 models and 450 points.
 
 4 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Dark Angels box GreyHoard tracks right now is Combat Patrol: Dark
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Dark Angels](https://greyhoard.com/box/cp-dark-angels.md) | Combat Patrol | Current | 19 | 450 | $177.00 | $144.50 | GOOD VALUE |
+| [Combat Patrol: Dark Angels](https://greyhoard.com/box/cp-dark-angels.md) | Combat Patrol | Current | 19 | 450 | $177.00 | $139.95 | GOOD VALUE |
 | [Combat Patrol: Dark Angels (2021)](https://greyhoard.com/box/combat-patrol-dark-angels-2021) | Combat Patrol | Discontinued | 10 | 450 | $140.00 | not tracked | NOT SCORED |
 | [Deathwing Assault](https://greyhoard.com/box/deathwing-assault-2024) | Army Box | Discontinued | 16 | 755 | $220.00 | not tracked | NOT SCORED |
 | [Battleforce: Inner Circle Task Force](https://greyhoard.com/box/inner-circle-task-force) | Battleforce | Discontinued | 22 | 1150 | $240.00 | not tracked | NOT SCORED |

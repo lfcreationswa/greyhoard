@@ -46,7 +46,7 @@ GOOD VALUE: $49.30 is 15% under MSRP ($58.00). Solid math without needing every 
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $49.30 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/325638050) |
+| Walmart | $49.30 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/325638050) |
 | Rogue Traders Gaming | $49.30 | In stock, product page checked Dec 15, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/blood-bowl-lizardmen-team) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B07YQ7VHKC?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

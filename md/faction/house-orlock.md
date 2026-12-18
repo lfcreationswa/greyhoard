@@ -17,7 +17,7 @@ The best-value House Orlock box GreyHoard tracks right now is Necromunda: Orlock
 | [Necromunda: Orlock Arms Masters & Wreckers](https://greyhoard.com/box/necromunda-orlock-arms-masters-wreckers.md) | Reinforcement Box | Current | 8 | n/a | $55.00 | $45.05 | GOOD VALUE |
 | [Necromunda: Orlock Gang](https://greyhoard.com/box/necromunda-orlock-gang.md) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Orlock Ogryn Minders](https://greyhoard.com/box/necromunda-orlock-ogryn-minders.md) | Reinforcement Box | Current | 2 | n/a | $45.00 | $40.46 | FAIR VALUE |
-| [Necromunda: Orlock Outrider Quads](https://greyhoard.com/box/necromunda-orlock-outrider-quads.md) | Vehicle Box | Current | 2 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Orlock Outrider Quads](https://greyhoard.com/box/necromunda-orlock-outrider-quads.md) | Vehicle Box | Current | 2 | n/a | $55.00 | $45.05 | GOOD VALUE |
 | [Necromunda: Orlock Road Sergeants & Cyber-mastiffs](https://greyhoard.com/box/necromunda-orlock-road-sergeants-cyber-mastiffs.md) | Reinforcement Box | Current | 8 | n/a | $55.00 | $46.99 | FAIR VALUE |
 | [Necromunda: Orlock Road Warriors](https://greyhoard.com/box/necromunda-orlock-road-warriors.md) | Gang Box | Current | 8 | n/a | $55.00 | $46.99 | FAIR VALUE |
 | [Necromunda: Orlock Underhive Crew](https://greyhoard.com/box/necromunda-orlock-underhive-crew.md) | Gang Box | Current | 18 | n/a | $97.50 | $82.88 | FAIR VALUE |

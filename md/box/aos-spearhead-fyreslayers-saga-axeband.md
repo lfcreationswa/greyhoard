@@ -45,7 +45,7 @@ GOOD VALUE: 41.5% under buying the contents separately ($127.50 against $218.00 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price |
 | Element Games (UK) | - | Exact product page opened Dec 10, 2026 but price/stock did not surface in extraction, no GBP price published. Not used in USD value math. |
-| Walmart | $127.50 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/790564811) |
+| Walmart | $127.50 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/790564811) |
 | Brookhurst Hobbies | $132.60 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://brookhursthobbies.com/gw70-06-vanguard-fyreslayers/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D9YVFFCZ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

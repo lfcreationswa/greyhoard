@@ -18,7 +18,7 @@ The best-value Palanite Enforcers box GreyHoard tracks right now is Necromunda: 
 | [Necromunda: Palanite Enforcer Captains & Sergeants](https://greyhoard.com/box/necromunda-palanite-enforcer-captains-sergeants.md) | Reinforcement Box | Current | 8 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Palanite Enforcer Patrol](https://greyhoard.com/box/necromunda-palanite-enforcer-patrol.md) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Palanite Justicars](https://greyhoard.com/box/necromunda-palanite-justicars.md) | Reinforcement Box | Current | 5 | n/a | $45.00 | $37.95 | GOOD VALUE |
-| [Necromunda: Palanite Subjugator Patrol](https://greyhoard.com/box/necromunda-palanite-subjugator-patrol.md) | Gang Box | Current | 6 | n/a | $55.00 | $46.75 | GOOD VALUE |
+| [Necromunda: Palanite Subjugator Patrol](https://greyhoard.com/box/necromunda-palanite-subjugator-patrol.md) | Gang Box | Current | 6 | n/a | $55.00 | $50.40 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

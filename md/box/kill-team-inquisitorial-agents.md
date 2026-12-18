@@ -48,7 +48,7 @@ GOOD VALUE: $49.95 is 16.8% under MSRP ($60.00). Solid math without needing ever
 | Miniature Market | $51.00 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/kill-team-inquisitorial-agents-gw-103-38-2024.html) |
 | Noble Knight Games | $49.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148213788/Inquisitorial-Agents-Kill-Team) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Walmart | $52.65 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/13614614464) |
+| Walmart | $52.65 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/13614614464) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DKNW2QNV?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -4,19 +4,19 @@ Adepta Sororitas · Warhammer 40,000 · Battalion · 2026 · Discontinued
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-adepta-sororitas
 
-## Verdict: POOR VALUE
+## Verdict: GOOD VALUE
 
-POOR VALUE: the best tracked price, $176.80, is 4% over the $170.00 MSRP, and even 2.69 points per dollar does not excuse a markup. Do not pay over MSRP for this box, wait for a restock or a reprint, or buy the contents separately.
+GOOD VALUE: 3.14 points per dollar at $151.49, 10.9% under MSRP, and 38.2% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
 | Measure | Value |
 |---|---|
 | Models | 24 |
 | Points | 475 |
 | Games Workshop MSRP | $170.00 |
-| Best tracked price | $176.80 |
-| Discount vs MSRP | -4.0% |
-| Points per dollar | 2.69 |
-| Cost per model | $7.37 |
+| Best tracked price | $151.49 |
+| Discount vs MSRP | 10.9% |
+| Points per dollar | 3.14 |
+| Cost per model | $6.31 |
 | Buying contents separately | $245.00 |
 | Faction | [Adepta Sororitas](https://greyhoard.com/faction/sororitas.md) |
 
@@ -47,7 +47,7 @@ POOR VALUE: the best tracked price, $176.80, is 4% over the $170.00 MSRP, and ev
 | Miniature Market | - | Not listed right now |
 | Noble Knight Games | $145.95 | Out of stock, last stocked Nov 19, 2026; product page checked Dec 13, 2026; last-seen price, not a live price [Listing](https://www.nobleknight.com/P/2148457415/Armageddon-Battalion---Adepta-Sororitas) |
 | Element Games (UK) | £92.65 | GBP, category-level evidence only; stock not verified Dec 10, 2026 (stale crawl, RRP £109.00), so treat the £92.65 figure as unverified. Not used in USD value math. |
-| Walmart | $176.80 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/20132074092) |
+| Walmart | $151.49 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/20132074092) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GXWY9XHL?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -44,7 +44,7 @@ FAIR VALUE: $47.95 is 12.8% under MSRP ($55.00), priced about where its contents
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $47.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148113291/Escher-Cutters) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $50.40 | In stock Dec 15, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/2438374011) |
+| Walmart | $50.40 | In stock Dec 18, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/2438374011) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0BNJ266H1?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

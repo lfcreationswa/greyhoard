@@ -46,7 +46,7 @@ GOOD VALUE: 42.3% under buying the contents separately ($132.60 against $230.00 
 | Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-orruk-warclans-ironjawz-bigmob-gw-70-893.html) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £80.76 | In stock (9 at check), UK price in GBP (RRP £95.00), checked Dec 10, 2026. Not used in USD value math. |
-| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Flipside Gaming, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/14898801063) |
+| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Flipside Gaming, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/14898801063) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DR8VR7Y7?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

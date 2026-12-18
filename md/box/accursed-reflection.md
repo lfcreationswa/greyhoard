@@ -45,7 +45,7 @@ POOR VALUE: only 1.84 points per dollar at $70.65, 13.8% under MSRP, the discoun
 | Miniature Market | $71.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Regiments-of-Renown-Hedonites-of-Slaanesh-The-Accursed-Reflection/GW-83-112-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); used copies never priced |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified Not used in USD value math. |
-| Walmart | $70.65 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20534822781) |
+| Walmart | $70.65 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20534822781) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H5DWDC9B?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

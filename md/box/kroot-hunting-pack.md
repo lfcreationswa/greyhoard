@@ -49,7 +49,7 @@ FAIR VALUE: only 2.03 points per dollar at $180.00, 18.2% under MSRP, and 53.9% 
 | Miniature Market | - | Not listed right now |
 | Noble Knight Games | $349.95 | Out of stock / Out of Print, last stocked Sep 7, 2026, product page checked Dec 13, 2026; last-seen price far above launch MSRP, not a live price [Listing](https://www.nobleknight.com/P/2148127074/Army-Set---Tau-Empire-Kroot-Hunting-Pack) |
 | Element Games (UK) | - | GBP, product page checked Dec 10, 2026, but price and stock were not verified, so no Element price is published. Not used in USD value math. [Listing](https://www.elementgames.co.uk/tau-empire-kroot-hunting-pack-army-set) |
-| Walmart | $180.00 | Out of stock (Walmart Marketplace Seller): Flipside Gaming, Walmart Marketplace listing checked Dec 15, 2026; last in-stock price shown [Listing](https://www.walmart.com/ip/5527365836) |
+| Walmart | $180.00 | Out of stock (Walmart Marketplace Seller): Flipside Gaming, Walmart Marketplace listing checked Dec 18, 2026; last in-stock price shown [Listing](https://www.walmart.com/ip/5527365836) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CXPY8H75?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

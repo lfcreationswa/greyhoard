@@ -27,7 +27,7 @@ The best-value Chaos Space Marines box GreyHoard tracks right now is Battleforce
 | [Combat Patrol: Chaos Space Marines (2022)](https://greyhoard.com/box/combat-patrol-chaos-space-marines-2022) | Combat Patrol | Discontinued | 19 | 485 | $150.00 | not tracked | NOT SCORED |
 | [Battleforce: Hellforged Warband](https://greyhoard.com/box/hellforged-warband) | Battleforce | Discontinued | 20 | 790 | $250.00 | not tracked | NOT SCORED |
 | [Kill Team: Blooded](https://greyhoard.com/box/kill-team-blooded) | Kill Team | Discontinued | 12 | n/a | $77.00 | not tracked | NOT SCORED |
-| [Kill Team: Fellgor Ravagers](https://greyhoard.com/box/kill-team-fellgor-ravagers.md) | Kill Team | Discontinued | 10 | n/a | $69.00 | $59.50 | FAIR VALUE |
+| [Kill Team: Fellgor Ravagers](https://greyhoard.com/box/kill-team-fellgor-ravagers.md) | Kill Team | Discontinued | 10 | n/a | $69.00 | $58.65 | GOOD VALUE |
 | [Kill Team: Gellerpox Infected](https://greyhoard.com/box/kill-team-gellerpox-infected) | Kill Team | Discontinued | 23 | n/a | $70.00 | not tracked | NOT SCORED |
 | [Kill Team: Legionaries](https://greyhoard.com/box/kill-team-legionaries) | Kill Team | Discontinued | 10 | n/a | $75.00 | not tracked | NOT SCORED |
 | [Start Collecting! Chaos Space Marines](https://greyhoard.com/box/start-collecting-chaos-space-marines-2019) | Start Collecting! | Discontinued | 16 | 500 | $95.00 | not tracked | NOT SCORED |

@@ -45,7 +45,7 @@ GOOD VALUE: 43.2% under buying the contents separately ($150.45 against $265.00 
 | Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not the live price used for the value math |
 | Noble Knight Games | $153.95 | New, in stock, product page checked Dec 14, 2026. [Listing](https://www.nobleknight.com/P/2148352430/Combat-Force---Mechanicum) |
 | Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/horus-heresy-miniatures/horus-heresy-mechanicum-combat-force) |
-| Walmart | $150.45 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/18081401369) |
+| Walmart | $150.45 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/18081401369) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FR9VG3B3?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

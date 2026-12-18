@@ -45,7 +45,7 @@ GOOD VALUE: $45.05 is 18.1% under MSRP ($55.00). Solid math without needing ever
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $46.75 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/834448661) |
+| Walmart | $46.75 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/834448661) |
 | Lazarus Games | $45.05 | In stock, product page checked Dec 15, 2026 [Listing](https://lazarus-games.com/collections/necromunda/products/corpse-grinder-cult-gang) |
 | Game Bunker | $46.75 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://gamebunker.net/products/corpse-grinder-cult-gang) |
 

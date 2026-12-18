@@ -49,7 +49,7 @@ POOR VALUE: the best tracked price, $65.00, is 4% over the $62.50 MSRP, and even
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $65.00 | In stock, War Battle Games (Walmart Marketplace Seller), ZIP 98446, checked Dec 15, 2026; exact listing, details-verified via connector (reference cards listed in specs) - price is above the $62.50 launch MSRP, packaging may be the later AoS rebox of the same sprues [Listing](https://www.walmart.com/ip/12721572571) |
+| Walmart | $65.00 | In stock, War Battle Games (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; exact listing, details-verified via connector (reference cards listed in specs) - price is above the $62.50 launch MSRP, packaging may be the later AoS rebox of the same sprues [Listing](https://www.walmart.com/ip/12721572571) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DHS7B9QD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

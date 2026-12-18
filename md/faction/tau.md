@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best T'au Empire box to start with?
 
-The best-value T'au Empire box GreyHoard tracks right now is Kill Team: Vespid Stingwings, rated GOOD VALUE at $58.66, checked Dec 15, 2026. It contains 11 models. The cheapest current T'au Empire box is Kill Team: Farstalker Kinband at $58.65, checked Dec 16, 2026.
+The best-value T'au Empire box GreyHoard tracks right now is Kill Team: Farstalker Kinband, rated GOOD VALUE at $58.65, checked Dec 16, 2026. It contains 12 models.
 
 18 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 
@@ -28,7 +28,7 @@ The best-value T'au Empire box GreyHoard tracks right now is Kill Team: Vespid S
 | [Kill Team: Pathfinders](https://greyhoard.com/box/kill-team-pathfinders) | Kill Team | Discontinued | 13 | n/a | $70.00 | not tracked | NOT SCORED |
 | [Kill Team: XV26 Stealth Battlesuits](https://greyhoard.com/box/kill-team-xv26-stealth-battlesuits.md) | Kill Team | Current | 8 | n/a | $72.00 | $62.10 | FAIR VALUE |
 | [Kill Team: Dead Silence](https://greyhoard.com/box/kt-dead-silence) | Kill Team | Discontinued | 14 | n/a | $112.00 | not tracked | NOT SCORED |
-| [Kill Team: Vespid Stingwings](https://greyhoard.com/box/kt-vespid-stingwings.md) | Kill Team | Current | 11 | n/a | $72.00 | $58.66 | GOOD VALUE |
+| [Kill Team: Vespid Stingwings](https://greyhoard.com/box/kt-vespid-stingwings.md) | Kill Team | Current | 11 | n/a | $72.00 | $61.20 | GOOD VALUE |
 | [Battleforce: Retaliation Cadre](https://greyhoard.com/box/retaliation-cadre) | Battleforce | Discontinued | 11 | 485 | $240.00 | not tracked | NOT SCORED |
 | [Start Collecting! T'au Empire](https://greyhoard.com/box/start-collecting-tau-empire) | Start Collecting! | Discontinued | 14 | 205 | $95.00 | not tracked | NOT SCORED |
 | [T'au Empire Vanguard Detachment](https://greyhoard.com/box/tau-empire-vanguard-detachment) | Apocalypse Detachment | Discontinued | 23 | 460 | $170.00 | not tracked | NOT SCORED |

@@ -45,7 +45,7 @@ FAIR VALUE: $46.95 is 14.6% under MSRP ($55.00), priced about where its contents
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $46.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148320064/Malstrain-Genestealers-Abomination-Gang) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $55.00 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 15, 2026, ZIP 98446; title drops 'Malstrain' ('Necromunda Genestealer Abomination Gang Warhammer') but image is this box (flagged) [Listing](https://www.walmart.com/ip/9860524947) |
+| Walmart | $55.00 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 18, 2026, ZIP 98446; title drops 'Malstrain' ('Necromunda Genestealer Abomination Gang Warhammer') but image is this box (flagged) [Listing](https://www.walmart.com/ip/9860524947) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DD3XGLS2?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -4,21 +4,21 @@ Adepta Sororitas · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-sororitas-v
 
-## Verdict: FAIR VALUE
+## Verdict: POOR VALUE
 
-FAIR VALUE: 2.60 points per dollar at $144.50, 18.4% under MSRP, and 25.0% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
+POOR VALUE: only 2.59 points per dollar at $144.95, 18.1% under MSRP, and 24.8% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
-Combat Patrol: Adepta Sororitas is 375 points from 27 models, rated FAIR VALUE at $144.50, checked Dec 15, 2026.
+Combat Patrol: Adepta Sororitas is 375 points from 27 models, rated POOR VALUE at $144.95, checked Dec 18, 2026.
 
 | Measure | Value |
 |---|---|
 | Models | 27 |
 | Points | 375 |
 | Games Workshop MSRP | $177.00 |
-| Best tracked price | $144.50 |
-| Discount vs MSRP | 18.4% |
-| Points per dollar | 2.60 |
-| Cost per model | $5.35 |
+| Best tracked price | $144.95 |
+| Discount vs MSRP | 18.1% |
+| Points per dollar | 2.59 |
+| Cost per model | $5.37 |
 | Buying contents separately | $192.70 |
 | Faction | [Adepta Sororitas](https://greyhoard.com/faction/sororitas.md) |
 
@@ -51,7 +51,7 @@ Combat Patrol: Adepta Sororitas is 375 points from 27 models, rated FAIR VALUE a
 | Miniature Market | - | Not listed right nows |
 | Noble Knight Games | $145.95 | Listed “Out of Print”, OUT OF STOCK, last stocked Jul 9, 2026, not a live price. Checked Dec 14, 2026. [Listing](https://www.nobleknight.com/P/2148164188/Combat-Patrol---Adepta-Sororitas) |
 | Element Games (UK) | £92.65 | In stock (10+ In Stock at check), UK price in GBP (RRP £109.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-adepta-sororitas-new-) |
-| Walmart | $144.50 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/5936697696) |
+| Walmart | $144.95 | In stock (Walmart Marketplace Seller): theCARDbank Collectibles, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/5936697696) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D63B2XCY?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

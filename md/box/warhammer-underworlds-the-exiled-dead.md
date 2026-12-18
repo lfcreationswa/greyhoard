@@ -50,6 +50,6 @@ GREAT VALUE: $28.55 is 32% under MSRP ($42.00). Numbers this strong are rare; bu
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $28.55 | In stock, YOUNGEVER Wal (Walmart Marketplace Seller), ZIP 98446, checked Dec 15, 2026; exact listing, details-verified via connector (7 miniatures / 7 fighter cards / 65 cards in specs) [Listing](https://www.walmart.com/ip/641606490) |
+| Walmart | $28.55 | In stock, YOUNGEVER Wal (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; exact listing, details-verified via connector (7 miniatures / 7 fighter cards / 65 cards in specs) [Listing](https://www.walmart.com/ip/641606490) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

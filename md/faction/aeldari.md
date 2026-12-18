@@ -14,7 +14,7 @@ The best-value Aeldari box GreyHoard tracks right now is Kill Team: Blades of Kh
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Aeldari](https://greyhoard.com/box/cp-aeldari-v.md) | Combat Patrol | Current | 21 | 430 | $177.00 | $144.51 | FAIR VALUE |
+| [Combat Patrol: Aeldari](https://greyhoard.com/box/cp-aeldari-v.md) | Combat Patrol | Current | 21 | 430 | $177.00 | $144.50 | FAIR VALUE |
 | [Battleforce: Asuryani Bladehost](https://greyhoard.com/box/battleforce-asuryani-bladehost) | Battleforce | Discontinued | 21 | 760 | $170.00 | not tracked | NOT SCORED |
 | [Blood of the Phoenix](https://greyhoard.com/box/blood-of-the-phoenix) | Battlebox | Discontinued | 25 | 790 | $230.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Aeldari](https://greyhoard.com/box/boarding-patrol-aeldari) | Boarding Patrol | Discontinued | 26 | 425 | $130.00 | not tracked | NOT SCORED |

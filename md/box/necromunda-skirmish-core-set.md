@@ -46,7 +46,7 @@ FAIR VALUE: $144.50 is 12.4% under MSRP ($165.00), priced about where its conten
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $153.95 | In stock, product page checked Dec 17, 2026 [Listing](https://au.nobleknight.com/P/2148506125/Necromunda-Skirmish---Core-Set) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $144.50 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20822953525) |
+| Walmart | $144.50 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20822953525) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HBRQW31S?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

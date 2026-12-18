@@ -47,7 +47,7 @@ FAIR VALUE: 24.7% under buying the contents separately ($82.88 against $110.00 i
 | Miniature Market | $82.99 | In stock, product page checked Dec 17, 2026 [Listing](https://www.miniaturemarket.com/Necromunda-Goliath-Underhive-Crew/GW-301-72-2026) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $82.88 | In stock Dec 15, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 15, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20882260848) |
+| Walmart | $82.88 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20882260848) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HBRF38YH?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

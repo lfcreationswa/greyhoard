@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Thousand Sons box to start with?
 
-The best-value Thousand Sons box GreyHoard tracks right now is Combat Patrol: Thousand Sons, rated GOOD VALUE at $144.95, checked Dec 15, 2026. It contains 15 models and 490 points.
+The best-value Thousand Sons box GreyHoard tracks right now is Combat Patrol: Thousand Sons, rated GOOD VALUE at $150.46, checked Dec 18, 2026. It contains 15 models and 490 points.
 
 8 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Thousand Sons box GreyHoard tracks right now is Combat Patrol: Th
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Thousand Sons](https://greyhoard.com/box/cp-thousand-sons.md) | Combat Patrol | Current | 15 | 490 | $177.00 | $144.95 | GOOD VALUE |
+| [Combat Patrol: Thousand Sons](https://greyhoard.com/box/cp-thousand-sons.md) | Combat Patrol | Current | 15 | 490 | $177.00 | $150.46 | GOOD VALUE |
 | [Combat Patrol: Thousand Sons (2022)](https://greyhoard.com/box/combat-patrol-thousand-sons-2022.md) | Combat Patrol | Discontinued | 26 | 435 | $150.00 | $174.72 | POOR VALUE |
 | [Battleforce: Court of the Crimson King](https://greyhoard.com/box/battleforce-court-of-the-crimson-king) | Battleforce | Discontinued | 24 | 1120 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Sekhmet Coven](https://greyhoard.com/box/battleforce-sekhmet-coven) | Battleforce | Discontinued | 15 | 950 | $250.00 | not tracked | NOT SCORED |

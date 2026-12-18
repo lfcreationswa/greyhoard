@@ -49,7 +49,7 @@ Combat Patrol: Red Corsairs is 310 points from 17 models, rated POOR VALUE at $1
 | Miniature Market | $144.99 | Out of stock right now (retail shown $170.00 when checked Dec 14, 2026), not the live price [Listing](https://www.miniaturemarket.com/Warhammer-40K-Combat-Patrol-Red-Corsairs/GW-73-433-2026) |
 | Noble Knight Games | $145.95 | New, in stock, product page checked Dec 14, 2026. This is the price used for the value math. [Listing](https://www.nobleknight.com/P/2148424022/Combat-Patrol---Red-Corsairs) |
 | Element Games (UK) | £84.00 | In stock (10+ In Stock at check), UK price in GBP (RRP £105.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-red-corsairs) |
-| Walmart | $151.71 | In stock (Walmart Marketplace Seller): Fun Times, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/19966356320) |
+| Walmart | $151.71 | In stock (Walmart Marketplace Seller): Fun Times, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/19966356320) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GQV96H48?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Helsmiths of Hashut box to start with?
 
-The best-value Helsmiths of Hashut box GreyHoard tracks right now is Spearhead: Helsmiths of Hashut — Helforge Host, rated GOOD VALUE at $156.00, checked Dec 15, 2026. It contains 14 models.
+The best-value Helsmiths of Hashut box GreyHoard tracks right now is Spearhead: Helsmiths of Hashut — Helforge Host, rated GOOD VALUE at $132.60, checked Dec 18, 2026. It contains 14 models.
 
 2 decoded boxes across Warhammer Age of Sigmar. 1 with a tracked best price.
 
@@ -15,7 +15,7 @@ The best-value Helsmiths of Hashut box GreyHoard tracks right now is Spearhead: 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Helsmiths of Hashut Army Set](https://greyhoard.com/box/aos-army-box-helsmiths-of-hashut-army-set) | Army Box | Discontinued | 14 | 450 | $200.00 | not tracked | NOT SCORED |
-| [Spearhead: Helsmiths of Hashut - Helforge Host](https://greyhoard.com/box/aos-spearhead-helsmiths-of-hashut-helforge-host.md) | Spearhead | Current | 14 | n/a | $156.00 | $156.00 | GOOD VALUE |
+| [Spearhead: Helsmiths of Hashut - Helforge Host](https://greyhoard.com/box/aos-spearhead-helsmiths-of-hashut-helforge-host.md) | Spearhead | Current | 14 | n/a | $156.00 | $132.60 | GOOD VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

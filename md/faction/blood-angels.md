@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Blood Angels box to start with?
 
-The best-value Blood Angels box GreyHoard tracks right now is Combat Patrol: Blood Angels, rated GREAT VALUE at $144.95, checked Dec 15, 2026. It contains 17 models and 540 points.
+The best-value Blood Angels box GreyHoard tracks right now is Combat Patrol: Blood Angels, rated GREAT VALUE at $139.95, checked Dec 18, 2026. It contains 17 models and 540 points.
 
 6 decoded boxes across Warhammer 40,000. 2 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Blood Angels box GreyHoard tracks right now is Combat Patrol: Blo
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) | Combat Patrol | Current | 17 | 540 | $177.00 | $144.95 | GREAT VALUE |
+| [Combat Patrol: Blood Angels](https://greyhoard.com/box/cp-blood-angels.md) | Combat Patrol | Current | 17 | 540 | $177.00 | $139.95 | GREAT VALUE |
 | [Battleforce: Angelus Assault Force](https://greyhoard.com/box/bf-angelus-assault-force.md) | Battleforce | Current | 11 | 625 | $210.00 | $178.50 | GREAT VALUE |
 | [Battleforce: Crimson Spear Strike Force](https://greyhoard.com/box/battleforce-crimson-spear-strike-force) | Battleforce | Discontinued | 23 | 715 | $185.00 | not tracked | NOT SCORED |
 | [Blood Angels Army Set](https://greyhoard.com/box/blood-angels-army-set-2024) | Army Box | Discontinued | 23 | 770 | $230.00 | not tracked | NOT SCORED |

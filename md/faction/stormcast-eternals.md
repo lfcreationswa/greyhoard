@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Stormcast Eternals box to start with?
 
-The best-value Stormcast Eternals box GreyHoard tracks right now is Age of Sigmar Starter Set (2024), rated GREAT VALUE at $100.30, checked Dec 15, 2026. It contains 35 models. The cheapest current Stormcast Eternals box is Age of Sigmar Introductory Set (2024) at $61.99, checked Dec 15, 2026.
+The best-value Stormcast Eternals box GreyHoard tracks right now is Age of Sigmar Starter Set (2024), rated GREAT VALUE at $100.30, checked Dec 18, 2026. It contains 35 models. The cheapest current Stormcast Eternals box is Age of Sigmar Introductory Set (2024) at $61.99, checked Dec 15, 2026.
 
 33 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 14 with a tracked best price.
 
@@ -22,7 +22,7 @@ The best-value Stormcast Eternals box GreyHoard tracks right now is Age of Sigma
 | [Age of Sigmar Ultimate Starter Set (2024)](https://greyhoard.com/box/age-of-sigmar-ultimate-starter-set-2024.md) | Starter Set | Current | 37 | 950 | $230.00 | $195.50 | GREAT VALUE |
 | [Battleforce: Annihilation Host](https://greyhoard.com/box/battleforce-annihilation-host.md) | Battleforce | Current | 15 | 970 | $255.00 | $216.99 | GREAT VALUE |
 | [Age of Sigmar Introductory Set (2024)](https://greyhoard.com/box/age-of-sigmar-introductory-set-2024.md) | Starter Set | Current | 25 | 240 | $72.00 | $61.99 | GREAT VALUE |
-| [Extremis Starter Set](https://greyhoard.com/box/extremis-starter-set.md) | Starter Set | Discontinued | 32 | 660 | $195.00 | $175.00 | GREAT VALUE |
+| [Extremis Starter Set](https://greyhoard.com/box/extremis-starter-set.md) | Starter Set | Discontinued | 32 | 660 | $195.00 | $170.49 | GREAT VALUE |
 | [Battleforce: Thunderstrike Spearhead](https://greyhoard.com/box/battleforce-thunderstrike-spearhead) | Battleforce | Discontinued | 26 | 1000 | $210.00 | not tracked | NOT SCORED |
 | [Exorcism Soulstrike](https://greyhoard.com/box/exorcism-soulstrike) | Battleforce | Discontinued | 22 | n/a | $185.00 | not tracked | NOT SCORED |
 | [Soul Wars](https://greyhoard.com/box/soul-wars) | Launch Box | Discontinued | 52 | n/a | $160.00 | not tracked | NOT SCORED |

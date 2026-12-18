@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best House Goliath box to start with?
 
-The best-value House Goliath box GreyHoard tracks right now is Necromunda: Goliath Stimmers & Forge-born, rated GOOD VALUE at $45.05, checked Dec 15, 2026. It contains 6 models.
+The best-value House Goliath box GreyHoard tracks right now is Necromunda: Goliath Stimmers & Forge-born, rated GOOD VALUE at $45.99, checked Dec 17, 2026. It contains 6 models.
 
 6 decoded boxes across Necromunda. 6 with a tracked best price.
 
@@ -17,8 +17,8 @@ The best-value House Goliath box GreyHoard tracks right now is Necromunda: Golia
 | [Necromunda: Goliath Forge Bosses & Sumpkrocs](https://greyhoard.com/box/necromunda-goliath-forge-bosses-sumpkrocs.md) | Reinforcement Box | Current | 8 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Goliath Forge Smelters](https://greyhoard.com/box/necromunda-goliath-forge-smelters.md) | Gang Box | Current | 8 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Goliath Gang](https://greyhoard.com/box/necromunda-goliath-gang.md) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
-| [Necromunda: Goliath Maulers](https://greyhoard.com/box/necromunda-goliath-maulers.md) | Vehicle Box | Current | 2 | n/a | $55.00 | $46.75 | GOOD VALUE |
-| [Necromunda: Goliath Stimmers & Forge-born](https://greyhoard.com/box/necromunda-goliath-stimmers-forge-born.md) | Reinforcement Box | Current | 6 | n/a | $55.00 | $45.05 | GOOD VALUE |
+| [Necromunda: Goliath Maulers](https://greyhoard.com/box/necromunda-goliath-maulers.md) | Vehicle Box | Current | 2 | n/a | $55.00 | $47.95 | FAIR VALUE |
+| [Necromunda: Goliath Stimmers & Forge-born](https://greyhoard.com/box/necromunda-goliath-stimmers-forge-born.md) | Reinforcement Box | Current | 6 | n/a | $55.00 | $45.99 | GOOD VALUE |
 | [Necromunda: Goliath Underhive Crew](https://greyhoard.com/box/necromunda-goliath-underhive-crew.md) | Gang Box | Current | 16 | n/a | $97.50 | $82.88 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

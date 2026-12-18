@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Skull-tribe Slaughterers (Khorne) box to start with?
 
-The best-value Skull-tribe Slaughterers (Khorne) box GreyHoard tracks right now is Khorne Team — Skull-tribe Slaughterers, rated GOOD VALUE at $49.30, checked Dec 15, 2026. It contains 12 models and 880,000 points.
+The best-value Skull-tribe Slaughterers (Khorne) box GreyHoard tracks right now is Khorne Team — Skull-tribe Slaughterers, rated GOOD VALUE at $49.30, checked Dec 18, 2026. It contains 12 models and 880,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

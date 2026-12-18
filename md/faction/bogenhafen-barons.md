@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Bögenhafen Barons (Imperial Nobility) box to start with?
 
-The best-value Bögenhafen Barons (Imperial Nobility) box GreyHoard tracks right now is Imperial Nobility Team — Bögenhafen Barons, rated GOOD VALUE at $46.42, checked Dec 15, 2026. It contains 12 models and 900,000 points.
+The best-value Bögenhafen Barons (Imperial Nobility) box GreyHoard tracks right now is Imperial Nobility Team — Bögenhafen Barons, rated GOOD VALUE at $46.42, checked Dec 18, 2026. It contains 12 models and 900,000 points.
 
 2 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

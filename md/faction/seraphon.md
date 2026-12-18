@@ -6,7 +6,7 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Seraphon box to start with?
 
-The best-value Seraphon box GreyHoard tracks right now is Spearhead: Seraphon — Claws of Tepok, rated GOOD VALUE at $132.99, checked Dec 14, 2026. It contains 21 models. The cheapest current Seraphon box is Warhammer Underworlds: Jaws of Itzl at $41.65, checked Dec 15, 2026.
+The best-value Seraphon box GreyHoard tracks right now is Spearhead: Seraphon — Claws of Tepok, rated GOOD VALUE at $132.99, checked Dec 14, 2026. It contains 21 models. The cheapest current Seraphon box is Warhammer Underworlds: Jaws of Itzl at $41.65, checked Dec 18, 2026.
 
 10 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 5 with a tracked best price.
 

@@ -6,16 +6,16 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## Verdict: GOOD VALUE
 
-GOOD VALUE: 34.7% under buying the contents separately ($156.00 against $239.00 in separate kits), at MSRP. Solid math without needing every model in the box to earn its place.
+GOOD VALUE: 44.5% under buying the contents separately ($132.60 against $239.00 in separate kits), 15% under MSRP. Solid math without needing every model in the box to earn its place.
 
 | Measure | Value |
 |---|---|
 | Models | 14 |
 | Points | n/a for this game or mode |
 | Games Workshop MSRP | $156.00 |
-| Best tracked price | $156.00 |
-| Discount vs MSRP | 0.0% |
-| Cost per model | $11.14 |
+| Best tracked price | $132.60 |
+| Discount vs MSRP | 15.0% |
+| Cost per model | $9.47 |
 | Buying contents separately | $239.00 |
 | Faction | [Helsmiths of Hashut](https://greyhoard.com/faction/helsmiths-of-hashut.md) |
 
@@ -34,7 +34,7 @@ GOOD VALUE: 34.7% under buying the contents separately ($156.00 against $239.00 
 
 ## Watch out
 
-- Only 14 models with a slow infantry core, $11.14 per model at the best price
+- Only 14 models with a slow infantry core, $9.47 per model at the best price
 - No verified separate-kit total, so no separate-kit saving is shown; Spearhead has no points
 
 ## Tracked retailers
@@ -45,7 +45,7 @@ GOOD VALUE: 34.7% under buying the contents separately ($156.00 against $239.00 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price |
 | Noble Knight Games | $128.95 | Out of stock, last stocked Dec 14, 2026, not a live price. Checked Dec 15, 2026. [Listing](https://jp.nobleknight.com/P/2148395196/Spearhead---Helforge-Host) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026, no GBP price published. Not used in USD value math. |
-| Walmart | $156.00 | In stock (Walmart Marketplace Seller): Little Big Wars LLC, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/19191524063) |
+| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Collectors Expedition, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/19191524063) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0G9VLXRGC?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
