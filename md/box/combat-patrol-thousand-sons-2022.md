@@ -2,7 +2,7 @@
 
 Thousand Sons · Warhammer 40,000 · Combat Patrol · 2022 · Discontinued
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/combat-patrol-thousand-sons-2022
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/combat-patrol-thousand-sons-2022
 
 ## Verdict: POOR VALUE
 

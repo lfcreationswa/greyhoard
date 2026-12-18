@@ -2,7 +2,7 @@
 
 Khorne in the Mortal Realms mixes mortal Bloodbound infantry with daemonic hounds and Bloodthirsters. Ten boxes are catalogued across Age of Sigmar and Warhammer Underworlds, including two Spearheads, an Army Box and four warbands. Melee delivery decides games, so boxes that add speed or summoning support outvalue raw model count. Warband boxes are the budget entry, judged on their own format's terms.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blades-of-khorne
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blades-of-khorne
 
 10 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 4 with a tracked best price.
 

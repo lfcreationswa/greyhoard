@@ -2,7 +2,7 @@
 
 Wood Elf Realms · Warhammer: The Old World · Battle March Army · 2026 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/wood-elf-realms-battle-march-army
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/wood-elf-realms-battle-march-army
 
 ## Verdict: GREAT VALUE
 

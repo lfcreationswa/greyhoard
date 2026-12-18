@@ -2,7 +2,7 @@
 
 The Thunder Valley Greenskins Black Orc team, all six Black Orcs with Goblin Bruiser Linemen; the Trained Troll is a separate purchase. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/thunder-valley-greenskins
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/thunder-valley-greenskins
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Palanite Enforcers · Necromunda · Gang Box · 2020 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-palanite-subjugator-patrol
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-palanite-subjugator-patrol
 
 ## Verdict: GOOD VALUE
 

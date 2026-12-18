@@ -2,7 +2,7 @@
 
 Ossiarch Bonereapers · Warhammer Age of Sigmar · Regiment of Renown · 2026 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/heralds-of-the-bone-tithe
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/heralds-of-the-bone-tithe
 
 ## Verdict: GREAT VALUE
 

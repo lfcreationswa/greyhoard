@@ -2,7 +2,7 @@
 
 Tomb Kings of Khemri · Warhammer: The Old World · Battle March Army · 2026 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/tomb-kings-of-khemri-battle-march-army
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/tomb-kings-of-khemri-battle-march-army
 
 ## Verdict: GREAT VALUE
 
@@ -50,7 +50,7 @@ GREAT VALUE: 3.72 points per dollar at $161.50, 15% under MSRP, and 38.6% under 
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | - | No genuine exact listing at ZIP 98446, checked Dec 10, 2026, separate Tomb Kings kits/books and the 2024 core box only |
-| Cardhaus Games | $161.50 | In stock, product page checked Dec 17, 2026 [Listing](https://www.cardhaus.com/warhammer-the-old-world-tomb-kings-of-khemri-battle-march-army-2026/) |
+| Cardhaus Games | $161.50 | In stock, product page checked Dec 18, 2026 [Listing](https://www.cardhaus.com/warhammer-the-old-world-tomb-kings-of-khemri-battle-march-army-2026/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HRXSJYKG?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

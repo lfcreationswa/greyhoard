@@ -2,7 +2,7 @@
 
 The Emperor's own bodyguard: a handful of golden demigods, each worth a squad of lesser warriors. Custodes armies are tiny, elite and brutally hard to shift, every model is a hero, and every loss hurts. Judge their boxes on points density, never cost per model.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/adeptus-custodes
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/adeptus-custodes
 
 8 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 

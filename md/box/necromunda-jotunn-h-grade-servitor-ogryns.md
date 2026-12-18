@@ -2,7 +2,7 @@
 
 Underhive Brutes · Necromunda · Reinforcement Box · 2020 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-jotunn-h-grade-servitor-ogryns
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-jotunn-h-grade-servitor-ogryns
 
 ## Verdict: GOOD VALUE
 

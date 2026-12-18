@@ -2,7 +2,7 @@
 
 Ironhead Squat Prospectors · Necromunda · Vehicle Box · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ironhead-squat-svenotar-scout-trikes
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ironhead-squat-svenotar-scout-trikes
 
 ## Verdict: GOOD VALUE
 

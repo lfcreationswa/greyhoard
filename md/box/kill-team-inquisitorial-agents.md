@@ -2,7 +2,7 @@
 
 Imperial Agents · Kill Team · Kill Team · 2024 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-inquisitorial-agents
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-inquisitorial-agents
 
 ## Verdict: GOOD VALUE
 

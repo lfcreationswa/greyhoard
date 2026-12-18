@@ -2,7 +2,7 @@
 
 Blades of Khorne · Warhammer Age of Sigmar · Army Box · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/goreblade-warband-2025
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/goreblade-warband-2025
 
 ## Verdict: FAIR VALUE
 

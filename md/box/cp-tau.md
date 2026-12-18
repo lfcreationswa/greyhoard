@@ -2,7 +2,7 @@
 
 T'au Empire · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-tau
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-tau
 
 ## Verdict: POOR VALUE
 
@@ -47,7 +47,7 @@ POOR VALUE: only 2.21 points per dollar at $144.55, 18.3% under MSRP, and 25.8% 
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program. Temporarily out of stock at Games Workshop, checked Dec 12, 2026. [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-tau-empire-2024) |
 | Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not a live in-stock price. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-tau-empire-gw-73-561.html) |
 | Noble Knight Games | - | Used copies only right now, not used as a price |
-| Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-tau-empire-new-) |
+| Element Games (UK) | £92.65 | In stock (10+ In Stock at check), UK price in GBP (RRP £109.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-tau-empire-new-) |
 | Walmart | $144.55 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/5538190028) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D2J2XJG8?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

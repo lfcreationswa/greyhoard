@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Underworlds · Warband Bundle · 2024 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-heroes-and-hunters
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-heroes-and-hunters
 
 ## Verdict: GOOD VALUE
 
@@ -63,7 +63,7 @@ GOOD VALUE: $89.25 is 15% under MSRP ($105.00). Solid math without needing every
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (15 results inspected, only wrong-SKU items; not proven unlisted) |
-| Frontline Gaming | $89.25 | In stock, product page checked Dec 16, 2026 [Listing](https://store.frontlinegaming.org/products/warhammer-underworlds-underworlds-heroes-and-hunters) |
+| Frontline Gaming | $89.25 | In stock, product page checked Dec 18, 2026 [Listing](https://store.frontlinegaming.org/products/warhammer-underworlds-underworlds-heroes-and-hunters) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DNFNVSGG?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -2,7 +2,7 @@
 
 House Orlock · Necromunda · Gang Box · 2018 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-gang
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-gang
 
 ## Verdict: GOOD VALUE
 

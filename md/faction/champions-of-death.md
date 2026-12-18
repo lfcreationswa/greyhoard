@@ -2,7 +2,7 @@
 
 The Champions of Death Shambling Undead team, Mummies, Wights, Ghouls, Zombies and Skeletons across fourteen models. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/champions-of-death
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/champions-of-death
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Askurgan Trueblades · Warcry · Boxed Game · 2023 · Discontinued
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-bloodhunt
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-bloodhunt
 
 ## Verdict: GREAT VALUE
 

@@ -2,7 +2,7 @@
 
 Siege is a sacrament. Perturabo's sons grind fortresses down behind Terminator plate, Havoc fire and daemon engines. One box is catalogued, a Combat Patrol, and it currently carries no tracked price, so no verdict is published rather than guessed. Single-box factions deserve the closest reading of contents and cohesion. Generic Chaos Space Marine boxes are the natural comparison point for value.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/iron-warriors
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/iron-warriors
 
 1 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

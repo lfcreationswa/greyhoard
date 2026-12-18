@@ -2,7 +2,7 @@
 
 Astra Militarum · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-astra-v
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-astra-v
 
 ## Verdict: POOR VALUE
 
@@ -45,7 +45,7 @@ POOR VALUE: only 1.97 points per dollar at $144.95, 18.1% under MSRP, and 27.0% 
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-astra-militarum-2025) |
 | Miniature Market | $150.99 | In stock, product page checked Dec 14, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-astra-militarum-gw-73-473.html) |
 | Noble Knight Games | - | Not listed right now |
-| Element Games (UK) | £92.65 | In stock (10+ at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-astra-militarum) |
+| Element Games (UK) | £92.65 | In stock (10+ In Stock at check), UK price in GBP (RRP £109.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-astra-militarum) |
 | Walmart | $144.95 | In stock (Walmart Marketplace Seller): theCARDbank Collectibles, Walmart Marketplace listing checked Dec 15, 2026 [Listing](https://www.walmart.com/ip/15206520391) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DVT8JDQ6?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

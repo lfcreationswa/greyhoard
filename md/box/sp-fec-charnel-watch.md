@@ -2,7 +2,7 @@
 
 Flesh-eater Courts · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-fec-charnel-watch
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-fec-charnel-watch
 
 ## Verdict: GOOD VALUE
 

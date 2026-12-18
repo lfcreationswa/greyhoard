@@ -2,7 +2,7 @@
 
 Underworld Creepers (Underworld Denizens) · Blood Bowl · Team Box · 2023 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-underworld-denizens-team-underworld-creepers
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-underworld-denizens-team-underworld-creepers
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 Sons of Behemat · Warhammer Age of Sigmar · Value bundle · 2026 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/stomper-tribe
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/stomper-tribe
 
 ## Verdict: GOOD VALUE
 
@@ -41,8 +41,8 @@ GOOD VALUE: 3.32 points per dollar at $238.00, 15% under MSRP, and 48.1% under b
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $280.00 | Launch/last-verified MSRP, While-stocks-last Army of Renown value bundle (2026). No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/sons-of-behemat-stomper-tribe-2026) |
-| Miniature Market | $238.00 | In stock on the Miniature Market in-stock category page checked Dec 11, 2026, exact product page not opened [Listing](https://www.miniaturemarket.com/miniatures-games/games-workshop.html?filter-inStock=1&limit=100&order=price-desc) |
-| Noble Knight Games | $252.95 | In stock, product page checked Dec 16, 2026 [Listing](https://au.nobleknight.com/P/2148523057/Stomper-Tribe) |
+| Miniature Market | $238.00 | In stock, product page checked Dec 18, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Sons-of-Behemat-Stomper-Tribe/GW-93-13-2026) |
+| Noble Knight Games | $252.95 | In stock, product page checked Dec 18, 2026 [Listing](https://au.nobleknight.com/P/2148523057/Stomper-Tribe) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | $238.00 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 15, 2026. Walmart Marketplace listing rechecked Dec 15, 2026: genuine exact listing 'Sons of Behemat - Stomper Tribe (2026)', marketplace seller Zentra, LLC, $238.00, in stock, lowest verified, set as best [Listing](https://www.walmart.com/ip/21116918218) |
 

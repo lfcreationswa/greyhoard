@@ -2,7 +2,7 @@
 
 Soulblight Gravelords · Warhammer Underworlds · Warband Bundle · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-morbid-minions
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-morbid-minions
 
 ## Verdict: GOOD VALUE
 
@@ -68,8 +68,8 @@ GOOD VALUE: $89.25 is 15% under MSRP ($105.00). Solid math without needing every
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (15 results inspected, only wrong-SKU items; not proven unlisted) |
-| On Board Gaming | $89.25 | In stock, product page checked Dec 13, 2026 [Listing](https://on-boardgaming.com/collections/underworlds/products/warhammer-underworlds-morbid-minions) |
-| Hard Knox Games | $101.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.hardknoxgames.com/warhammer-underworlds-morbid-minions.html) |
+| On Board Gaming | $89.25 | In stock, product page checked Dec 18, 2026 [Listing](https://on-boardgaming.com/collections/underworlds/products/warhammer-underworlds-morbid-minions) |
+| Hard Knox Games | $101.99 | In stock, product page checked Dec 18, 2026 [Listing](https://www.hardknoxgames.com/warhammer-underworlds-morbid-minions.html) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FT4SXSN6?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

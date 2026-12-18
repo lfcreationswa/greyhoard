@@ -2,7 +2,7 @@
 
 The Daughters of the Emperor field faith-driven infantry in power armour, backed by flamers, melta weapons and penitent engines. Fifteen boxes are catalogued across Warhammer 40,000 and Kill Team, including four Battleforces and six Kill Team boxes. Infantry-heavy contents make cost per model a fair test alongside points. Character duplicates are the usual waste in this range, so check the hero count.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sororitas
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sororitas
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 

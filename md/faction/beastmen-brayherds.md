@@ -2,7 +2,7 @@
 
 The Brayherds of the World That Was, Gor and Ungor herds, Bestigors, Warhounds and Cygor monsters. Battalion and Battle March boxes are judged on true army points, cost per model and separate-kit saving.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/beastmen-brayherds
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/beastmen-brayherds
 
 2 decoded boxes across Warhammer: The Old World. 1 with a tracked best price.
 

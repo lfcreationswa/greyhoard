@@ -2,7 +2,7 @@
 
 Reikland Reavers (Human) · Blood Bowl · Team Box · 2017 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-human-team-reikland-reavers
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-human-team-reikland-reavers
 
 ## Verdict: GOOD VALUE
 

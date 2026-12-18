@@ -2,7 +2,7 @@
 
 Slaves to Darkness · Warhammer Underworlds · Warband Bundle · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-reavers-of-ruin
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-reavers-of-ruin
 
 ## Verdict: GOOD VALUE
 

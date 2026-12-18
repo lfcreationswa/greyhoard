@@ -2,7 +2,7 @@
 
 Elfheim Eagles (Elven Union) · Blood Bowl · Team Box · 2017 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-elven-union-team-elfheim-eagles
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-elven-union-team-elfheim-eagles
 
 ## Verdict: FAIR VALUE
 

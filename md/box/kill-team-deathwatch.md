@@ -2,7 +2,7 @@
 
 Deathwatch · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-deathwatch
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-deathwatch
 
 ## Verdict: FAIR VALUE
 

@@ -2,7 +2,7 @@
 
 House Escher · Necromunda · Gang Box · 2026 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-underhive-crew
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-underhive-crew
 
 ## Verdict: FAIR VALUE
 

@@ -2,7 +2,7 @@
 
 The Chaos Legionnaires, Be'lakor's Dark Creed legionaries, a Warcry warband that doubles as a Slaves to Darkness unit in Age of Sigmar. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos-legionnaires
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos-legionnaires
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

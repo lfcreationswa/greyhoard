@@ -2,7 +2,7 @@
 
 Drukhari · Kill Team · Kill Team · 2023 · Discontinued
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-hand-of-the-archon
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-hand-of-the-archon
 
 ## Verdict: FAIR VALUE
 

@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Formation · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-saturnine-heavy-assault-cadre
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-saturnine-heavy-assault-cadre
 
 ## Verdict: GREAT VALUE
 

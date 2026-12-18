@@ -2,7 +2,7 @@
 
 The Tech-Priests of Mars field a toolbox army of Skitarii infantry, Kataphron servitors, walkers and dual-build kits that can be assembled two ways. Fifteen boxes are catalogued across Warhammer 40,000 and Kill Team, one of the deeper back catalogues on the site. Points efficiency has historically been this faction's weak spot, so read points per dollar before cost per model. Flexible kits only pay off if you build the variant your list needs.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/admech
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/admech
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 

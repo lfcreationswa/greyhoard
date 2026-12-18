@@ -2,7 +2,7 @@
 
 Night Lords · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-murderwing
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-murderwing
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 Necrons · Warhammer 40,000 · Army Box · 2021 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necrons-royal-court
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necrons-royal-court
 
 ## Verdict: POOR VALUE
 
@@ -43,9 +43,9 @@ POOR VALUE: only 2.39 points per dollar at $121.50, 10% under MSRP, the discount
 |---|---|---|
 | Games Workshop | $135.00 | MSRP baseline, in stock at GW when checked Dec 10, 2026; no affiliate program [Listing](https://www.warhammer.com/en-GB/shop/Necrons-Royal-Court-2021) |
 | Miniature Market | - | Not available right now |
-| Noble Knight Games | $110.00 | Out of stock, last stocked Jun 1, 2026; product page checked Dec 13, 2026; last-seen price, not a live price [Listing](https://www.nobleknight.com/P/2147895552/) |
+| Noble Knight Games | $110.00 | Out of stock, last stocked Jun 1, 2026; product page checked Dec 18, 2026; last-seen price, not a live price [Listing](https://www.nobleknight.com/P/2147895552/) |
 | Element Games (UK) | £82.50 | No discount (webstore exclusive), UK price in GBP, checked Dec 10, 2026. Not used in USD value math. |
-| Rogue Traders Gaming | $121.50 | In stock, product page checked Dec 17, 2026. This is the best price used for the value math. [Listing](https://www.theroguetradersgaming.com/product-page/necrons-royal-court) |
+| Rogue Traders Gaming | $121.50 | In stock, product page checked Dec 18, 2026. This is the best price used for the value math. [Listing](https://www.theroguetradersgaming.com/product-page/necrons-royal-court) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0916DWXX5?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

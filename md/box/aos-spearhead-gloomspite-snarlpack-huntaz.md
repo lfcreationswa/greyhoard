@@ -2,7 +2,7 @@
 
 Gloomspite Gitz · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-gloomspite-snarlpack-huntaz
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-gloomspite-snarlpack-huntaz
 
 ## Verdict: GREAT VALUE
 

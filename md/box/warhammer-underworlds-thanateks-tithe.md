@@ -2,7 +2,7 @@
 
 Ossiarch Bonereapers · Warhammer Underworlds · Warband Box · 2026 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-thanateks-tithe
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-thanateks-tithe
 
 ## Verdict: GOOD VALUE
 

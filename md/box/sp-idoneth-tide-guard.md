@@ -2,7 +2,7 @@
 
 Idoneth Deepkin · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-idoneth-tide-guard
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-idoneth-tide-guard
 
 ## Verdict: GREAT VALUE
 

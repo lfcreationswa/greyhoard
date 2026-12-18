@@ -2,7 +2,7 @@
 
 The Grimmdron's duardin, now mustered under the Khazalite Holds banner, the Magmic Fyrd box is Khazalite Holds branded and built around a Runefather on a fire-breathing Magmadroth. Spearhead has no points, so it is judged on cost per model and discount.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fyreslayers
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fyreslayers
 
 5 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 

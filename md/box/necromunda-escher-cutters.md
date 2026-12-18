@@ -2,7 +2,7 @@
 
 House Escher · Necromunda · Vehicle Box · 2022 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-cutters
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-cutters
 
 ## Verdict: FAIR VALUE
 

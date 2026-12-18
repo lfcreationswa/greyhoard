@@ -2,7 +2,7 @@
 
 The White City of Gondor in the Middle-earth Strategy Battle Game, Warriors and Knights of Minas Tirith under Gandalf the White and the captains of Ithilien. Middle-earth points are true army points in their own system, never mixed into other games' rankings.
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/minas-tirith
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/minas-tirith
 
 2 decoded boxes across Middle-earth Strategy Battle Game. 0 with a tracked best price.
 

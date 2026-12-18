@@ -2,7 +2,7 @@
 
 Thousand Sons · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-thousand-sons
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-thousand-sons
 
 ## Verdict: GOOD VALUE
 

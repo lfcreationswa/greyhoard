@@ -2,7 +2,7 @@
 
 House Escher · Necromunda · Reinforcement Box · 2020 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-death-maidens-wyld-runners
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-death-maidens-wyld-runners
 
 ## Verdict: GOOD VALUE
 

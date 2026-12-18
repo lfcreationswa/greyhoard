@@ -2,7 +2,7 @@
 
 Doom Lords (Chaos Chosen) · Blood Bowl · Team Box · 2018 · Current
 
-Data as of December 17, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-chaos-chosen-team-doom-lords
+Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-chaos-chosen-team-doom-lords
 
 ## Verdict: GOOD VALUE
 
