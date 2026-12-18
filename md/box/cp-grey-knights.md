@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GREAT VALUE: 4.62 points per dollar at $144.95, 18.1% under MSRP, and 4.7% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
+Combat Patrol: Grey Knights is 670 points from 17 models, rated GREAT VALUE at $144.95, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 17 |

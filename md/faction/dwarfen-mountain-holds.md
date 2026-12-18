@@ -4,6 +4,10 @@ The stubborn clans of the World's Edge Mountains, Dwarf Warriors, Quarrellers an
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dwarfen-mountain-holds
 
+## What is the best Dwarfen Mountain Holds box to start with?
+
+The best-value Dwarfen Mountain Holds box GreyHoard tracks right now is Battalion: Dwarfen Mountain Holds, rated GOOD VALUE at $170.00, checked Dec 15, 2026. It contains 66 models and 664 points.
+
 1 decoded boxes across Warhammer: The Old World. 1 with a tracked best price.
 
 ## Boxes

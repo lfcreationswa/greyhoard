@@ -4,6 +4,10 @@ The priesthood of Mars at epic Legions Imperialis scale, Tech-Thralls, Thallax a
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mechanicum
 
+## What is the best Mechanicum (Legions Imperialis) box to start with?
+
+The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry, rated GREAT VALUE at $36.00, checked Dec 15, 2026. It contains 32 models and 422 points.
+
 4 decoded boxes across Legions Imperialis. 4 with a tracked best price.
 
 ## Boxes

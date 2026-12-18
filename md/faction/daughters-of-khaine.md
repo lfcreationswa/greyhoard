@@ -4,6 +4,10 @@ Morathi's murder cults are a fast, fragile, melee-first army of witch aelves, sn
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/daughters-of-khaine
 
+## What is the best Daughters of Khaine box to start with?
+
+The best-value Daughters of Khaine box GreyHoard tracks right now is The Crimson Lash, rated GOOD VALUE at $65.49, checked Dec 15, 2026. It contains 11 models. The cheapest current Daughters of Khaine box is Warhammer Underworlds: Knives of the Crone at $41.99, checked Dec 13, 2026.
+
 15 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 5 with a tracked best price.
 
 ## Boxes

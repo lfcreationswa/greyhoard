@@ -4,6 +4,10 @@ Giant hungry ogors and their gnoblar hangers-on, trawling battlefields for scrap
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ogor-mawtribes
 
+## What is the best Ogor Mawtribes box to start with?
+
+The best-value Ogor Mawtribes box GreyHoard tracks right now is Spearhead: Ogor Mawtribes — Scrapglutt, rated GOOD VALUE at $127.51, checked Dec 15, 2026. It contains 31 models.
+
 8 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 1 with a tracked best price.
 
 ## Boxes

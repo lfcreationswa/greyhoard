@@ -4,6 +4,10 @@ The Crud Creek Nosepickers Snotling team, Linemen, Fungus Flingas, Fun-Hoppas, S
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/crud-creek-nosepickers
 
+## What is the best Crud Creek Nosepickers (Snotling) box to start with?
+
+The best-value Crud Creek Nosepickers (Snotling) box GreyHoard tracks right now is Snotling Team — Crud Creek Nosepickers, rated FAIR VALUE at $49.99, checked Dec 15, 2026. It contains 20 models and 530,000 points.
+
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes

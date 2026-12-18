@@ -4,6 +4,10 @@ The Underhive Hangers-on of Necromunda, Ammo-jacks, Sloppers, Rogue Docs and oth
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underhive-hangers-on
 
+## What is the best Underhive Hangers-on box to start with?
+
+The best-value Underhive Hangers-on box GreyHoard tracks right now is Necromunda: Underhive Hangers-on, rated GOOD VALUE at $38.25, checked Dec 15, 2026. It contains 6 models.
+
 1 decoded boxes across Necromunda. 1 with a tracked best price.
 
 ## Boxes

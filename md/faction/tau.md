@@ -4,6 +4,10 @@ For the Greater Good: a shooting army of Fire Warriors, battlesuits and auxiliar
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tau
 
+## What is the best T'au Empire box to start with?
+
+The best-value T'au Empire box GreyHoard tracks right now is Kill Team: Vespid Stingwings, rated GOOD VALUE at $58.66, checked Dec 15, 2026. It contains 11 models. The cheapest current T'au Empire box is Kill Team: Farstalker Kinband at $58.65, checked Dec 16, 2026.
+
 18 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 
 ## Boxes

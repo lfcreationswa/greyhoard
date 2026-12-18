@@ -4,6 +4,10 @@ The Ash Waste Nomads, mounted raiders of Necromunda's ash wastes, riding Dustbac
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ash-waste-nomads
 
+## What is the best Ash Waste Nomads box to start with?
+
+The best-value Ash Waste Nomads box GreyHoard tracks right now is Necromunda: Sha'dar Hunters & Arthromite Spinewyrms, rated GOOD VALUE at $45.95, checked Dec 17, 2026. It contains 10 models.
+
 5 decoded boxes across Necromunda. 4 with a tracked best price.
 
 ## Boxes

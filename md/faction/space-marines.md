@@ -4,6 +4,10 @@ The Imperium's poster army has the deepest catalogue here: forty boxes across Wa
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
 
+## What is the best Space Marines box to start with?
+
+The best-value Space Marines box GreyHoard tracks right now is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 15, 2026. It contains 61 models and 1,475 points. The cheapest current Space Marines box is Warhammer 40,000: Introductory Set (11th Edition) at $69.95, checked Dec 15, 2026.
+
 40 decoded boxes across Warhammer 40,000, Aeronautica Imperialis, Kill Team. 9 with a tracked best price.
 
 ## Boxes

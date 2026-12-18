@@ -76,7 +76,7 @@ function ghSchemaFor(page,arg){
  else if(page==="faction"&&arg){var f=FACTIONS.filter(function(x){return x.id===arg})[0];
   if(f){var flist=BOXES.filter(function(x){return factionMatch(x,f)});
    var fcrumbs=[["Home","/"],["Factions","/factions"]];GAMES.map(function(g){return [g,flist.filter(function(b){return b.faction===f.id&&b.game===g.id}).length]}).filter(function(x){return x[1]>0}).sort(function(a,b){return b[1]-a[1]}).slice(0,1).forEach(function(x){fcrumbs.push([x[0].name,"/game/"+x[0].id])});fcrumbs.push([ghFacName(f),"/faction/"+f.id]);
-   collection(ghFacName(f)+" Boxes",f.intro,"/faction/"+f.id,ghBoxList(flist,f.name+" boxes decoded by GreyHoard"),fcrumbs)}}
+   collection(ghFacName(f)+" Boxes",f.intro,"/faction/"+f.id,ghBoxList(flist,f.name+" boxes decoded by GreyHoard"),fcrumbs);var fpair=ghFactionStartPair(f);var ffaq=fpair?ghFAQNode("https://greyhoard.com/faction/"+f.id,[fpair]):null;if(ffaq)graph.push(ffaq)}}
  else if(page==="game"&&arg){var g=GAMES.filter(function(x){return x.id===arg})[0];
   if(g){var glist=BOXES.filter(function(x){return x.game===g.id});
    if(g.id==="warhammer-fantasy"){var owlist=BOXES.filter(function(b){return b.game==="old-world"});collection("Warhammer Fantasy","Warhammer Fantasy novels catalogued on GreyHoard, plus Warhammer: The Old World boxes decoded with contents, points and honest value verdicts.","/game/"+g.id,ghBoxList(owlist,"Warhammer: The Old World boxes decoded by GreyHoard"),[["Home","/"],["Browse Boxes","/browse"],["Warhammer Fantasy","/game/warhammer-fantasy"]])}

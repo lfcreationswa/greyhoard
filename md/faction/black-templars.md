@@ -4,6 +4,10 @@ The eternal crusade fields close-combat Marines in tabards: Sword Brethren, Crus
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/black-templars
 
+## What is the best Black Templars box to start with?
+
+The best-value Black Templars box GreyHoard tracks right now is Combat Patrol: Black Templars, rated GOOD VALUE at $144.51, checked Dec 15, 2026. It contains 19 models and 485 points.
+
 3 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 
 ## Boxes

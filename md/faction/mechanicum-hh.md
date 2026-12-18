@@ -4,6 +4,10 @@ The Heresy-era priesthood of Mars is a different range from the 41st Millennium'
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mechanicum-hh
 
+## What is the best Mechanicum (Horus Heresy) box to start with?
+
+The best-value Mechanicum box GreyHoard tracks right now is Combat Force: Mechanicum, rated GOOD VALUE at $150.45, checked Dec 15, 2026. It contains 9 models.
+
 4 decoded boxes across Warhammer: The Horus Heresy. 1 with a tracked best price.
 
 ## Boxes

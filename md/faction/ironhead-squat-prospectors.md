@@ -4,6 +4,10 @@ The Ironhead Squat Prospectors of Necromunda, Squat mining gangs working the und
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ironhead-squat-prospectors
 
+## What is the best Ironhead Squat Prospectors box to start with?
+
+The best-value Ironhead Squat Prospectors box GreyHoard tracks right now is Necromunda: Ironhead Squat Prospectors Exo-kyn, rated GOOD VALUE at $41.95, checked Dec 17, 2026. It contains 6 models.
+
 4 decoded boxes across Necromunda. 4 with a tracked best price.
 
 ## Boxes

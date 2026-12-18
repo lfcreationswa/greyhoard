@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GREAT VALUE: 3.46 points per dollar at $150.45, 15% under MSRP, and 34.0% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
+Combat Patrol: Death Guard is 520 points from 13 models, rated GREAT VALUE at $150.45, checked Dec 18, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 13 |

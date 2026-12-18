@@ -4,6 +4,10 @@ Nagash's undead legions, Deathrattle skeletons, Grave Guard and Black Knights un
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/soulblight-gravelords
 
+## What is the best Soulblight Gravelords box to start with?
+
+The best-value Soulblight Gravelords box GreyHoard tracks right now is Spearhead: Soulblight Gravelords — Deathrattle Tomb Host, rated GOOD VALUE at $132.60, checked Dec 15, 2026. It contains 36 models. The cheapest current Soulblight Gravelords box is Warhammer Underworlds: Morbid Minions at $89.25, checked Dec 18, 2026.
+
 14 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 
 ## Boxes

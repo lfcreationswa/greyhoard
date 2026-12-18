@@ -4,6 +4,10 @@ Plague cultists, Nurglings and a Beast of Nurgle spreading Grandfather's gifts. 
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/maggotkin-of-nurgle
 
+## What is the best Maggotkin of Nurgle box to start with?
+
+The best-value Maggotkin of Nurgle box GreyHoard tracks right now is Battleforce: Plaguesworn Host, rated GREAT VALUE at $216.99, checked Dec 15, 2026. It contains 42 models. The cheapest current Maggotkin of Nurgle box is Warhammer Underworlds: Grandfather's Gardeners at $39.95, checked Dec 17, 2026.
+
 7 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 
 ## Boxes

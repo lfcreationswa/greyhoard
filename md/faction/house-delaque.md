@@ -4,6 +4,10 @@ House Delaque of Necromunda, shadowy information-brokers and assassins. Necromun
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-delaque
 
+## What is the best House Delaque box to start with?
+
+The best-value House Delaque box GreyHoard tracks right now is Necromunda: Delaque Nacht-Ghul, Psy-Gheists & Piscean Spektor, rated GOOD VALUE at $45.99, checked Dec 16, 2026. It contains 7 models.
+
 3 decoded boxes across Necromunda. 3 with a tracked best price.
 
 ## Boxes

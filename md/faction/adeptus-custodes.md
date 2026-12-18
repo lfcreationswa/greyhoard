@@ -4,6 +4,10 @@ The Emperor's own bodyguard: a handful of golden demigods, each worth a squad of
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/adeptus-custodes
 
+## What is the best Adeptus Custodes box to start with?
+
+The best-value Adeptus Custodes box GreyHoard tracks right now is Combat Patrol: Adeptus Custodes, rated GREAT VALUE at $150.00, checked Dec 15, 2026. It contains 11 models and 1,100 points.
+
 8 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 
 ## Boxes

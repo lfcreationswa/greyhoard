@@ -4,6 +4,10 @@ The Dwarf Blood Bowl team is slow, armoured and stubborn: Blockers, Runners, Bli
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dwarf-giants
 
+## What is the best Dwarf Giants (Dwarf) box to start with?
+
+The best-value Dwarf Giants (Dwarf) box GreyHoard tracks right now is Dwarf Team — Dwarf Giants, rated FAIR VALUE at $49.99, checked Dec 15, 2026. It contains 12 models and 920,000 points.
+
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes

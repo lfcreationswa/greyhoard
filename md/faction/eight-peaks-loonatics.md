@@ -4,6 +4,10 @@ The Eight Peaks Loonatics Night Goblin team, Linemen and Squig Herders with Squi
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/eight-peaks-loonatics
 
+## What is the best Eight Peaks Loonatics (Night Goblin) box to start with?
+
+The best-value Eight Peaks Loonatics (Night Goblin) box GreyHoard tracks right now is Night Goblin Team — Eight Peaks Loonatics, rated GOOD VALUE at $51.00, checked Dec 15, 2026. It contains 14 models and 850,000 points.
+
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes

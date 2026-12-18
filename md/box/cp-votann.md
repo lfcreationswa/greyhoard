@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.81 points per dollar at $130.04, 26.5% under MSRP, and 30.8% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
+Combat Patrol: Leagues of Votann is 365 points from 19 models, rated FAIR VALUE at $130.04, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 19 |

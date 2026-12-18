@@ -4,6 +4,10 @@ The Dark City's raiders are fast, fragile and lethal, built around Kabalite infa
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/drukhari
 
+## What is the best Drukhari box to start with?
+
+The best-value Drukhari box GreyHoard tracks right now is Kill Team: Mandrakes, rated GOOD VALUE at $71.40, checked Dec 15, 2026. It contains 10 models.
+
 12 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 
 ## Boxes

@@ -4,6 +4,10 @@ The Underworld Creepers, Underworld Goblin Linemen mixed with Skaven Clanrats an
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underworld-creepers
 
+## What is the best Underworld Creepers (Underworld Denizens) box to start with?
+
+The best-value Underworld Creepers (Underworld Denizens) box GreyHoard tracks right now is Underworld Denizens Team — Underworld Creepers, rated GOOD VALUE at $47.95, checked Dec 15, 2026. It contains 12 models and 650,000 points.
+
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes

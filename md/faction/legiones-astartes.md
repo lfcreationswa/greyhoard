@@ -4,6 +4,10 @@ The Space Marine Legions of the Horus Heresy, at 28mm and at epic Legions Imperi
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/legiones-astartes
 
+## What is the best Legiones Astartes box to start with?
+
+The best-value Legiones Astartes box GreyHoard tracks right now is Legiones Astartes Combined Arms Battle Group, rated GREAT VALUE at $182.75, checked Dec 15, 2026. It contains 58 models and 1,743 points. The cheapest current Legiones Astartes box is Legiones Astartes Support at $35.00, checked Dec 15, 2026.
+
 19 decoded boxes across Legions Imperialis, Warhammer: The Horus Heresy. 13 with a tracked best price.
 
 ## Boxes

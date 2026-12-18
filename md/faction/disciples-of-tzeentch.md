@@ -4,6 +4,10 @@ Bird-headed Tzaangors on flying Discs, led by a Shaman of the Changer of Ways. F
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/disciples-of-tzeentch
 
+## What is the best Disciples of Tzeentch box to start with?
+
+The best-value Disciples of Tzeentch box GreyHoard tracks right now is Seekers of Silver, rated GREAT VALUE at $82.88, checked Dec 15, 2026. It contains 5 models.
+
 8 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 2 with a tracked best price.
 
 ## Boxes

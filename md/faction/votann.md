@@ -4,6 +4,10 @@ The Kin are a compact, durable shooting army built around Hearthkyn infantry, ex
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/votann
 
+## What is the best Leagues of Votann box to start with?
+
+The best-value Leagues of Votann box GreyHoard tracks right now is Kill Team: Hernkyn Yaegirs, rated GOOD VALUE at $59.95, checked Dec 16, 2026. It contains 10 models.
+
 11 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 
 ## Boxes

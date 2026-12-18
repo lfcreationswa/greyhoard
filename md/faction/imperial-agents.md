@@ -4,6 +4,10 @@ Inquisitors, assassins and the Adeptus Arbites form a coalition faction designed
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-agents
 
+## What is the best Imperial Agents box to start with?
+
+The best-value Imperial Agents box GreyHoard tracks right now is Kill Team: Inquisitorial Agents, rated GOOD VALUE at $49.95, checked Dec 15, 2026. It contains 7 models.
+
 13 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 
 ## Boxes

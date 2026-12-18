@@ -4,6 +4,10 @@ The classic Human Blood Bowl team: Linemen, Throwers, Catchers and Blitzers, bal
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/reikland-reavers
 
+## What is the best Reikland Reavers (Human) box to start with?
+
+The best-value Reikland Reavers (Human) box GreyHoard tracks right now is Human Team — Reikland Reavers, rated GOOD VALUE at $49.30, checked Dec 15, 2026. It contains 12 models and 760,000 points.
+
 2 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes

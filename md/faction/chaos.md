@@ -4,6 +4,10 @@ The traitor Legions in generic form offer the widest Chaos toolbox: Legionaries,
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos
 
+## What is the best Chaos Space Marines box to start with?
+
+The best-value Chaos Space Marines box GreyHoard tracks right now is Battleforce: Cult of Destruction, rated GREAT VALUE at $216.99, checked Dec 14, 2026. It contains 13 models and 925 points. The cheapest current Chaos Space Marines box is Combat Patrol: Chaos Space Marines at $150.45.
+
 18 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 
 ## Boxes

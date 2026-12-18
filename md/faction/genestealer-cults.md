@@ -4,6 +4,10 @@ The uprising is a fragile ambush army of hybrid infantry, mining equipment turne
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/genestealer-cults
 
+## What is the best Genestealer Cults box to start with?
+
+The best-value Genestealer Cults box GreyHoard tracks right now is Kill Team: Brood Brothers, rated GOOD VALUE at $61.20, checked Dec 15, 2026. It contains 10 models.
+
 8 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 
 ## Boxes

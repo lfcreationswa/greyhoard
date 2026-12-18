@@ -4,6 +4,10 @@ Sorcerers and Rubric Marines make this a compact, elite, psychic-heavy army wher
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/thousand-sons
 
+## What is the best Thousand Sons box to start with?
+
+The best-value Thousand Sons box GreyHoard tracks right now is Combat Patrol: Thousand Sons, rated GOOD VALUE at $144.95, checked Dec 15, 2026. It contains 15 models and 490 points.
+
 8 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 
 ## Boxes

@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.60 points per dollar at $144.50, 18.4% under MSRP, and 25.0% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
+Combat Patrol: Adepta Sororitas is 375 points from 27 models, rated FAIR VALUE at $144.50, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 27 |

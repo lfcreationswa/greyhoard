@@ -4,6 +4,10 @@ Khorne's Legion is the most direct army in the catalogue: Berzerkers, Jakhals an
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/world-eaters
 
+## What is the best World Eaters box to start with?
+
+The best-value World Eaters box GreyHoard tracks right now is Combat Patrol: World Eaters, rated GOOD VALUE at $150.99, checked Dec 14, 2026. It contains 22 models and 485 points. The cheapest current World Eaters box is Kill Team: Goremongers at $61.99, checked Dec 16, 2026.
+
 6 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 
 ## Boxes

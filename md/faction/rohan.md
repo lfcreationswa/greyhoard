@@ -4,6 +4,10 @@ The horse-lords of the Riddermark in the Middle-earth Strategy Battle Game, Warr
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/rohan
 
+## What is the best Rohan box to start with?
+
+The best-value Rohan box GreyHoard tracks right now is Rohan Battlehost (Théoden), rated GREAT VALUE at $85.00, checked Dec 15, 2026. It contains 32 models and 386 points.
+
 4 decoded boxes across Middle-earth Strategy Battle Game. 2 with a tracked best price.
 
 ## Boxes

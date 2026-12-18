@@ -4,6 +4,10 @@ House Cawdor of Necromunda, candle-and-incense redemptionist gangs of the underh
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-cawdor
 
+## What is the best House Cawdor box to start with?
+
+The best-value House Cawdor box GreyHoard tracks right now is Necromunda: Cawdor Redemptionists, rated GOOD VALUE at $45.99, checked Dec 16, 2026. It contains 6 models.
+
 4 decoded boxes across Necromunda. 4 with a tracked best price.
 
 ## Boxes

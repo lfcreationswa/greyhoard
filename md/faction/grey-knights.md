@@ -4,6 +4,10 @@ The Emperor's daemon-hunters are the most elite Marine faction in the catalogue:
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/grey-knights
 
+## What is the best Grey Knights box to start with?
+
+The best-value Grey Knights box GreyHoard tracks right now is Combat Patrol: Grey Knights, rated GREAT VALUE at $144.95, checked Dec 15, 2026. It contains 17 models and 670 points.
+
 5 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 
 ## Boxes

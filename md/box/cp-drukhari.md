@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 POOR VALUE: only 1.95 points per dollar at $145.95, 17.5% under MSRP, the discount flatters a thin box. Buy it for love of the models, not for value.
 
+Combat Patrol: Drukhari is 285 points from 13 models, rated POOR VALUE at $145.95, checked Dec 14, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 13 |

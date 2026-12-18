@@ -4,6 +4,10 @@ Slaanesh's Legion is the newest of the cult Legions in the catalogue, built arou
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/emperors-children
 
+## What is the best Emperor's Children box to start with?
+
+The best-value Emperor's Children box GreyHoard tracks right now is Combat Patrol: Emperor's Children, rated GOOD VALUE at $150.99, checked Dec 14, 2026. It contains 17 models and 455 points.
+
 4 decoded boxes across Warhammer 40,000. 2 with a tracked best price.
 
 ## Boxes

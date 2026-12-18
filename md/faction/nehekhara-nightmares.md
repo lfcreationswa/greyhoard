@@ -4,6 +4,10 @@ The Tomb Kings team of Blood Bowl's Third Season, Skeleton Linemen and four Tomb
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/nehekhara-nightmares
 
+## What is the best Nehekhara Nightmares (Tomb Kings) box to start with?
+
+The best-value Nehekhara Nightmares (Tomb Kings) box GreyHoard tracks right now is Tomb Kings Team — Nehekhara Nightmares, rated GOOD VALUE at $47.95, checked Dec 15, 2026. It contains 14 models and 1,000,000 points.
+
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes

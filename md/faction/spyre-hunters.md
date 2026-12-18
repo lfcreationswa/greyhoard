@@ -4,6 +4,10 @@ The Spyre Hunters of Necromunda, aristocratic hunting parties in powered warsuit
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/spyre-hunters
 
+## What is the best Spyre Hunters box to start with?
+
+The best-value Spyre Hunters box GreyHoard tracks right now is Necromunda: Malcadon, Yeld & Jakara Spyre Hunters, rated GOOD VALUE at $46.75, checked Dec 15, 2026. It contains 4 models.
+
 2 decoded boxes across Necromunda. 2 with a tracked best price.
 
 ## Boxes

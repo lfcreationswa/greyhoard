@@ -4,6 +4,10 @@ Deluded ghoul kings and their courts field fast, hard-hitting monsters and infan
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/flesh-eater-courts
 
+## What is the best Flesh-eater Courts box to start with?
+
+The best-value Flesh-eater Courts box GreyHoard tracks right now is Spearhead: Flesh-eater Courts — Charnel Watch, rated GOOD VALUE at $132.60, checked Dec 15, 2026. It contains 17 models.
+
 10 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 1 with a tracked best price.
 
 ## Boxes

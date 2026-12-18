@@ -4,6 +4,10 @@ Pirates of the void, the Corsairs are a small, fast raiding force built around S
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari-corsairs
 
+## What is the best Aeldari Corsairs box to start with?
+
+The best-value Aeldari Corsairs box GreyHoard tracks right now is Combat Patrol: Aeldari Corsairs, rated FAIR VALUE at $144.50. It contains 17 models and 375 points.
+
 4 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 
 ## Boxes

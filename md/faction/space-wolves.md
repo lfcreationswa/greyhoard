@@ -4,6 +4,10 @@ The Rout is a saga-flavoured Marine Chapter that mixes conventional Space Marine
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-wolves
 
+## What is the best Space Wolves box to start with?
+
+The best-value Space Wolves box GreyHoard tracks right now is Battleforce: Champions of Fenris, rated GREAT VALUE at $216.75, checked Dec 15, 2026. It contains 17 models and 840 points. The cheapest current Space Wolves box is Kill Team: Wolf Scouts at $61.20, checked Dec 15, 2026.
+
 12 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 
 ## Boxes

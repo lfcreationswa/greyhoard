@@ -4,6 +4,10 @@ House Goliath of Necromunda, vat-grown furnace gangs built for brute force. Necr
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-goliath
 
+## What is the best House Goliath box to start with?
+
+The best-value House Goliath box GreyHoard tracks right now is Necromunda: Goliath Stimmers & Forge-born, rated GOOD VALUE at $45.05, checked Dec 15, 2026. It contains 6 models.
+
 6 decoded boxes across Necromunda. 6 with a tracked best price.
 
 ## Boxes

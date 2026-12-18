@@ -4,6 +4,10 @@ Older sculpts mixed with superb new kits define the Aeldari range: fast, special
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari
 
+## What is the best Aeldari box to start with?
+
+The best-value Aeldari box GreyHoard tracks right now is Kill Team: Blades of Khaine, rated GOOD VALUE at $71.40, checked Dec 16, 2026. It contains 10 models.
+
 10 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 
 ## Boxes

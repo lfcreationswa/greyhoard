@@ -4,6 +4,10 @@ House Escher of Necromunda, chem-fuelled all-female gangs from the underhive. Ne
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-escher
 
+## What is the best House Escher box to start with?
+
+The best-value House Escher box GreyHoard tracks right now is Necromunda: Escher Death-maidens & Wyld Runners, rated GOOD VALUE at $45.05, checked Dec 15, 2026. It contains 10 models.
+
 9 decoded boxes across Necromunda. 7 with a tracked best price.
 
 ## Boxes

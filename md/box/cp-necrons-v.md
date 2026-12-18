@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.90 points per dollar at $144.95, 18.1% under MSRP, and 22.0% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
+Combat Patrol: Necrons is 420 points from 19 models, rated FAIR VALUE at $144.95, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 19 |

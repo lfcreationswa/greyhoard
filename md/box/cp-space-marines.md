@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.68 points per dollar at $170.00, at MSRP, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
+Combat Patrol: Space Marines — Strike Force Octavius is 455 points from 12 models, rated FAIR VALUE at $170.00, checked Dec 13, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 12 |

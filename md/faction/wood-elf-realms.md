@@ -4,6 +4,10 @@ The Asrai of Athel Loren, Glade Guard, Eternal Guard, Wild Riders and Sisters of
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/wood-elf-realms
 
+## What is the best Wood Elf Realms box to start with?
+
+The best-value Wood Elf Realms box GreyHoard tracks right now is Wood Elf Realms: Battle March Army, rated GREAT VALUE at $97.75, checked Dec 15, 2026. It contains 28 models and 600 points.
+
 2 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 
 ## Boxes

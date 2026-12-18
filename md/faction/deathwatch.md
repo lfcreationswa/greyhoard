@@ -4,6 +4,10 @@ The alien-hunters. Veterans seconded from a hundred Chapters, repainted black sa
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/deathwatch
 
+## What is the best Deathwatch box to start with?
+
+The best-value Deathwatch box GreyHoard tracks right now is Kill Team: Deathwatch, rated FAIR VALUE at $61.99, checked Dec 16, 2026. It contains 5 models.
+
 5 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 
 ## Boxes

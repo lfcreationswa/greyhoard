@@ -4,6 +4,10 @@ The Malstrain, Genestealer-corrupted horrors of Hive Secundus, an arbitrator/opp
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/malstrain
 
+## What is the best Malstrain box to start with?
+
+The best-value Malstrain box GreyHoard tracks right now is Necromunda: Malstrain Genestealer Abomination Gang, rated FAIR VALUE at $46.95, checked Dec 15, 2026. It contains 10 models.
+
 1 decoded boxes across Necromunda. 1 with a tracked best price.
 
 ## Boxes

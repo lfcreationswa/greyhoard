@@ -4,6 +4,10 @@ The undying legions of Nehekhara, skeleton blocks, chariots and a Necrolith Bone
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tomb-kings-of-khemri
 
+## What is the best Tomb Kings of Khemri box to start with?
+
+The best-value Tomb Kings of Khemri box GreyHoard tracks right now is Tomb Kings of Khemri: Battle March Army, rated GREAT VALUE at $161.50, checked Dec 18, 2026. It contains 46 models and 600 points.
+
 3 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 
 ## Boxes

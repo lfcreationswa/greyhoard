@@ -4,6 +4,10 @@ The Sylvaneth are Alarielle's tree-spirits of Ghyran: Dryads and Revenants benea
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sylvaneth
 
+## What is the best Sylvaneth box to start with?
+
+The best-value Sylvaneth box GreyHoard tracks right now is Spearhead: Sylvaneth — Spitewing Flight, rated GREAT VALUE at $128.95, checked Dec 17, 2026. It contains 12 models. The cheapest current Sylvaneth box is The Twisted Branch at $65.95, checked Dec 17, 2026.
+
 12 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 5 with a tracked best price.
 
 ## Boxes

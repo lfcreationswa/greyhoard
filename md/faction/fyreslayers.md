@@ -4,6 +4,10 @@ The Grimmdron's duardin, now mustered under the Khazalite Holds banner, the Magm
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fyreslayers
 
+## What is the best Fyreslayers box to start with?
+
+The best-value Fyreslayers box GreyHoard tracks right now is Fjori's Vengeance, rated GREAT VALUE at $89.25, checked Dec 16, 2026. It contains 7 models.
+
 5 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 
 ## Boxes

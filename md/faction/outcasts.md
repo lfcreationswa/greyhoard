@@ -4,6 +4,10 @@ The Outcasts of Necromunda, Hive Scum rabble and underhive rejects outside the H
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/outcasts
 
+## What is the best Outcasts box to start with?
+
+The best-value Outcasts box GreyHoard tracks right now is Necromunda: Hive Scum, rated GOOD VALUE at $18.70, checked Dec 15, 2026. It contains 4 models.
+
 2 decoded boxes across Necromunda. 1 with a tracked best price.
 
 ## Boxes

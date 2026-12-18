@@ -4,6 +4,10 @@ The First Legion fights as a disciplined combined force, with Terminator-heavy D
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dark-angels
 
+## What is the best Dark Angels box to start with?
+
+The best-value Dark Angels box GreyHoard tracks right now is Combat Patrol: Dark Angels, rated GOOD VALUE at $144.50, checked Dec 15, 2026. It contains 19 models and 450 points.
+
 4 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 
 ## Boxes

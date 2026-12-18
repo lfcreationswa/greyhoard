@@ -4,6 +4,10 @@ Chaos undivided in mortal form: armoured Chaos Warriors and Knights alongside tr
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/slaves-to-darkness
 
+## What is the best Slaves to Darkness box to start with?
+
+The best-value Slaves to Darkness box GreyHoard tracks right now is Battleforce: Legion of Damnation, rated GREAT VALUE at $216.75, checked Dec 16, 2026. It contains 24 models. The cheapest current Slaves to Darkness box is Warhammer Underworlds: Despoilers and Daemons at $89.25, checked Dec 15, 2026.
+
 17 decoded boxes across Warcry, Warhammer Age of Sigmar, Warhammer Underworlds. 6 with a tracked best price.
 
 ## Boxes

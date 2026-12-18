@@ -4,6 +4,10 @@ The Glimdwarrow Groundhogs Gnome team, Linemen, Woodland Foxes, Illusionists and
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/glimdwarrow-groundhogs
 
+## What is the best Glimdwarrow Groundhogs (Gnome) box to start with?
+
+The best-value Glimdwarrow Groundhogs (Gnome) box GreyHoard tracks right now is Gnome Team — Glimdwarrow Groundhogs, rated GOOD VALUE at $49.30, checked Dec 15, 2026. It contains 14 models and 630,000 points.
+
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes

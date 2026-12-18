@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.72 points per dollar at $150.99, 14.7% under MSRP, and 18.5% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
+Combat Patrol: Tyranid Assault Brood is 410 points from 18 models, rated FAIR VALUE at $150.99, checked Dec 14, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 18 |

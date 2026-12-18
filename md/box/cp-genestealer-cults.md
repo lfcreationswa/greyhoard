@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.74 points per dollar at $136.89, 22.7% under MSRP, and 38.5% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
+Combat Patrol: Genestealer Cults is 375 points from 17 models, rated FAIR VALUE at $136.89, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 17 |

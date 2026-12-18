@@ -4,6 +4,10 @@ The Daughters of the Emperor field faith-driven infantry in power armour, backed
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sororitas
 
+## What is the best Adepta Sororitas box to start with?
+
+The best-value Adepta Sororitas box GreyHoard tracks right now is Kill Team: Sanctifiers, rated GOOD VALUE at $58.65, checked Dec 15, 2026. It contains 11 models.
+
 15 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 
 ## Boxes

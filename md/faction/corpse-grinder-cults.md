@@ -4,6 +4,10 @@ The Corpse Grinder Cults of Necromunda, Khorne-worshipping cannibal cultists fro
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/corpse-grinder-cults
 
+## What is the best Corpse Grinder Cults box to start with?
+
+The best-value Corpse Grinder Cults box GreyHoard tracks right now is Necromunda: Corpse Grinder Cult Gang, rated GOOD VALUE at $45.05, checked Dec 15, 2026. It contains 10 models.
+
 2 decoded boxes across Necromunda. 1 with a tracked best price.
 
 ## Boxes

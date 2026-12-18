@@ -4,6 +4,10 @@ The Bretonnian team of Blood Bowl's Third Season, Grail Knight Blitzers, Knight 
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/brionne-barons
 
+## What is the best Brionne Barons (Bretonnian) box to start with?
+
+The best-value Brionne Barons (Bretonnian) box GreyHoard tracks right now is Bretonnian Team — Brionne Barons, rated GOOD VALUE at $49.29, checked Dec 15, 2026. It contains 12 models and 840,000 points.
+
 2 decoded boxes across Blood Bowl. 2 with a tracked best price.
 
 ## Boxes

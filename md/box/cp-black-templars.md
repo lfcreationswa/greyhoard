@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GOOD VALUE: 3.36 points per dollar at $144.51, 18.4% under MSRP, and 24.6% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
+Combat Patrol: Black Templars is 485 points from 19 models, rated GOOD VALUE at $144.51, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 19 |

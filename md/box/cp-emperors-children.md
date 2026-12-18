@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GOOD VALUE: 3.01 points per dollar at $150.99, 14.7% under MSRP, and 14.7% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
+Combat Patrol: Emperor's Children is 455 points from 17 models, rated GOOD VALUE at $150.99, checked Dec 14, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 17 |

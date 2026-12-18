@@ -4,6 +4,10 @@ The Athelorn Avengers Wood Elf team, both Wardancers and both Throwers behind Li
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/athelorn-avengers
 
+## What is the best Athelorn Avengers (Wood Elf) box to start with?
+
+The best-value Athelorn Avengers (Wood Elf) box GreyHoard tracks right now is Wood Elf Team — Athelorn Avengers, rated GOOD VALUE at $49.30, checked Dec 15, 2026. It contains 12 models and 1,020,000 points.
+
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes

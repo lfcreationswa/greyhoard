@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 POOR VALUE: only 2.21 points per dollar at $144.55, 18.3% under MSRP, and 25.8% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
+Combat Patrol: T'au Empire is 320 points from 29 models, rated POOR VALUE at $144.55, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 29 |

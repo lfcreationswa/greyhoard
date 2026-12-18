@@ -4,6 +4,10 @@ Elite, low model counts and high points per model define the Death Guard: plague
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/death-guard
 
+## What is the best Death Guard box to start with?
+
+The best-value Death Guard box GreyHoard tracks right now is Combat Patrol: Death Guard, rated GREAT VALUE at $150.45, checked Dec 18, 2026. It contains 13 models and 520 points.
+
 9 decoded boxes across Warhammer 40,000, Kill Team. 1 with a tracked best price.
 
 ## Boxes

@@ -4,6 +4,10 @@ The Woodland Realm in the Middle-earth Strategy Battle Game, Legolas, Tauriel, P
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mirkwood
 
+## What is the best Mirkwood box to start with?
+
+The best-value Mirkwood box GreyHoard tracks right now is Mirkwood Battlehost, rated GREAT VALUE at $85.00, checked Dec 16, 2026. It contains 42 models and 750 points.
+
 1 decoded boxes across Middle-earth Strategy Battle Game. 1 with a tracked best price.
 
 ## Boxes

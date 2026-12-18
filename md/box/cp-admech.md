@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 POOR VALUE: only 1.90 points per dollar at $144.50, 18.4% under MSRP, and 23.9% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
+Combat Patrol: Adeptus Mechanicus is 275 points from 19 models, rated POOR VALUE at $144.50, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 19 |

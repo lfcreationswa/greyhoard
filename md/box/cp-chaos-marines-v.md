@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.66 points per dollar at $150.45, 15% under MSRP, and 24.4% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
+Combat Patrol: Chaos Space Marines is 400 points from 26 models, rated FAIR VALUE at $150.45.
+
 | Measure | Value |
 |---|---|
 | Models | 26 |

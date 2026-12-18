@@ -8,6 +8,8 @@ Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GOOD VALUE: 3.32 points per dollar at $150.45, 15% under MSRP, and 23.6% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
+Combat Patrol: Space Wolves is 500 points from 21 models, rated GOOD VALUE at $150.45, checked Dec 15, 2026.
+
 | Measure | Value |
 |---|---|
 | Models | 21 |

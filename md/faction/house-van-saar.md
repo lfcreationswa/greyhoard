@@ -4,6 +4,10 @@ House Van Saar of Necromunda, tech-hoarding Tek-hunters, with Orrus Spyre Hunter
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-van-saar
 
+## What is the best House Van Saar box to start with?
+
+The best-value House Van Saar box GreyHoard tracks right now is Necromunda: Van Saar Tek-hunters, rated GOOD VALUE at $45.95, checked Dec 17, 2026. It contains 8 models.
+
 6 decoded boxes across Necromunda. 5 with a tracked best price.
 
 ## Boxes

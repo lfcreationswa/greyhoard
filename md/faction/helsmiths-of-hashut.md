@@ -4,6 +4,10 @@ The Zharrdron, Chaos duardin of the ziggurats, who bind daemons into engines of 
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/helsmiths-of-hashut
 
+## What is the best Helsmiths of Hashut box to start with?
+
+The best-value Helsmiths of Hashut box GreyHoard tracks right now is Spearhead: Helsmiths of Hashut — Helforge Host, rated GOOD VALUE at $156.00, checked Dec 15, 2026. It contains 14 models.
+
 2 decoded boxes across Warhammer Age of Sigmar. 1 with a tracked best price.
 
 ## Boxes

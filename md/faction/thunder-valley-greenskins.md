@@ -4,6 +4,10 @@ The Thunder Valley Greenskins Black Orc team, all six Black Orcs with Goblin Bru
 
 Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/thunder-valley-greenskins
 
+## What is the best Thunder Valley Greenskins (Black Orc) box to start with?
+
+The best-value Thunder Valley Greenskins (Black Orc) box GreyHoard tracks right now is Black Orc Team — Thunder Valley Greenskins, rated GOOD VALUE at $49.30, checked Dec 16, 2026. It contains 12 models and 810,000 points.
+
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 
 ## Boxes
