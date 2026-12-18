@@ -23,6 +23,11 @@
       "statusCode": 308
     },
     {
+      "source": "/blog/is-a-spearhead-worth-it",
+      "destination": "/blog/is-a-spearhead-box-cheaper-than-buying-separately",
+      "statusCode": 301
+    },
+    {
       "source": "/guides",
       "destination": "/books",
       "statusCode": 301

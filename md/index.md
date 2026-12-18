@@ -22,7 +22,7 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 - [Best Value](https://greyhoard.com/best-value)
 - [The GreyHoard Value Index](https://greyhoard.com/value-index): what a Warhammer point costs by game and faction, December 2026 edition.
 - [Factions](https://greyhoard.com/factions)
-- [Books/Guides](https://greyhoard.com/books)
+- [Books & Guides](https://greyhoard.com/books)
 - [Blog](https://greyhoard.com/blog) by Ambrose Vail, contributing writer
 - [How We Calculate Value](https://greyhoard.com/methodology)
 - [Corrections Log](https://greyhoard.com/corrections)
