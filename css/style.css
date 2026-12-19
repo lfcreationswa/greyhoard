@@ -123,7 +123,7 @@ table{width:100%;border-collapse:collapse;background:var(--panel);font-size:14px
 .serieschip[aria-pressed="true"]:hover{background:var(--redhover)}
 .seriescard[hidden]{display:none!important}
 @media(max-width:560px){.hsec-head{flex-direction:column}.hsec-head .gametoggle{width:100%}}
-@media(max-width:560px){.gamehead{flex-direction:column}.gametoggle{width:100%}.gamehead-actions{width:100%;margin-left:0;flex-wrap:nowrap}.gamehead-actions .btn{flex:1 1 140px;font-size:15px;padding:10px 8px}.gamehead-actions .gametoggle{width:auto;flex:0 1 108px;padding:10px 8px}}
+@media(max-width:560px){.gamehead{flex-direction:column}.gamehead>div:first-child{flex:0 1 auto}.gametoggle{width:100%}.gamehead-actions{width:100%;margin-left:0;flex-wrap:nowrap}.gamehead-actions .btn{flex:1 1 140px;font-size:15px;padding:10px 8px}.gamehead-actions .gametoggle{width:auto;flex:0 1 108px;padding:10px 8px}}
 footer{background:#0d0e11;border-top:3px solid var(--red);margin-top:40px}.foot{max-width:1240px;margin:0 auto;padding:28px 16px 24px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:20px;color:var(--muted);font-size:14px;line-height:1.6}.foot a{display:block;text-decoration:none;padding:11px 0;min-height:44px}.foot h4{color:var(--bone);font-family:var(--cond);letter-spacing:.06em}
 .sister-banner{max-width:760px;margin:0 auto;padding:28px 16px 0;text-align:center}
 .sister-banner a{display:block;max-width:728px;margin:0 auto}
