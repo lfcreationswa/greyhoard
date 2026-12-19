@@ -1,6 +1,6 @@
 # Kill Team: Exodite Dragon Masters
 
-Aeldari Exodites · Kill Team · Kill Team · 2026 · Pre-order
+Aeldari Exodites · Kill Team · Kill Team · 2026 · Current
 
 Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-exodite-dragon-masters
 
@@ -34,17 +34,17 @@ FAIR VALUE: $68.99 is 14.8% under MSRP ($81.00), priced about where its contents
 
 ## Watch out
 
-- Pre-order only until Dec 19, 2026
+- Launch-week UK stock is backordered: Element Games dispatch due Jan 4, 2027
 - Only five models at $81; datacards/Core Book separate
 
 ## Tracked retailers
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $81.00 | Pre-order MSRP, street Dec 19, 2026. MSRP is the metric basis because no verified tracked retail price is used in the best-price figure. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/kill-team-exodite-dragon-masters-2026) |
-| Miniature Market | $68.99 | Pre-order, orderable pre-order price, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Kill-Team-Exodite-Dragon-Masters-Preorder/GW-103-40-2026) |
-| Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Element Games (UK) | £41.65 | Pre-order, released Dec 19, 2026; UK price in GBP, checked Dec 16, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/kill-team/kill-team-exodite-dragon-masters) |
-| Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026; results were unrelated Dragon Masters books, excluded |
+| Games Workshop | $81.00 | US MSRP baseline, released Dec 19, 2026; in stock at Games Workshop US, checked Dec 19, 2026. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/kill-team-exodite-dragon-masters-2026) |
+| Miniature Market | $68.99 | In stock, product page checked Dec 19, 2026 [Listing](https://www.miniaturemarket.com/Kill-Team-Exodite-Dragon-Masters-Preorder/GW-103-40-2026) |
+| Noble Knight Games | $72.95 | In stock, ready to ship, 6 in stock, checked Dec 19, 2026 [Listing](https://www.nobleknight.com/P/2148568859/Exodite-Dragon-Masters) |
+| Element Games (UK) | £41.65 | Backorder / available, stock due for dispatch Jan 4, 2027; UK price in GBP, checked Dec 19, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/kill-team/kill-team-exodite-dragon-masters) |
+| Walmart | - | No genuine exact listing at ZIP 98446 Dec 19, 2026; results were other Kill Team kits, excluded |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

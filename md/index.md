@@ -9,12 +9,12 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 - Boxes decoded: 816
 - Factions: 171
 - Books and guides: 879
-- Boxes with a tracked best price: 305
+- Boxes with a tracked best price: 306
 - GREAT VALUE: 82
 - GOOD VALUE: 140
-- FAIR VALUE: 59
+- FAIR VALUE: 60
 - POOR VALUE: 24
-- NOT SCORED: 511
+- NOT SCORED: 510
 
 ## Main sections
 

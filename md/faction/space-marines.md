@@ -8,7 +8,7 @@ Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. 
 
 The best-value Space Marines box GreyHoard tracks right now is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 18, 2026. It contains 61 models and 1,475 points. The cheapest current Space Marines box is Warhammer 40,000: Introductory Set (11th Edition) at $69.95, checked Dec 15, 2026.
 
-40 decoded boxes across Warhammer 40,000, Aeronautica Imperialis, Kill Team. 9 with a tracked best price.
+40 decoded boxes across Warhammer 40,000, Aeronautica Imperialis, Kill Team. 10 with a tracked best price.
 
 ## Boxes
 
@@ -32,7 +32,7 @@ The best-value Space Marines box GreyHoard tracks right now is Warhammer 40,000:
 | [Warhammer 40,000 Elite Edition](https://greyhoard.com/box/elite-edition) | Starter Set | Discontinued | 27 | 555 | $99.00 | not tracked | NOT SCORED |
 | [First Strike](https://greyhoard.com/box/first-strike) | Starter Set | Discontinued | 15 | 330 | $40.00 | not tracked | NOT SCORED |
 | [Battleforce: Iron Halo Strike Force](https://greyhoard.com/box/iron-halo-strike-force) | Battleforce | Discontinued | 18 | 825 | $250.00 | not tracked | NOT SCORED |
-| [Kill Team: Armageddon](https://greyhoard.com/box/kill-team-armageddon) | Kill Team | Pre-order | 18 | n/a | $240.00 | not tracked | NOT SCORED |
+| [Kill Team: Armageddon](https://greyhoard.com/box/kill-team-armageddon.md) | Kill Team | Current | 18 | n/a | $240.00 | $239.95 | FAIR VALUE |
 | [Kill Team: Moroch](https://greyhoard.com/box/kill-team-moroch) | Kill Team | Discontinued | 22 | n/a | $210.00 | not tracked | NOT SCORED |
 | [Kill Team: Pariah Nexus](https://greyhoard.com/box/kill-team-pariah-nexus) | Kill Team | Discontinued | 12 | n/a | $160.00 | not tracked | NOT SCORED |
 | [Kill Team: Phobos Strike Team](https://greyhoard.com/box/kill-team-phobos-strike-team) | Kill Team | Discontinued | 10 | n/a | $75.00 | not tracked | NOT SCORED |
