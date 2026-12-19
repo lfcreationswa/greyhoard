@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Age of Sigmar · Regiment of Renown · 2026 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/ven-densts-hounds
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/ven-densts-hounds
 
 ## Verdict: FAIR VALUE
 

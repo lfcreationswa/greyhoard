@@ -2,7 +2,7 @@
 
 The Space Marine Legions of the Horus Heresy, at 28mm and at epic Legions Imperialis scale. Saturnine, the Battle Groups and the epic Combat Forces live here, Heresy and Legions Imperialis points are their own systems and are never mixed into 40K rankings.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/legiones-astartes
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/legiones-astartes
 
 ## What is the best Legiones Astartes box to start with?
 

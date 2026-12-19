@@ -2,7 +2,7 @@
 
 Disciples of Tzeentch · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-tzeentch-tzaangor-warflock
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-tzeentch-tzaangor-warflock
 
 ## Verdict: GOOD VALUE
 

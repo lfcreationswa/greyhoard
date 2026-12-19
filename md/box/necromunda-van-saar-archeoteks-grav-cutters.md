@@ -2,7 +2,7 @@
 
 House Van Saar · Necromunda · Reinforcement Box · 2020 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-archeoteks-grav-cutters
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-archeoteks-grav-cutters
 
 ## Verdict: GOOD VALUE
 
@@ -42,7 +42,7 @@ GOOD VALUE: $45.99 is 16.4% under MSRP ($55.00). Solid math without needing ever
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Reinforcement Box. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020) |
-| Miniature Market | $45.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/gw-300-71.html) |
+| Miniature Market | $45.99 | In stock, product page checked Dec 19, 2026 [Listing](https://www.miniaturemarket.com/gw-300-71.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $48.70 | In stock Dec 18, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/436741282) |

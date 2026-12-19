@@ -2,7 +2,7 @@
 
 The Darkoath Savagers, god-sworn Darkoath barbarians, a Warcry warband first released in Red Harvest that doubles as a Slaves to Darkness unit in Age of Sigmar. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/darkoath-savagers
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/darkoath-savagers
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

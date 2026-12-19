@@ -2,7 +2,7 @@
 
 Into the fires of battle, unto the anvil of war. Vulkan's sons protect the innocent and burn the rest, Adrax Agatone leads Infernus Marines, Eradicators and an Invader ATV in the Pyroclasm Assault Force.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/salamanders
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/salamanders
 
 2 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

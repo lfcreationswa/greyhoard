@@ -2,7 +2,7 @@
 
 The Drakfang Thirsters Vampire team, eight Thrall Linemen and six Vampires across Runner, Blitzer and Thrower; the Vargheist is a separate purchase. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/drakfang-thirsters
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/drakfang-thirsters
 
 ## What is the best Drakfang Thirsters (Vampire) box to start with?
 

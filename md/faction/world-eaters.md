@@ -2,7 +2,7 @@
 
 Khorne's Legion is the most direct army in the catalogue: Berzerkers, Jakhals and melee leaders who want close combat immediately. Six boxes are catalogued across Warhammer 40,000 and Kill Team, including two Combat Patrols and three Battleforces. High model counts for a Marine army make cost per model a useful check alongside points. Boxes short on transports or deep-strike delivery ask more of your generalship.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/world-eaters
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/world-eaters
 
 ## What is the best World Eaters box to start with?
 

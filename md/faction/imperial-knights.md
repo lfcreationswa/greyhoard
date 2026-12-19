@@ -2,7 +2,7 @@
 
 Noble households in towering war engines. A Knight army can be five models, so four catalogued boxes, two Battleforces, an Apocalypse Detachment and a Battlebox, cover most of the range's history. None currently carries a tracked price, so no verdict is published. When pricing returns, judge Knight boxes on points per dollar and Armiger count, never on cost per model.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-knights
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-knights
 
 4 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

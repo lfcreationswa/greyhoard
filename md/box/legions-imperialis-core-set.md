@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Core Set · 2023 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-core-set
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-core-set
 
 ## Verdict: GREAT VALUE
 

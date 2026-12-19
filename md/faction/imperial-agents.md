@@ -2,7 +2,7 @@
 
 Inquisitors, assassins and the Adeptus Arbites form a coalition faction designed to ally into other Imperium armies as much as stand alone. Thirteen boxes are catalogued across Warhammer 40,000 and Kill Team, eight of them Kill Team boxes. Allied use changes the maths, because a unit's value depends on the parent army around it. Skirmish boxes are the natural entry point for most collectors.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-agents
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-agents
 
 ## What is the best Imperial Agents box to start with?
 

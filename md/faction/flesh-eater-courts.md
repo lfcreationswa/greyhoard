@@ -2,7 +2,7 @@
 
 Deluded ghoul kings and their courts field fast, hard-hitting monsters and infantry that believe they are noble knights. Ten boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, including Spearheads, Regiments of Renown and warbands. Big centrepiece models swing cost per model sharply, so compare Spearhead boxes on discount and contents. Warband boxes are the low-cost entry point for painters and skirmish players.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/flesh-eater-courts
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/flesh-eater-courts
 
 ## What is the best Flesh-eater Courts box to start with?
 

@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Age of Sigmar · Battleforce · 2026 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-knights-of-hammerhal
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-knights-of-hammerhal
 
 ## Verdict: GREAT VALUE
 

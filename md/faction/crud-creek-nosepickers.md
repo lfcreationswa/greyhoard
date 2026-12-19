@@ -2,7 +2,7 @@
 
 The Crud Creek Nosepickers Snotling team, Linemen, Fungus Flingas, Fun-Hoppas, Stilty Runnas and Pump Wagons on Second Season fees. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/crud-creek-nosepickers
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/crud-creek-nosepickers
 
 ## What is the best Crud Creek Nosepickers (Snotling) box to start with?
 

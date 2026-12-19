@@ -2,7 +2,7 @@
 
 Aeldari Corsairs · Warhammer 40,000 · Battleforce · 2026 · Discontinued
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/eldritch-raiders
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/eldritch-raiders
 
 ## Verdict: POOR VALUE
 

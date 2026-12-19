@@ -2,7 +2,7 @@
 
 House Cawdor · Necromunda · Vehicle Box · 2023 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-cawdor-ridge-walkers
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-cawdor-ridge-walkers
 
 ## Verdict: GOOD VALUE
 

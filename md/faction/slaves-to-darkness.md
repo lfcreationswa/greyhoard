@@ -2,7 +2,7 @@
 
 Chaos undivided in mortal form: armoured Chaos Warriors and Knights alongside tribal Darkoath warbands, with daemons largely left to other factions. Seventeen boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, from Spearheads to a Core Set. The range splits into two aesthetics, so check which half a box feeds. Spearhead boxes are judged on cost per model and discount, not points.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/slaves-to-darkness
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/slaves-to-darkness
 
 ## What is the best Slaves to Darkness box to start with?
 

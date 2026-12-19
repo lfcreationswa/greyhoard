@@ -2,7 +2,7 @@
 
 Crud Creek Nosepickers (Snotling) · Blood Bowl · Team Box · 2020 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-snotling-team-crud-creek-nosepickers
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-snotling-team-crud-creek-nosepickers
 
 ## Verdict: FAIR VALUE
 

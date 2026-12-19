@@ -44,5 +44,5 @@ Head pages are also published as plain markdown, regenerated with every data upd
 
 - [Homepage markdown](https://greyhoard.com/index.md): catalog summary, verdict spread, best value boxes, and every faction.
 - Faction markdown at `https://greyhoard.com/faction/<faction-id>.md` for all 171 factions, for example [Space Marines](https://greyhoard.com/faction/space-marines.md).
-- Box markdown at `https://greyhoard.com/box/<box-id>.md` for all 305 boxes with a tracked price, for example [Battleforce: Cult of Destruction](https://greyhoard.com/box/bf-cult-of-destruction.md).
+- Box markdown at `https://greyhoard.com/box/<box-id>.md` for all 305 boxes with a tracked price, for example [Warcry: Rotmire Creed](https://greyhoard.com/box/warcry-rotmire-creed.md).
 - Prices in markdown are the same tracked snapshots as the HTML pages. Amazon appears only as a check-price link, never with a price.

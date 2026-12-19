@@ -2,7 +2,7 @@
 
 Nehekhara Nightmares (Tomb Kings) · Blood Bowl · Team Box · 2025 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-tomb-kings-team-nehekhara-nightmares
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-tomb-kings-team-nehekhara-nightmares
 
 ## Verdict: GOOD VALUE
 

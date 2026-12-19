@@ -2,7 +2,7 @@
 
 Chaos Space Marines · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-cult-of-destruction
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-cult-of-destruction
 
 ## Verdict: GREAT VALUE
 
@@ -49,7 +49,7 @@ GREAT VALUE: 4.26 points per dollar at $216.99, 14.9% under MSRP, and 48.3% unde
 | Miniature Market | $216.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Chaos-Space-Marines-Battleforce-Cult-of-Destruction-Preorder/GW-43-117-2026) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £136.00 | No longer distributed to Element Games, Games Workshop direct only; UK price in GBP, checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/wargames-and-miniatures/sci-fi-miniatures-games/warhammer-40k/chaos-space-marines-cult-of-destruction) |
-| Hometown Comics & Games | $255.00 | In stock, product page checked Dec 18, 2026 [Listing](https://hometowncomicsandgames.com/products/chaos-space-marines-battleforce-cult-of-destruction) |
+| Hometown Comics & Games | $255.00 | In stock, product page checked Dec 19, 2026 [Listing](https://hometowncomicsandgames.com/products/chaos-space-marines-battleforce-cult-of-destruction) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR3NCNT7?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

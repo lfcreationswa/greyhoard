@@ -2,7 +2,7 @@
 
 The Norsca Rampagers Norse team, Raider Linemen, Berserkers, Ulfwereners, Valkyries and both Beer Boar roster players; the Yhetee is a separate purchase. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/norsca-rampagers
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/norsca-rampagers
 
 ## What is the best Norsca Rampagers (Norse) box to start with?
 

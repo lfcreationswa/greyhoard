@@ -2,7 +2,7 @@
 
 House Goliath · Necromunda · Vehicle Box · 2022 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-maulers
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-maulers
 
 ## Verdict: FAIR VALUE
 

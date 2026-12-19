@@ -2,7 +2,7 @@
 
 Legiones Astartes · Warhammer: The Horus Heresy · Battle Group · 2026 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legiones-astartes-maximus-battle-group
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legiones-astartes-maximus-battle-group
 
 ## Verdict: GOOD VALUE
 

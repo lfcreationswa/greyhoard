@@ -2,7 +2,7 @@
 
 Necrons · Warhammer 40,000 · Combat Patrol · 2023 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-necrons-v
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-necrons-v
 
 ## Verdict: GOOD VALUE
 
@@ -49,7 +49,7 @@ Combat Patrol: Necrons is 420 points from 19 models, rated GOOD VALUE at $139.95
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-necrons-2023) |
 | Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not a live in-stock price. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-necrons-gw-73-491.html) |
-| Noble Knight Games | $153.95 | Listed “Out of Print”, out of stock, last stocked Jun 6, 2026, re-confirmed Dec 14, 2026; not a live price [Listing](https://www.NobleKnight.com/P/2148098528/Combat-Patrol---Necrons) |
+| Noble Knight Games | $153.95 | Listed “Out of Print”, out of stock, last stocked Jun 6, 2026, re-confirmed Dec 19, 2026; not a live price [Listing](https://www.NobleKnight.com/P/2148098528/Combat-Patrol---Necrons) |
 | Element Games (UK) | £92.65 | In stock (10+ In Stock at check), UK price in GBP (RRP £109.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/mbat-patrol-necrons-2) |
 | Walmart | $139.95 | In stock (Walmart Marketplace Seller): theCARDbank Collectibles, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/5253462471) |
 

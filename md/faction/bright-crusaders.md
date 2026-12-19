@@ -2,7 +2,7 @@
 
 The Bright Crusaders, a discontinued Forge World hybrid: the plastic Human team sprues with resin head and torso upgrades, coins and turn markers. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/bright-crusaders
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/bright-crusaders
 
 1 decoded boxes across Blood Bowl. 0 with a tracked best price.
 

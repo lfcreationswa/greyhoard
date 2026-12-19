@@ -2,7 +2,7 @@
 
 Mechanicum · Legions Imperialis · Combat Force · 2025 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-combat-force
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-combat-force
 
 ## Verdict: GREAT VALUE
 

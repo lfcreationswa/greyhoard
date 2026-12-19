@@ -2,7 +2,7 @@
 
 Tyranids · Warhammer 40,000 · Launch Box · 2023 · Discontinued
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/leviathan-tyranids
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/leviathan-tyranids
 
 ## Verdict: POOR VALUE
 

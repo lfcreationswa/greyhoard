@@ -2,7 +2,7 @@
 
 T'au Empire · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kt-vespid-stingwings
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kt-vespid-stingwings
 
 ## Verdict: GOOD VALUE
 

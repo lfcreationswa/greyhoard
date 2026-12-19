@@ -2,11 +2,11 @@
 
 The Sylvaneth are Alarielle's tree-spirits of Ghyran: Dryads and Revenants beneath towering Treelords, spreading creeping overgrowth that makes them tougher and harder to pin down. A new battletome in April 2026 refreshed the range alongside the Grove Guardian, the Spitewing Flight Spearhead and the Strongroot Grove Battleforce. Spearhead boxes carry no points; Battleforces and Regiments of Renown are judged on matched-play points per dollar.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sylvaneth
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sylvaneth
 
 ## What is the best Sylvaneth box to start with?
 
-The best-value Sylvaneth box GreyHoard tracks right now is Spearhead: Sylvaneth — Spitewing Flight, rated GREAT VALUE at $128.95, checked Dec 17, 2026. It contains 12 models. The cheapest current Sylvaneth box is The Twisted Branch at $65.95, checked Dec 17, 2026.
+The best-value Sylvaneth box GreyHoard tracks right now is Spearhead: Sylvaneth — Spitewing Flight, rated GREAT VALUE at $128.95, checked Dec 19, 2026. It contains 12 models. The cheapest current Sylvaneth box is The Twisted Branch at $65.95, checked Dec 17, 2026.
 
 12 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 5 with a tracked best price.
 

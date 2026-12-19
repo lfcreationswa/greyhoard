@@ -2,7 +2,7 @@
 
 The armies of Sauron in the Middle-earth Strategy Battle Game, Morannon and Mordor Orcs, Trolls and the Witch-king of Angmar. Middle-earth points are true army points in their own system, never mixed into other games' rankings.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mordor
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mordor
 
 1 decoded boxes across Middle-earth Strategy Battle Game. 0 with a tracked best price.
 

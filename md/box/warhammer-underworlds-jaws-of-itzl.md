@@ -2,7 +2,7 @@
 
 Seraphon · Warhammer Underworlds · Warband Box · 2024 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-jaws-of-itzl
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-jaws-of-itzl
 
 ## Verdict: FAIR VALUE
 

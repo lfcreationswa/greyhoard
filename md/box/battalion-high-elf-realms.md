@@ -2,7 +2,7 @@
 
 High Elf Realms · Warhammer: The Old World · Battalion · 2025 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-high-elf-realms
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-high-elf-realms
 
 ## Verdict: GREAT VALUE
 

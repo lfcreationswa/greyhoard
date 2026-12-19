@@ -2,7 +2,7 @@
 
 Night Lords · Warhammer 40,000 · Combat Patrol · 2026 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-night-lords
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-night-lords
 
 ## Verdict: FAIR VALUE
 
@@ -46,10 +46,10 @@ Combat Patrol: Night Lords is 445 points from 17 models, rated FAIR VALUE at $14
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program. This March 2026 wave was priced at $170, before the Sept 2026 line increase. MSRP corrected Dec 11, 2026, see the Corrections Log. |
-| Gootzy Gaming | $149.99 | NEW, in stock, product page opened Dec 18, 2026. This is the price used for the value math. [Listing](https://gootzygaming.com/products/warhammer-40k-combat-patrol-night-lords) |
+| Gootzy Gaming | $149.99 | NEW, in stock, product page opened Dec 19, 2026. This is the price used for the value math. [Listing](https://gootzygaming.com/products/warhammer-40k-combat-patrol-night-lords) |
 | Miniature Market | - | Not listed right nows |
-| Noble Knight Games | $145.95 | New but OUT OF STOCK, product page opened Dec 14, 2026; not the live price [Listing](https://www.nobleknight.com/P/2148424008/Combat-Patrol---Night-Lords) |
-| Castle of Games | $177.00 | In stock at the $177.00 MSRP, noted, not used as the headline price. Checked Dec 18, 2026. [Listing](https://castleofgames.com/products/combat-patrol-night-lords) |
+| Noble Knight Games | $145.95 | New but OUT OF STOCK, product page opened Dec 19, 2026; not the live price [Listing](https://www.nobleknight.com/P/2148424008/Combat-Patrol---Night-Lords) |
+| Castle of Games | $177.00 | In stock at the $177.00 MSRP, noted, not used as the headline price. Checked Dec 19, 2026. [Listing](https://castleofgames.com/products/combat-patrol-night-lords) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GQVQS877?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

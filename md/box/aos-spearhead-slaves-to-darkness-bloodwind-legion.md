@@ -2,7 +2,7 @@
 
 Slaves to Darkness · Warhammer Age of Sigmar · Spearhead · 2023 · Discontinued
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion
 
 ## Verdict: GOOD VALUE
 

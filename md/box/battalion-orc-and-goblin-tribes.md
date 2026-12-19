@@ -2,7 +2,7 @@
 
 Orc & Goblin Tribes · Warhammer: The Old World · Battalion · 2024 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-orc-and-goblin-tribes
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-orc-and-goblin-tribes
 
 ## Verdict: FAIR VALUE
 

@@ -2,7 +2,7 @@
 
 Blood Angels · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-blood-angels
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-blood-angels
 
 ## Verdict: GREAT VALUE
 
@@ -46,7 +46,7 @@ Combat Patrol: Blood Angels is 540 points from 17 models, rated GREAT VALUE at $
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-blood-angels-2024) |
 | Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not a live in-stock price. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-blood-angels-gw-73-411.html) |
-| Noble Knight Games | $145.95 | New, in stock, product page checked Dec 14, 2026. This is the live US price used for the value math. [Listing](https://www.nobleknight.com/P/2148207655/Combat-Patrol---Blood-Angels) |
+| Noble Knight Games | $145.95 | New, in stock, product page checked Dec 19, 2026. This is the live US price used for the value math. [Listing](https://www.nobleknight.com/P/2148207655/Combat-Patrol---Blood-Angels) |
 | Element Games (UK) | £92.65 | In stock (10+ In Stock at check), UK price in GBP (RRP £109.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-blood-angels-new-) |
 | Walmart | $139.95 | In stock (Walmart Marketplace Seller): theCARDbank Collectibles, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/13412009051) |
 

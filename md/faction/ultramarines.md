@@ -2,7 +2,7 @@
 
 The Codex made flesh. Guilliman's sons are the balanced, by-the-book Marines, Tigurius leads a patrol of Aggressors, Bladeguard, Reivers and Intercessors, with an upgrade frame to dress the whole army in Chapter colours.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ultramarines
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ultramarines
 
 2 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

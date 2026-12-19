@@ -2,7 +2,7 @@
 
 Slaanesh's daemonic revellers, impossibly fast, fragile, and always one charge from excess; twenty Daemonettes backed by Fiends and Seekers. Spearhead has no points, so the box is judged on cost per model and discount.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/hedonites-of-slaanesh
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/hedonites-of-slaanesh
 
 ## What is the best Hedonites of Slaanesh box to start with?
 

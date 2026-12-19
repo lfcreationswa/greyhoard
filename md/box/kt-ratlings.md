@@ -2,7 +2,7 @@
 
 Astra Militarum · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kt-ratlings
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kt-ratlings
 
 ## Verdict: GREAT VALUE
 

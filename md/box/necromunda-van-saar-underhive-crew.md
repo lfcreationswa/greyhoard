@@ -2,7 +2,7 @@
 
 House Van Saar · Necromunda · Gang Box · 2026 · Current
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-underhive-crew
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-underhive-crew
 
 ## Verdict: FAIR VALUE
 
@@ -44,7 +44,7 @@ FAIR VALUE: 27.4% under buying the contents separately ($79.91 against $110.00 i
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $97.50 | Last-verified MSRP, Gang Box. No affiliate program |
-| Miniature Market | $82.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Necromunda-Van-Saar-Underhive-Crew/GW-301-68-2026) |
+| Miniature Market | $82.99 | In stock, product page checked Dec 19, 2026 [Listing](https://www.miniaturemarket.com/Necromunda-Van-Saar-Underhive-Crew/GW-301-68-2026) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $79.91 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20882160958) |

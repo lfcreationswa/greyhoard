@@ -2,7 +2,7 @@
 
 The Glimdwarrow Groundhogs Gnome team, Linemen, Woodland Foxes, Illusionists and Beastmasters; Altern Forest Treemen are separate purchases. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/glimdwarrow-groundhogs
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/glimdwarrow-groundhogs
 
 ## What is the best Glimdwarrow Groundhogs (Gnome) box to start with?
 

@@ -2,7 +2,7 @@
 
 State Troops, missile troops, Flagellants and Pistoliers under a General of the Empire. The Battle March army is a complete ~600-point force, judged on points per dollar, cost per model and separate-kit saving.
 
-Data as of December 18, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/empire-of-man
+Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/empire-of-man
 
 ## What is the best Empire of Man box to start with?
 
