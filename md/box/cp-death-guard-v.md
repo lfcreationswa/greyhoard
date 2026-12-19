@@ -35,12 +35,12 @@ Combat Patrol: Death Guard is 520 points from 13 models, rated GREAT VALUE at $1
 ## Strengths
 
 - 520 points from only 13 models, the densest patrol here
-- $76.81 saved against separate kits, joint-biggest saving here
+- $77.35 saved against separate kits, joint-biggest saving here
 
 ## Watch out
 
 - Hard to find in the US right now, out of stock at the retailers we track
-- Highest cost per model here ($11.61)
+- Cost per model here ($11.61)
 
 ## Tracked retailers
 

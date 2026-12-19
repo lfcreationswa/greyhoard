@@ -34,7 +34,7 @@ Combat Patrol: Grey Knights is 670 points from 17 models, rated GREAT VALUE at $
 ## Strengths
 
 - 670 points, the highest points total of any Combat Patrol here
-- Best points per dollar of any patrol here (4.64)
+- 4.45 points per dollar
 
 ## Watch out
 

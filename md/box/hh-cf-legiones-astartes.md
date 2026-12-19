@@ -31,7 +31,7 @@ GOOD VALUE: 43.6% under buying the contents separately ($150.99 against $267.50 
 ## Strengths
 
 - 20 MkVI Legionaries that build as Tactical or Heavy Support squads, plus a Rhino and a Leviathan Dreadnought
-- $117.05 saved against the itemised separate-kit total at the best price
+- $116.51 saved against the itemised separate-kit total at the best price
 
 ## Watch out
 

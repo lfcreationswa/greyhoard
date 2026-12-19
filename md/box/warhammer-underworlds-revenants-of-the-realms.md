@@ -54,7 +54,7 @@ GOOD VALUE: $89.25 is 15% under MSRP ($105.00). Solid math without needing every
 
 - No Rivals decks, board, dice or rules - Embergard core components still required
 - All sculpts are reissues; existing owners only gain the new cards (also sold as Warbands of Embergard card set)
-- $102 MSRP tier inferred from sibling bundles, not an opened US full-price page for this box
+- $105 MSRP tier inferred from sibling bundles, not an opened US full-price page for this box
 
 ## Tracked retailers
 

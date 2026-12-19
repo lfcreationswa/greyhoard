@@ -33,7 +33,7 @@ Combat Patrol: Aeldari is 430 points from 21 models, rated FAIR VALUE at $144.50
 
 ## Strengths
 
-- Separate-kit saving of $69.43, one of the largest here
+- Separate-kit saving of $64.88, one of the largest here
 - Wraiths, Spiders and Avengers cover three very different roles
 
 ## Watch out

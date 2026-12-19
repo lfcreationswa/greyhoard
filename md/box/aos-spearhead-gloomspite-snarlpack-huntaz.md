@@ -35,7 +35,7 @@ GREAT VALUE: 47.8% under buying the contents separately ($132.60 against $254.00
 
 ## Watch out
 
-- No infantry to hold objectives; cost per model ($12.09) is high because every model is cavalry or a chariot
+- No infantry to hold objectives; cost per model ($12.05) is high because every model is cavalry or a chariot
 - Essentially the earlier Gitz army set contents, so army-set owners gain little; Noble Knight does not list it
 
 ## Tracked retailers

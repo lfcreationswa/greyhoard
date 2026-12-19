@@ -30,7 +30,7 @@ GREAT VALUE: 3.99 points per dollar at $216.75, 15% under MSRP, and 46.9% under 
 ## Strengths
 
 - 865–930 points from five models, a Knight lance in one purchase
-- $191.01 saved against the separate-kit total at the most recent price we saw
+- $191.25 saved against the separate-kit total at the most recent price we saw
 
 ## Watch out
 

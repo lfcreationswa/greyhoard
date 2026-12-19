@@ -34,7 +34,7 @@ GREAT VALUE: 3.51 points per dollar at $216.75, 15% under MSRP, and 43.0% under 
 ## Strengths
 
 - 760 points with a Redemptor Dreadnought at the centre
-- $163.01 saved against the separate-kit total
+- $163.25 saved against the separate-kit total
 
 ## Watch out
 

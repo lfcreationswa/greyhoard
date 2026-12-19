@@ -37,7 +37,7 @@ GOOD VALUE: $39.95 is 18.5% under MSRP ($49.00). Solid math without needing ever
 ## Watch out
 
 - No Rivals deck, board or dice, needs Embergard core set plus a deck to play
-- Only exact Walmart listing is $49.00, above the $47 last-verified MSRP
+- Only exact Walmart listing is $49.00, above the $49 last-verified MSRP
 - MSRP tier ($44 launch vs $47 last-verified vs possible $49) needs a parent call
 
 ## Tracked retailers

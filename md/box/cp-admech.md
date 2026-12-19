@@ -34,7 +34,7 @@ Combat Patrol: Adeptus Mechanicus is 275 points from 19 models, rated POOR VALUE
 ## Strengths
 
 - Three of the four kits are dual-build, the box flexes two ways
-- $45.35 saved against buying the kits separately at the best tracked price
+- $39.40 saved against buying the kits separately at the best tracked price
 
 ## Watch out
 

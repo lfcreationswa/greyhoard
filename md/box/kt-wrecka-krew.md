@@ -31,7 +31,7 @@ GOOD VALUE: $61.20 is 15% under MSRP ($72.00). Solid math without needing every 
 
 ## Watch out
 
-- Only 8 models, $7.75 per model is the priciest of the standalone team boxes here
+- Only 8 models, $7.65 per model is the priciest of the standalone team boxes here
 - US price is out of stock at Miniature Market
 
 ## Tracked retailers

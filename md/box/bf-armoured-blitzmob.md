@@ -34,7 +34,7 @@ FAIR VALUE: 2.84 points per dollar at $216.75, 15% under MSRP, and 44.2% under b
 ## Strengths
 
 - A Battlewagon and a Deff Dread, the armoured core Ork lists build around
-- $171.51 saved against the separate-kit total
+- $171.75 saved against the separate-kit total
 
 ## Watch out
 

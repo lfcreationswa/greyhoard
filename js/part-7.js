@@ -313,7 +313,7 @@ ptsNA:"SPEARHEAD: NO POINTS SYSTEM",
 msrpNote:"MSRP $156 IS THE CURRENT SPEARHEAD LINE PRICE",
 ptsCaveat:"<b>Released Dec 12, 2026:</b> the $132.99 best price is Miniature Market, still pre-order-labelled on street date; Noble Knight in stock at $140.95.",
 faqNums:"On the numbers: Spearhead does not use points, so points per dollar is not applicable and none is published. At the $132.99 Miniature Market price (still pre-order-labelled on Dec 12, 2026), cost per model is $6.33 across 21 models, 15% under the $156 MSRP and $86.51 under the $219.50 separate-kit total.",
-faqPrice:"Miniature Market listed $132.99 against $156.00 retail on Dec 12, 2026 street date, still labelled pre-order, the best tracked price; Noble Knight had it in stock at $140.95, Games Workshop US orderable at $156.00, Element Games £80.75 in stock.",
+faqPrice:"Miniature Market listed $132.99 against $156.00 retail on Dec 12, 2026 street date, still labelled pre-order, the best tracked price; Noble Knight had it in stock at $132.99, Games Workshop US orderable at $156.00, Element Games £80.75 in stock.",
 score:"GOOD VALUE",
 verifyNote:"✓ VERIFIED RESEARCH, BATCH 9 (DEC 10, 2026), STREET-DATE RECHECK DEC 12, 2026: contents and model count verified; released Dec 12, 2026, Noble Knight in stock at $140.95, Element £80.75 in stock, Miniature Market $132.99 still pre-order-labelled. Spearhead has no points system, points per dollar is not applicable.",
 srcNote:"Data sources: Batch 9 research (Dec 10, 2026), contents and price from the Miniature Market product page; street date, MSRP and separate-kit breakdown from Spikey Bits; retailer position rechecked Dec 12, 2026 street date (GW, Miniature Market, Noble Knight, Element Games, Walmart)."}));

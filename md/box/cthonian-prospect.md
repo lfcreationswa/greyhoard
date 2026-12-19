@@ -32,11 +32,11 @@ POOR VALUE: only 2.40 points per dollar at $209.99, 16% under MSRP, and 43.1% un
 
 ## Strengths
 
-- Separate-kit total of $369, a $154.05 saving at the best price; the Kapricus and Earthshaker kits were new with this box
+- Separate-kit total of $369, a $159.01 saving at the best price; the Kapricus and Earthshaker kits were new with this box
 
 ## Watch out
 
-- 505 points is mid-pack for a Battleforce, 2.35 points per dollar even at the best price
+- 505 points is mid-pack for a Battleforce, 2.40 points per dollar even at the best price
 - No Hearthkyn Battleline: pair it with the Combat Patrol for troops
 - Discontinued wave box, stock is whatever is left
 

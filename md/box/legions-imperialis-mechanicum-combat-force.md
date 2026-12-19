@@ -44,7 +44,7 @@ GREAT VALUE: 9.59 points per dollar at $148.45, 16.1% under MSRP. Numbers this s
 ## Strengths
 
 - 150 miniatures / 60 models: infantry, battle-automata, 8 Thanatars, 6 Krios tanks and Triaros transports in one evergreen box
-- Best verified $148.45 is under the $170 MSRP
+- Best verified $148.45 is under the $177 MSRP
 - Usable as Mechanicum or Dark Mechanicum, or as allied detachments
 
 ## Watch out

@@ -33,7 +33,7 @@ GOOD VALUE: $49.95 is 16.8% under MSRP ($60.00). Solid math without needing ever
 ## Strengths
 
 - Seven hugely varied, dual-build specialist sculpts, superb modelling/painting variety
-- Dual-use in Imperial Agents 40K; $52.65 verified at Walmart Marketplace is 12% under MSRP
+- Dual-use in Imperial Agents 40K; $52.65 verified at Walmart Marketplace is 17% under MSRP
 
 ## Watch out
 

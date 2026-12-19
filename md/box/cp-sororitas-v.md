@@ -34,7 +34,7 @@ Combat Patrol: Adepta Sororitas is 375 points from 27 models, rated POOR VALUE a
 
 ## Strengths
 
-- $5.57 per model across 27 models, the second-cheapest cost per model of the Combat Patrol line here
+- $5.37 per model across 27 models, the second-cheapest cost per model of the Combat Patrol line here
 - In stock new at Frontline Gaming, one of the few US shops stocking it new
 
 ## Watch out

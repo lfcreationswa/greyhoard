@@ -33,11 +33,11 @@ GREAT VALUE: 3.50 points per dollar at $178.50, 15% under MSRP, and 47.5% under 
 ## Strengths
 
 - 625 points from 11 models, Dante and a Brutalis do the heavy lifting
-- $161.01 saved against the separate-kit total, the biggest percentage saving of the wave
+- $161.50 saved against the separate-kit total, the biggest percentage saving of the wave
 
 ## Watch out
 
-- Only 11 models, cost per model ($16.27) is high even for a Battleforce
+- Only 11 models, cost per model ($16.23) is high even for a Battleforce
 - Points and separate-kit total are single-source (Kai's Castle breakdown)
 
 ## Tracked retailers

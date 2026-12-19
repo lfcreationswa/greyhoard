@@ -32,7 +32,7 @@ GOOD VALUE: 41.4% under buying the contents separately ($132.99 against $227.00 
 
 ## Strengths
 
-- 31 models, joint-most of the Spearheads here, at $4.16 per model at the best price
+- 31 models, joint-most of the Spearheads here, at $4.29 per model at the best price
 - Two warbands in the box (Jaws of Itzl, Hunters of Huanchi) usable in side games, plus a Saurus block
 
 ## Watch out

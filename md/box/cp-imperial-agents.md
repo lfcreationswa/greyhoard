@@ -34,7 +34,7 @@ Combat Patrol: Imperial Agents is 330 points from 28 models, rated POOR VALUE at
 
 ## Strengths
 
-- $83.73 saved against the complete separate-kit total, the biggest separate total in the Combat Patrol line
+- $77.78 saved against the complete separate-kit total, the biggest separate total in the Combat Patrol line
 - The only patrol that can also ally into any Imperium army, 350 pts when it does
 
 ## Watch out

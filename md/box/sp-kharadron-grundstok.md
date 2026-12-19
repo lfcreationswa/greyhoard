@@ -35,7 +35,7 @@ GOOD VALUE: 42.2% under buying the contents separately ($128.95 against $223.00 
 
 ## Watch out
 
-- Only 10 models, $12.75 per model is joint-worst of any Spearhead here; the value is the Gunhauler, not the count
+- Only 10 models, $12.90 per model is joint-worst of any Spearhead here; the value is the Gunhauler, not the count
 
 ## Tracked retailers
 

@@ -33,7 +33,7 @@ Combat Patrol: Genestealer Cults is 375 points from 17 models, rated FAIR VALUE 
 
 ## Strengths
 
-- $86.90 saved against buying the kits separately, the biggest separate-kit saving here
+- $78.00 saved against buying the kits separately, a separate-kit saving
 - A vehicle, bikes and infantry: a genuinely varied cult core
 
 ## Watch out

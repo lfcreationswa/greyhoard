@@ -35,7 +35,7 @@ GOOD VALUE: 43.0% under buying the contents separately ($128.21 against $225.00 
 
 ## Watch out
 
-- 17 models is mid-pack for the line, cost per model ($7.80) is not the bargain end
+- 17 models is mid-pack for the line, cost per model ($7.54) is not the bargain end
 
 ## Tracked retailers
 

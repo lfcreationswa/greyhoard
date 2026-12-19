@@ -33,7 +33,7 @@ Combat Patrol: Dark Angels is 450 points from 19 models, rated GOOD VALUE at $13
 
 ## Strengths
 
-- $53.75 saved against buying the kits separately
+- $58.30 saved against buying the kits separately
 - Bladeguard + Hellblasters cover melee and shooting in one box
 
 ## Watch out
