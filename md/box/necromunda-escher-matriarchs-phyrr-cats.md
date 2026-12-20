@@ -2,7 +2,7 @@
 
 House Escher · Necromunda · Reinforcement Box · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-matriarchs-phyrr-cats
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-matriarchs-phyrr-cats
 
 ## Verdict: FAIR VALUE
 
@@ -47,8 +47,8 @@ FAIR VALUE: $55.00 is at MSRP, priced about where its contents say it should be.
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (two searches incl. 301-75; only Death-maidens & Wyld Runners and other wrong SKUs surfaced, held; not proven unlisted) |
-| Game Bunker | $46.75 | Sold out at $46.75, product page checked Dec 17, 2026. Best figure stays at MSRP until an in-stock price is verified. [Listing](https://gamebunker.net/products/escher-matriarchs-phyrr-cats) |
-| Level One Game Shop | $55.00 | In stock, product page checked Dec 17, 2026 [Listing](https://levelonegameshop.com/products/games-workshop-necromunda-skirmish-house-escher-escher-matriarchs-phyrr-cats-301-75) |
+| Game Bunker | $46.75 | Sold out at $46.75, product page checked Dec 20, 2026. Best figure stays at MSRP until an in-stock price is verified. [Listing](https://gamebunker.net/products/escher-matriarchs-phyrr-cats) |
+| Level One Game Shop | $55.00 | In stock, product page checked Dec 20, 2026 [Listing](https://levelonegameshop.com/products/games-workshop-necromunda-skirmish-house-escher-escher-matriarchs-phyrr-cats-301-75) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HHFJXJ5P?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

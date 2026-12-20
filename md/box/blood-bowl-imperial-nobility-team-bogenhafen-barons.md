@@ -2,7 +2,7 @@
 
 Bögenhafen Barons (Imperial Nobility) · Blood Bowl · Team Box · 2021 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-imperial-nobility-team-bogenhafen-barons
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-imperial-nobility-team-bogenhafen-barons
 
 ## Verdict: GOOD VALUE
 
@@ -48,7 +48,7 @@ GOOD VALUE: $46.42 is 20% under MSRP ($58.00). Solid math without needing every 
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $46.42 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Steelspire Trading, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/224896441) |
-| Rogue Traders Gaming | $49.30 | In stock, product page checked Dec 15, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/blood-bowl-imperial-nobility-blood-bowl-team-bogenhafen-barons) |
+| Rogue Traders Gaming | $49.30 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/blood-bowl-imperial-nobility-blood-bowl-team-bogenhafen-barons) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0924V88VR?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

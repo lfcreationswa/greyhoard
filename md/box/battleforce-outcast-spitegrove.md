@@ -2,7 +2,7 @@
 
 Sylvaneth · Warhammer Age of Sigmar · Battleforce · 2025 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-outcast-spitegrove
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-outcast-spitegrove
 
 ## Verdict: GREAT VALUE
 

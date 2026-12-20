@@ -2,7 +2,7 @@
 
 Slaves to Darkness · Warcry · Thrall Box · 2019 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-chaotic-beasts
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-chaotic-beasts
 
 ## Verdict: POOR VALUE
 

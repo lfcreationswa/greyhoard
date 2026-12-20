@@ -2,7 +2,7 @@
 
 The traitor Legions in generic form offer the widest Chaos toolbox: Legionaries, Terminators, Daemon engines and cultists in almost any combination. Eighteen boxes are catalogued across Warhammer 40,000 and Kill Team, with eight Battleforces alone. That depth means older boxes compete with newer ones on value, not just availability. Battleforces tend to anchor the strong verdicts, while character-heavy boxes need a cohesion check.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos
 
 ## What is the best Chaos Space Marines box to start with?
 

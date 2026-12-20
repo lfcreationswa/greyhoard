@@ -2,11 +2,11 @@
 
 The Imperium's poster army has the deepest catalogue here: forty boxes across Warhammer 40,000, Kill Team and Aeronautica Imperialis, including twelve starter sets and seven Battleforces. It is the easiest faction to start and the easiest to overbuy, because every edition launches with new bundles. Launch boxes are usually strong, older Combat Patrols less so. Compare across eras before assuming the newest box is the best value.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
 
 ## What is the best Space Marines box to start with?
 
-The best-value Space Marines box GreyHoard tracks right now is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 18, 2026. It contains 61 models and 1,475 points. The cheapest current Space Marines box is Warhammer 40,000: Introductory Set (11th Edition) at $69.95, checked Dec 15, 2026.
+The best-value Space Marines box GreyHoard tracks right now is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 18, 2026. It contains 61 models and 1,475 points. The cheapest current Space Marines box is Warhammer 40,000: Introductory Set (11th Edition) at $69.95, checked Dec 20, 2026.
 
 40 decoded boxes across Warhammer 40,000, Aeronautica Imperialis, Kill Team. 10 with a tracked best price.
 

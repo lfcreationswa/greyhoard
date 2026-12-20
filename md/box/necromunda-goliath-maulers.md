@@ -2,7 +2,7 @@
 
 House Goliath · Necromunda · Vehicle Box · 2022 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-maulers
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-maulers
 
 ## Verdict: FAIR VALUE
 
@@ -42,7 +42,7 @@ FAIR VALUE: $47.95 is 12.8% under MSRP ($55.00), priced about where its contents
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Vehicle Box. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/necromunda-goliath-maulers-2022) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $47.95 | In stock, product page checked Dec 17, 2026 [Listing](https://uk.nobleknight.com/P/2148003876/Goliath-Maulers) |
+| Noble Knight Games | $47.95 | In stock, product page checked Dec 20, 2026 [Listing](https://uk.nobleknight.com/P/2148003876/Goliath-Maulers) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $50.40 | In stock Dec 18, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/1521198543) |
 

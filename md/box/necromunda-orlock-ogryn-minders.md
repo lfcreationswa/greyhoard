@@ -2,7 +2,7 @@
 
 House Orlock · Necromunda · Reinforcement Box · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-ogryn-minders
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-ogryn-minders
 
 ## Verdict: FAIR VALUE
 
@@ -41,10 +41,10 @@ FAIR VALUE: $40.46 is 10.1% under MSRP ($45.00), priced about where its contents
 |---|---|---|
 | Games Workshop | $45.00 | Last-verified MSRP, Reinforcement Box. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/necromunda-orlock-ogryn-minders-2026) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $40.95 | In stock, product page checked Dec 17, 2026 [Listing](https://jp.nobleknight.com/P/2148552419/Orlock-Ogryn-Minders) |
+| Noble Knight Games | $40.95 | In stock, product page checked Dec 20, 2026 [Listing](https://jp.nobleknight.com/P/2148552419/Orlock-Ogryn-Minders) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (two searches; only Orlock Gang/Arms Masters/Outrider Quads/Underhive Crew and other wrong SKUs surfaced, held; not proven unlisted) |
-| Sabre Games | $40.46 | In stock, product page checked Dec 17, 2026 [Listing](https://www.sabregamesandcards.com/product-page/necromunda-orlock-ogryn-minders) |
+| Sabre Games | $40.46 | In stock, product page checked Dec 20, 2026 [Listing](https://www.sabregamesandcards.com/product-page/necromunda-orlock-ogryn-minders) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HPCCB3C8?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

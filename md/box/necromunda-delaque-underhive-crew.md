@@ -2,7 +2,7 @@
 
 House Delaque · Necromunda · Gang Box · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-delaque-underhive-crew
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-delaque-underhive-crew
 
 ## Verdict: FAIR VALUE
 
@@ -47,7 +47,7 @@ FAIR VALUE: 24.7% under buying the contents separately ($82.88 against $110.00 i
 |---|---|---|
 | Games Workshop | $97.50 | Last-verified MSRP, Gang Box. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/necromunda-delaque-underhive-crew-2026) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $84.95 | In stock, product page checked Dec 15, 2026 [Listing](https://ca.nobleknight.com/P/2148506193/Delaque-Underhive-Crew) |
+| Noble Knight Games | $84.95 | In stock, product page checked Dec 20, 2026 [Listing](https://ca.nobleknight.com/P/2148506193/Delaque-Underhive-Crew) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $82.88 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Sportsamerica Sports Cards, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20825024738) |
 

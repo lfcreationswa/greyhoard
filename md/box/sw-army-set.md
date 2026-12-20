@@ -2,7 +2,7 @@
 
 Space Wolves · Warhammer 40,000 · Army Box · 2025 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sw-army-set
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sw-army-set
 
 ## Verdict: POOR VALUE
 
@@ -47,7 +47,7 @@ POOR VALUE: the best tracked price, $325.00, is 41.3% over the $230.00 MSRP, and
 |---|---|---|
 | Games Workshop | $230.00 | US MSRP baseline, no affiliate program. Box discontinued / out of print |
 | Miniature Market | - | Not listed right now |
-| Noble Knight Games | $340.00 | Out of print; used copy listed at $340.00, checked Dec 13, 2026. Used copies never count toward the best figure, which stays at the last-seen $325.00. [Listing](https://www.nobleknight.com/P/2148310077/Army-Set---Space-Wolves) |
+| Noble Knight Games | $340.00 | Out of print; used copy listed at $340.00, checked Dec 20, 2026. Used copies never count toward the best figure, which stays at the last-seen $325.00. [Listing](https://www.nobleknight.com/P/2148310077/Army-Set---Space-Wolves) |
 | Element Games (UK) | - | Not listed right now |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F9B5145C?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

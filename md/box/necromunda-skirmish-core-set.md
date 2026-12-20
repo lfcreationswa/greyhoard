@@ -2,7 +2,7 @@
 
 House Escher · Necromunda · Boxed Game · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-skirmish-core-set
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-skirmish-core-set
 
 ## Verdict: FAIR VALUE
 
@@ -44,7 +44,7 @@ FAIR VALUE: $144.50 is 12.4% under MSRP ($165.00), priced about where its conten
 |---|---|---|
 | Games Workshop | $165.00 | Launch / last-verified MSRP, Boxed Game. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/necromunda-skirmish-core-set-2026-eng) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $153.95 | In stock, product page checked Dec 17, 2026 [Listing](https://au.nobleknight.com/P/2148506125/Necromunda-Skirmish---Core-Set) |
+| Noble Knight Games | $153.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148506125/Necromunda-Skirmish---Core-Set) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $144.50 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20822953525) |
 

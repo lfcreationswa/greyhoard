@@ -2,11 +2,11 @@
 
 The mortal followers of the Dark Gods in the World That Was, Chaos Warriors, Knights and Marauder hordes in ranked blocks. Their Old World boxes are judged on true army points where a verified price exists, and on cost per model and separate-kit saving otherwise.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/warriors-of-chaos
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/warriors-of-chaos
 
 ## What is the best Warriors of Chaos box to start with?
 
-The best-value Warriors of Chaos box GreyHoard tracks right now is Warriors of Chaos: Battle March Army, rated GREAT VALUE at $161.50, checked Dec 15, 2026. It contains 38 models and 600 points.
+The best-value Warriors of Chaos box GreyHoard tracks right now is Warriors of Chaos: Battle March Army, rated GREAT VALUE at $161.50, checked Dec 20, 2026. It contains 38 models and 600 points.
 
 4 decoded boxes across Warhammer: The Old World. 1 with a tracked best price.
 

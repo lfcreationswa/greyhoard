@@ -2,7 +2,7 @@
 
 House Goliath · Necromunda · Gang Box · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-underhive-crew
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-underhive-crew
 
 ## Verdict: FAIR VALUE
 

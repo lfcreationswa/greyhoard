@@ -2,7 +2,7 @@
 
 Sylvaneth · Warhammer Age of Sigmar · Regiment of Renown · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/the-twisted-branch
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/the-twisted-branch
 
 ## Verdict: GOOD VALUE
 
@@ -41,7 +41,7 @@ GOOD VALUE: 3.18 points per dollar at $65.95, 14.4% under MSRP. Solid math witho
 |---|---|---|
 | Games Workshop | $77.00 | MSRP baseline, limited Regiment of Renown, while stocks last. No affiliate program |
 | Miniature Market | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $65.95 | In stock, product page checked Dec 17, 2026 [Listing](https://uk.nobleknight.com/P/2148434583/Regiments-of-Renown---The-Twisted-Branch) |
+| Noble Knight Games | $65.95 | In stock, product page checked Dec 20, 2026 [Listing](https://uk.nobleknight.com/P/2148434583/Regiments-of-Renown---The-Twisted-Branch) |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified Not used in USD value math. |
 | Walmart | $68.85 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20048063658) |
 

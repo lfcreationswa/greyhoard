@@ -2,7 +2,7 @@
 
 The Imperium's void and atmospheric arm at epic scale, Thunderbolt and Marauder squadrons in Aeronautica Imperialis, the discontinued air-combat game. Aircraft points are loadout-dependent, so these boxes are judged on cost per model and contents, never on an invented points total.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-navy
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-navy
 
 2 decoded boxes across Aeronautica Imperialis. 0 with a tracked best price.
 

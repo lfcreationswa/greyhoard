@@ -2,7 +2,7 @@
 
 Ash Waste Nomads · Necromunda · Reinforcement Box · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-shadar-hunters-arthromite-spinewyrms
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-shadar-hunters-arthromite-spinewyrms
 
 ## Verdict: GOOD VALUE
 
@@ -43,10 +43,10 @@ GOOD VALUE: $45.95 is 16.5% under MSRP ($55.00). Solid math without needing ever
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Reinforcement Box. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/shadar-hunters-and-arthromite-spinewyrms-2025) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $45.95 | In stock, product page checked Dec 17, 2026 [Listing](https://au.nobleknight.com/P/2148282553/Shadar-Hunters-and-Arthromite-Spinewyrms?SS=AUD) |
+| Noble Knight Games | $45.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148282553/Shadar-Hunters-and-Arthromite-Spinewyrms?SS=AUD) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (full result lists inspected; War Party and other Necromunda kits surfaced, held as wrong SKUs; not proven unlisted) |
-| Cardhaus Games | $46.75 | In stock, product page checked Dec 17, 2026 [Listing](https://www.cardhaus.com/warhammer-necromunda-shadar-hunters-arthromite-spinewyrms/) |
+| Cardhaus Games | $46.75 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/warhammer-necromunda-shadar-hunters-arthromite-spinewyrms/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DZXJC7PX?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

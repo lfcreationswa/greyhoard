@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Starter Set · 2023 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/ultimate-starter-10e
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/ultimate-starter-10e
 
 ## Verdict: GREAT VALUE
 
@@ -49,7 +49,7 @@ GREAT VALUE: 4.73 points per dollar at $187.00, 15% under MSRP. Numbers this str
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $220.00 | US MSRP baseline, no affiliate program (MSRP via Miniature Market retail line); box discontinued |
-| Miniature Market | $187.00 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 13, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-ultimate-starter-set-gw-40-05-2023.html) |
+| Miniature Market | $187.00 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 20, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-ultimate-starter-set-gw-40-05-2023.html) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | - | Not listed, Element lists only the old 10th Ed. Introductory/Starter as no longer distributed |
 

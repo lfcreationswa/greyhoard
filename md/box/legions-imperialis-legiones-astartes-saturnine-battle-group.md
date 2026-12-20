@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Battle Group · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-saturnine-battle-group
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-saturnine-battle-group
 
 ## Verdict: GREAT VALUE
 
@@ -50,7 +50,7 @@ GREAT VALUE: 8.87 points per dollar at $184.95, 14% under MSRP. Numbers this str
 |---|---|---|
 | Games Workshop | $215.00 | Launch/last-verified MSRP, While-stocks-last Battle Group (epic scale, no rules). No affiliate program |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $184.95 | In stock, product page checked Dec 16, 2026 [Listing](https://www.nobleknight.com/P/2148383619/Saturnine-Battle-Group) |
+| Noble Knight Games | $184.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148383619/Saturnine-Battle-Group) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
 | Walmart | $215.00 | In stock, Little Big Wars LLC (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/18915461219) |
 

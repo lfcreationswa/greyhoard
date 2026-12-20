@@ -2,7 +2,7 @@
 
 T'au Empire · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-xv26-stealth-battlesuits
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-xv26-stealth-battlesuits
 
 ## Verdict: FAIR VALUE
 
@@ -45,8 +45,8 @@ FAIR VALUE: $62.10 is 13.7% under MSRP ($72.00), priced about where its contents
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, results were other T'au battlesuit kits (XV88/XV104/XV8), excluded |
-| Hobby Gamez | $62.10 | In stock, product page checked Dec 16, 2026 [Listing](https://hobbygamez.com/products/warhammer-40-000-kill-team-xv26-stealth-battlesuits?variant=43416559616061) |
-| Rogue Traders Gaming | $64.80 | In stock, product page checked Dec 16, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/kill-team-xv26-stealth-battlesuits) |
+| Hobby Gamez | $62.10 | In stock, product page checked Dec 20, 2026 [Listing](https://hobbygamez.com/products/warhammer-40-000-kill-team-xv26-stealth-battlesuits?variant=43416559616061) |
+| Rogue Traders Gaming | $64.80 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/kill-team-xv26-stealth-battlesuits) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GHPCGWN3?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

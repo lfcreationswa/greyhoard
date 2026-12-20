@@ -2,7 +2,7 @@
 
 Orks · Warhammer 40,000 · Battalion · 2026 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-orks
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-orks
 
 ## Verdict: FAIR VALUE
 
@@ -42,9 +42,9 @@ FAIR VALUE: only 2.22 points per dollar at $150.99, 11.2% under MSRP, and 41.5% 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $170.00 | Launch MSRP, while-stocks-last box, now discontinued; a later $177 price line is noted on this page but is not recorded as MSRP. No affiliate program |
-| Miniature Market | $150.99 | Out of stock right now, last-seen price, product page checked Dec 13, 2026. Best figure is last-seen; no in-stock USD alternative right now. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Armageddon-Battalion-Orks/GW-73-501-2026) |
-| Noble Knight Games | $153.95 | Out of stock, last stocked Sep 16, 2026; product page checked Dec 13, 2026; last-seen price, not a live price [Listing](https://au.nobleknight.com/P/2148457407/Armageddon-Battalion---Orks?SS=AUD) |
-| Element Games (UK) | £92.65 | In stock, 10+ in stock, UK price in GBP (RRP £109.00), checked Dec 13, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/sci-fi-miniatures-games/warhammer-40k/orks/armageddon-battalion-orks) |
+| Miniature Market | $150.99 | In stock, product page checked Dec 20, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-40K-Armageddon-Battalion-Orks/GW-73-501-2026) |
+| Noble Knight Games | $153.95 | Out of stock, last stocked Sep 16, 2026; product page checked Dec 20, 2026; last-seen price, not a live price [Listing](https://au.nobleknight.com/P/2148457407/Armageddon-Battalion---Orks?SS=AUD) |
+| Element Games (UK) | £92.65 | In stock (10+ in stock at check), UK price in GBP (RRP £109.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/sci-fi-miniatures-games/warhammer-40k/orks/armageddon-battalion-orks) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GXX3SL66?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

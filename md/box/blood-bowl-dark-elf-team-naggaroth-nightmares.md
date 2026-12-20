@@ -2,7 +2,7 @@
 
 Naggaroth Nightmares (Dark Elf) · Blood Bowl · Team Box · 2018 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-dark-elf-team-naggaroth-nightmares
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-dark-elf-team-naggaroth-nightmares
 
 ## Verdict: GOOD VALUE
 

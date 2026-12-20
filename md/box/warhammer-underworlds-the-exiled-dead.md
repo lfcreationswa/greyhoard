@@ -2,7 +2,7 @@
 
 Soulblight Gravelords · Warhammer Underworlds · Warband Box · 2022 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-the-exiled-dead
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-the-exiled-dead
 
 ## Verdict: GREAT VALUE
 

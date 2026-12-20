@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Formation · 2023 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-infantry
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-infantry
 
 ## Verdict: GREAT VALUE
 
@@ -52,7 +52,7 @@ GREAT VALUE: 5.28 points per dollar at $46.75, 11.8% under MSRP. Numbers this st
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (near misses only; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
 | Walmart | $46.75 | In stock, Champion Card Collector (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5205528848) |
-| Rogue Traders Gaming | $46.75 | In stock, product page checked Dec 15, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/legions-imperialis-legiones-astartes-infantry) |
+| Rogue Traders Gaming | $46.75 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/legions-imperialis-legiones-astartes-infantry) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CN73QGR5?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

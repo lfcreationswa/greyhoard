@@ -2,7 +2,7 @@
 
 Adepta Sororitas · Warhammer 40,000 · Battalion · 2026 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-adepta-sororitas
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-adepta-sororitas
 
 ## Verdict: GOOD VALUE
 
@@ -45,7 +45,7 @@ GOOD VALUE: 3.14 points per dollar at $151.49, 10.9% under MSRP, and 38.2% under
 |---|---|---|
 | Games Workshop | $170.00 | Launch MSRP, while-stocks-last box, now discontinued; a later $177 price line is noted on this page but is not recorded as MSRP. No affiliate program |
 | Miniature Market | - | Not listed right now |
-| Noble Knight Games | $145.95 | Out of stock, last stocked Nov 19, 2026; product page checked Dec 13, 2026; last-seen price, not a live price [Listing](https://www.nobleknight.com/P/2148457415/Armageddon-Battalion---Adepta-Sororitas) |
+| Noble Knight Games | $145.95 | Out of stock, last stocked Nov 19, 2026; product page checked Dec 20, 2026; last-seen price, not a live price [Listing](https://www.nobleknight.com/P/2148457415/Armageddon-Battalion---Adepta-Sororitas) |
 | Element Games (UK) | £92.65 | GBP, category-level evidence only; stock not verified Dec 10, 2026 (stale crawl, RRP £109.00), so treat the £92.65 figure as unverified. Not used in USD value math. |
 | Walmart | $151.49 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/20132074092) |
 

@@ -2,7 +2,7 @@
 
 Death Guard · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-death-guard-v
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-death-guard-v
 
 ## Verdict: GREAT VALUE
 

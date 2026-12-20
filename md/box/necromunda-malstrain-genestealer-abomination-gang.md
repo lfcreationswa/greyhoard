@@ -2,7 +2,7 @@
 
 Malstrain · Necromunda · Gang Box · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-malstrain-genestealer-abomination-gang
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-malstrain-genestealer-abomination-gang
 
 ## Verdict: FAIR VALUE
 
@@ -43,7 +43,7 @@ FAIR VALUE: $46.95 is 14.6% under MSRP ($55.00), priced about where its contents
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Gang Box. No affiliate program |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $46.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148320064/Malstrain-Genestealers-Abomination-Gang) |
+| Noble Knight Games | $46.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148320064/Malstrain-Genestealers-Abomination-Gang) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $55.00 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 18, 2026, ZIP 98446; title drops 'Malstrain' ('Necromunda Genestealer Abomination Gang Warhammer') but image is this box (flagged) [Listing](https://www.walmart.com/ip/9860524947) |
 

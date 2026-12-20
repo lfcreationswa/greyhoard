@@ -2,7 +2,7 @@
 
 Orc & Goblin Tribes · Warhammer: The Old World · Battle March Army · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/orc-and-goblin-tribes-battle-march-army
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/orc-and-goblin-tribes-battle-march-army
 
 ## Verdict: GREAT VALUE
 
@@ -50,7 +50,7 @@ GREAT VALUE: 4.15 points per dollar at $144.50, 15% under MSRP. Numbers this str
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, separate Orc & Goblin kits and the Orc & Goblin Battalion only |
-| Cardhaus Games | $148.75 | In stock, product page checked Dec 17, 2026 [Listing](https://www.cardhaus.com/warhammer-the-old-world-orc-goblin-tribes-battle-march-army/) |
-| Not Just Gamin' | $144.50 | In stock, product page checked Dec 17, 2026 [Listing](https://notjustgamin.com/products/warhammer-the-old-world-orc-and-goblin-tribes-battle-march-army?variant=54086377406659) |
+| Cardhaus Games | $148.75 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/warhammer-the-old-world-orc-goblin-tribes-battle-march-army/) |
+| Not Just Gamin' | $144.50 | In stock, product page checked Dec 20, 2026 [Listing](https://notjustgamin.com/products/warhammer-the-old-world-orc-and-goblin-tribes-battle-march-army?variant=54086377406659) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

@@ -2,7 +2,7 @@
 
 Morathi's murder cults are a fast, fragile, melee-first army of witch aelves, snake-bodied Melusai and a Cauldron of Blood. Fifteen boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, with four warband boxes among them. Fragile elites make cohesion the deciding factor: units that cannot reach combat together waste their points. Warbands offer the cheapest way to test the aesthetic.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/daughters-of-khaine
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/daughters-of-khaine
 
 ## What is the best Daughters of Khaine box to start with?
 

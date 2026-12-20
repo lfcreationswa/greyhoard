@@ -2,7 +2,7 @@
 
 Norsca Rampagers (Norse) · Blood Bowl · Team Box · 2022 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-norse-team-norsca-rampagers
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-norse-team-norsca-rampagers
 
 ## Verdict: GOOD VALUE
 
@@ -46,7 +46,7 @@ GOOD VALUE: $47.95 is 17.3% under MSRP ($58.00). Solid math without needing ever
 |---|---|---|
 | Games Workshop | $58.00 | Last-verified MSRP, Team Box. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/blood-bowl-norse-team-2022) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $47.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2147971491/Norse-Team---Norsca-Rampagers) |
+| Noble Knight Games | $47.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2147971491/Norse-Team---Norsca-Rampagers) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted); no GBP figure verified (snippet/category figures not published) |
 | Walmart | $48.99 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Izzi's Gym, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/316107213) |
 

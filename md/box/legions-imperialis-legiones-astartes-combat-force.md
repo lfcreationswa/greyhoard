@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Combat Force · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-combat-force
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-combat-force
 
 ## Verdict: GREAT VALUE
 
@@ -59,7 +59,7 @@ GREAT VALUE: 7.13 points per dollar at $150.45, 11.5% under MSRP. Numbers this s
 | Noble Knight Games | - | No exact product page opened/verified Dec 10, 2026, no price/link published |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; GBP snippet-only, not verified/linked |
 | Walmart | - | No genuine exact listing surfaced, ZIP 98446, checked Dec 10, 2026 (near misses only) |
-| Brookhurst Hobbies | $150.45 | In stock, product page checked Dec 16, 2026 [Listing](https://brookhursthobbies.com/preorder-gw03-97-legions-imperialis-legiones-astartes-combat-force/) |
+| Brookhurst Hobbies | $150.45 | In stock, product page checked Dec 20, 2026 [Listing](https://brookhursthobbies.com/preorder-gw03-97-legions-imperialis-legiones-astartes-combat-force/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FT46VX4P?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

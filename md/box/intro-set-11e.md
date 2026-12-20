@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Starter Set · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/intro-set-11e
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/intro-set-11e
 
 ## Verdict: GOOD VALUE
 
@@ -44,8 +44,8 @@ GOOD VALUE: 3.07 points per dollar at $69.95, 13.6% under MSRP. Solid math witho
 |---|---|---|
 | Games Workshop | $81.00 | US MSRP baseline, no affiliate program (MSRP via Miniature Market retail line) [Listing](https://www.warhammer.com/en-US/shop/40k-introductory-set-2026-us-can-kr-eng) |
 | Miniature Market | $68.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 15, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Introductory-Set-2026/GW-40-04-2026) |
-| Noble Knight Games | $69.95 | In stock, product page checked Dec 15, 2026 [Listing](https://au.nobleknight.com/P/2148496179/Warhammer-40000---Introductory-Set) |
-| Element Games (UK) | £41.65 | In stock (10+ at check), UK price in GBP (RRP £49.00), checked Dec 15, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/warhammer-40000-armageddon/warhammer-40000-introductory-set-eng-) |
+| Noble Knight Games | $69.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148496179/Warhammer-40000---Introductory-Set) |
+| Element Games (UK) | £41.65 | In stock (10+ in stock at check), UK price in GBP (RRP £49.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/warhammer-40000-armageddon/warhammer-40000-introductory-set-eng-) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H9MBP1S3?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

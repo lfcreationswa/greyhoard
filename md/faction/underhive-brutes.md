@@ -2,11 +2,11 @@
 
 The Underhive Brutes of Necromunda, Ambots, Servitor Ogryns and other hired muscle any gang can field. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underhive-brutes
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underhive-brutes
 
 ## What is the best Underhive Brutes box to start with?
 
-The best-value Underhive Brutes box GreyHoard tracks right now is Necromunda: Luther Pattern Excavation Automata "Ambot", rated GOOD VALUE at $45.95, checked Dec 15, 2026. It contains 2 models. The cheapest current Underhive Brutes box is Necromunda: Jotunn H-Grade Servitor Ogryns at $42.50, checked Dec 17, 2026.
+The best-value Underhive Brutes box GreyHoard tracks right now is Necromunda: Luther Pattern Excavation Automata "Ambot", rated GOOD VALUE at $45.95, checked Dec 20, 2026. It contains 2 models. The cheapest current Underhive Brutes box is Necromunda: Jotunn H-Grade Servitor Ogryns at $42.50, checked Dec 20, 2026.
 
 2 decoded boxes across Necromunda. 2 with a tracked best price.
 

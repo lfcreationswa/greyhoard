@@ -2,7 +2,7 @@
 
 Space Wolves · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-champions-of-fenris
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-champions-of-fenris
 
 ## Verdict: GREAT VALUE
 

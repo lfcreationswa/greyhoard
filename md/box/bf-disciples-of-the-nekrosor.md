@@ -2,7 +2,7 @@
 
 Necrons · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-disciples-of-the-nekrosor
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-disciples-of-the-nekrosor
 
 ## Verdict: GREAT VALUE
 

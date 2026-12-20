@@ -2,7 +2,7 @@
 
 Legiones Astartes · Warhammer: The Horus Heresy · Battle Group · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-heavy-assault
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-heavy-assault
 
 ## Verdict: GOOD VALUE
 
@@ -43,9 +43,9 @@ GOOD VALUE: 43.8% under buying the contents separately ($216.99 against $386.00 
 
 | Retailer | Price | Note |
 |---|---|---|
-| Games Workshop | $255.00 | US MSRP baseline, no affiliate program. Sold out online at Games Workshop, checked Dec 12, 2026. [Listing](https://www.warhammer.com/en-US/shop/legions-astartes-heavy-assault-battle-group-2026) |
+| Games Workshop | $255.00 | In stock, product page checked Dec 20, 2026 [Listing](https://www.warhammer.com/en-US/shop/legions-astartes-heavy-assault-battle-group-2026) |
 | Miniature Market | $216.99 | In stock, product page checked Dec 14, 2026. This is the price used for the value math. [Listing](https://www.miniaturemarket.com/Warhammer-Horus-Heresy-Legiones-Astartes-Heavy-Assault-Battle-Group-New-Arrival/GW-31-185-2026) |
-| Noble Knight Games | $229.95 | Out of stock, last stocked Dec 9, 2026, not a live price; product page checked Dec 14, 2026 [Listing](https://www.nobleknight.com/P/2148558646/Heavy-Assault-Battle-Group) |
+| Noble Knight Games | $229.95 | Out of stock, last stocked Dec 9, 2026, not a live price; product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148558646/Heavy-Assault-Battle-Group) |
 | Element Games (UK) | - | Not listed right now |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR2WLC8W?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

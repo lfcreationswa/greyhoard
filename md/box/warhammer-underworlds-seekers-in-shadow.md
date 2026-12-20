@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Underworlds · Warband Bundle · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-seekers-in-shadow
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-seekers-in-shadow
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 Maggotkin of Nurgle · Warhammer Age of Sigmar · Battleforce · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-plaguesworn-host
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-plaguesworn-host
 
 ## Verdict: GREAT VALUE
 
@@ -51,7 +51,7 @@ GREAT VALUE: 4.19 points per dollar at $216.99, 14.9% under MSRP, and 40.4% unde
 | Miniature Market | $216.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Maggotkin-of-Nurgle-Battleforce-Plaguesworn-Host-New-Arrival/GW-71-831-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
-| Sabre Games | $229.46 | In stock, product page checked Dec 15, 2026 [Listing](https://www.sabregamesandcards.com/product-page/warhammer-age-of-sigmar-maggotkin-of-nurgle-battleforce-plaguesworn-host) |
+| Sabre Games | $229.46 | In stock, product page checked Dec 20, 2026 [Listing](https://www.sabregamesandcards.com/product-page/warhammer-age-of-sigmar-maggotkin-of-nurgle-battleforce-plaguesworn-host) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR2XLD13?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

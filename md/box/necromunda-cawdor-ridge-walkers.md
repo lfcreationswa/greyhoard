@@ -2,7 +2,7 @@
 
 House Cawdor · Necromunda · Vehicle Box · 2023 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-cawdor-ridge-walkers
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-cawdor-ridge-walkers
 
 ## Verdict: GOOD VALUE
 
@@ -45,8 +45,8 @@ GOOD VALUE: $46.75 is 15% under MSRP ($55.00). Solid math without needing every 
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (two searches; only Cawdor Redemptionists and unrelated books surfaced, held; not proven unlisted) |
-| Cardhaus Games | $48.13 | In stock, product page checked Dec 16, 2026 [Listing](https://www.cardhaus.com/necromunda-cawdor-ridge-walkers/?setCurrencyId=1) |
-| Herrick Games | $46.75 | In stock, product page checked Dec 16, 2026 [Listing](https://herrickgames.com/collections/necromunda/products/necromunda-cawdor-ridge-walkers) |
+| Cardhaus Games | $48.13 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/necromunda-cawdor-ridge-walkers/?setCurrencyId=1) |
+| Herrick Games | $46.75 | In stock, product page checked Dec 20, 2026 [Listing](https://herrickgames.com/collections/necromunda/products/necromunda-cawdor-ridge-walkers) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0BZPNMCJW?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

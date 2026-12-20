@@ -2,7 +2,7 @@
 
 Underhive Brutes · Necromunda · Reinforcement Box · 2020 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-jotunn-h-grade-servitor-ogryns
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-jotunn-h-grade-servitor-ogryns
 
 ## Verdict: GOOD VALUE
 
@@ -45,10 +45,10 @@ GOOD VALUE: $42.50 is 15% under MSRP ($50.00). Solid math without needing every 
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (only other Necromunda gang/reinforcement boxes surfaced, held as wrong SKUs; not proven unlisted) |
-| Castle of Games | $50.00 | In stock, product page checked Dec 17, 2026 [Listing](https://castleofgames.com/products/jotunn-h-grade-industrial-servitor-ogryns) |
-| Warpfire Minis | $42.50 | In stock, product page checked Dec 17, 2026 [Listing](https://warpfireminis.com/jotunn-h-grade-industrial-servitor-ogryns/) |
-| Flipside Gaming | $42.50 | Out of stock right now, last-seen price, product page checked Dec 17, 2026 [Listing](https://flipsidegaming.com/products/jotunn-h-grade-servitor-ogryns-necromunda) |
-| Tabletop Heaven | $42.50 | Out of stock right now, last-seen price, product page checked Dec 17, 2026 [Listing](https://tabletopheaven.com/collections/necromunda-inv/products/jotunn-h-grade-servitor-ogryns) |
+| Castle of Games | $50.00 | In stock, product page checked Dec 20, 2026 [Listing](https://castleofgames.com/products/jotunn-h-grade-industrial-servitor-ogryns) |
+| Warpfire Minis | $42.50 | In stock, product page checked Dec 20, 2026 [Listing](https://warpfireminis.com/jotunn-h-grade-industrial-servitor-ogryns/) |
+| Flipside Gaming | $42.50 | Out of stock right now, last-seen price, product page checked Dec 20, 2026 [Listing](https://flipsidegaming.com/products/jotunn-h-grade-servitor-ogryns-necromunda) |
+| Tabletop Heaven | $42.50 | Out of stock right now, last-seen price, product page checked Dec 20, 2026 [Listing](https://tabletopheaven.com/collections/necromunda-inv/products/jotunn-h-grade-servitor-ogryns) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B08GJ453P4?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

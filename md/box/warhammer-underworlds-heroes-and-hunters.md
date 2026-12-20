@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Underworlds · Warband Bundle · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-heroes-and-hunters
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-heroes-and-hunters
 
 ## Verdict: GOOD VALUE
 

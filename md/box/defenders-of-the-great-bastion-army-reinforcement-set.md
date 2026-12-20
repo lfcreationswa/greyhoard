@@ -2,7 +2,7 @@
 
 Grand Cathay · Warhammer: The Old World · Army Reinforcement Set · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/defenders-of-the-great-bastion-army-reinforcement-set
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/defenders-of-the-great-bastion-army-reinforcement-set
 
 ## Verdict: POOR VALUE
 
@@ -50,8 +50,8 @@ POOR VALUE: only 2.59 points per dollar at $182.75, 15% under MSRP, and 43.4% un
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | - | No genuine exact listing at ZIP 98446, checked Dec 10, 2026, no genuine exact listing surfaced |
-| Brookhurst Hobbies | $182.75 | In stock, product page checked Dec 15, 2026 [Listing](https://brookhursthobbies.com/preorder-gw06-213-the-old-world-grand-cathay-defenders-of-the-great-bastion-army-reinforcement-set/) |
-| Nexus Tabletop Games | $215.00 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nexustabletopgames.com/products/warhammer-the-old-world-defender-of-the-great-bastion-army-reinforcement-set) |
+| Brookhurst Hobbies | $182.75 | In stock, product page checked Dec 20, 2026 [Listing](https://brookhursthobbies.com/preorder-gw06-213-the-old-world-grand-cathay-defenders-of-the-great-bastion-army-reinforcement-set/) |
+| Nexus Tabletop Games | $215.00 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nexustabletopgames.com/products/warhammer-the-old-world-defender-of-the-great-bastion-army-reinforcement-set) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GPS6FLGF?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

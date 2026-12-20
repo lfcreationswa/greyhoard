@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Launch Box · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-11e
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-11e
 
 ## Verdict: GREAT VALUE
 

@@ -2,7 +2,7 @@
 
 Lumineth Realm-lords · Warhammer Age of Sigmar · Battleforce · 2026 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-iliathan-warhost
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-iliathan-warhost
 
 ## Verdict: GREAT VALUE
 
@@ -48,7 +48,7 @@ GREAT VALUE: 4.61 points per dollar at $214.95, 14% under MSRP, and 43.1% under 
 |---|---|---|
 | Games Workshop | $250.00 | Launch MSRP, Battletome-wave 2026 Battleforce, while stocks last, while stocks last and now discontinued. No affiliate program |
 | Miniature Market | - | Not listed, no exact product page found in targeted search Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $214.95 | In stock (new) Dec 10, 2026. Checked Dec 13, 2026. [Listing](https://www.nobleknight.com/P/2148411028/Battleforce---Iliathan-Warhost) |
+| Noble Knight Games | $214.95 | In stock (new) Dec 10, 2026. Checked Dec 20, 2026. [Listing](https://www.nobleknight.com/P/2148411028/Battleforce---Iliathan-Warhost) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
 | Walmart | $216.75 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 18, 2026, ZIP 98446; listing title misspells Iliathan as 'Ilithan' [Listing](https://www.walmart.com/ip/19624003688) |
 

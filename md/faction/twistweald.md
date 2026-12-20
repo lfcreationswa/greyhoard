@@ -2,7 +2,7 @@
 
 The Twistweald, Sylvaneth tree-spirits of the Briar and Bone expansion, a Warcry warband that doubles as a Sylvaneth unit in Age of Sigmar. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/twistweald
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/twistweald
 
 2 decoded boxes across Warcry. 1 with a tracked best price.
 

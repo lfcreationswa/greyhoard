@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Formation · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legion-fast-attack
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legion-fast-attack
 
 ## Verdict: GREAT VALUE
 
@@ -46,7 +46,7 @@ GREAT VALUE: 5.55 points per dollar at $45.95, 13.3% under MSRP. Numbers this st
 |---|---|---|
 | Games Workshop | $53.00 | Launch/last-verified MSRP, Formation box (epic scale, no rules). No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/legions-imperialis-legion-fast-attack-2024) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $45.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148141964/Legion-Fast-Attack?SS=USD) |
+| Noble Knight Games | $45.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148141964/Legion-Fast-Attack?SS=USD) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
 | Walmart | $50.40 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5761118735) |
 

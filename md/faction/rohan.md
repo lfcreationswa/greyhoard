@@ -2,7 +2,7 @@
 
 The horse-lords of the Riddermark in the Middle-earth Strategy Battle Game, Warriors of Rohan and the princes of the House of Eorl against the Hill Tribes of Dunland. Middle-earth points are true army points in their own system, never mixed into other games' rankings.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/rohan
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/rohan
 
 ## What is the best Rohan box to start with?
 

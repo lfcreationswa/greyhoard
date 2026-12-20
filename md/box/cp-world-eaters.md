@@ -2,7 +2,7 @@
 
 World Eaters · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-world-eaters
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-world-eaters
 
 ## Verdict: GOOD VALUE
 
@@ -47,8 +47,8 @@ Combat Patrol: World Eaters is 485 points from 22 models, rated GOOD VALUE at $1
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-world-eaters-2025) |
 | Miniature Market | $150.99 | In stock, product page checked Dec 14, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-world-eaters-gw-73-672.html) |
-| Noble Knight Games | $153.95 | Out of stock, last stocked Sep 29, 2026, not a live price. Checked Dec 14, 2026. [Listing](https://www.nobleknight.com/P/2148298725/Combat-Patrol---World-Eaters) |
-| Element Games (UK) | £92.65 | In stock (4 at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-world-eaters) |
+| Noble Knight Games | $153.95 | Out of stock, last stocked Sep 29, 2026, not a live price. Checked Dec 20, 2026. [Listing](https://www.nobleknight.com/P/2148298725/Combat-Patrol---World-Eaters) |
+| Element Games (UK) | £92.65 | In stock (6 in stock at check), UK price in GBP (RRP £109.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-world-eaters) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F5X8GV4B?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

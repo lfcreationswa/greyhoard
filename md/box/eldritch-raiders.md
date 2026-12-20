@@ -2,7 +2,7 @@
 
 Aeldari Corsairs · Warhammer 40,000 · Battleforce · 2026 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/eldritch-raiders
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/eldritch-raiders
 
 ## Verdict: POOR VALUE
 
@@ -44,9 +44,9 @@ POOR VALUE: only 2.25 points per dollar at $219.95, 13.7% under MSRP, and 33.1% 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $255.00 | Launch MSRP, one production run, while stocks last and now discontinued. No affiliate program |
-| Miniature Market | $216.99 | Out of stock, product page checked Dec 13, 2026; last-seen price, not a live price [Listing](https://www.miniaturemarket.com/Warhammer-40K-Aeldari-Battleforce-Eldritch-Raiders/GW-46-78-2026) |
-| Noble Knight Games | $219.95 | In stock, product page checked Dec 13, 2026 [Listing](https://www.nobleknight.com/P/2148414877/Eldritch-Raiders?awid=1576) |
-| Element Games (UK) | £136.00 | In stock, 10+ in stock, UK price in GBP (RRP £160.00), checked Dec 13, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/army-boxes/aeldari-eldritch-raiders) |
+| Miniature Market | $216.99 | Out of stock, product page checked Dec 20, 2026; last-seen price, not a live price [Listing](https://www.miniaturemarket.com/Warhammer-40K-Aeldari-Battleforce-Eldritch-Raiders/GW-46-78-2026) |
+| Noble Knight Games | $219.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148414877/Eldritch-Raiders?awid=1576) |
+| Element Games (UK) | £136.00 | In stock (10+ in stock at check), UK price in GBP (RRP £160.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/army-boxes/aeldari-eldritch-raiders) |
 | Walmart | $223.96 | In stock (Walmart Marketplace Seller): Fun Times, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/19674555048) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GMKVYZWQ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

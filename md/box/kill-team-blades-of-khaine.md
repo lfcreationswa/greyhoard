@@ -2,7 +2,7 @@
 
 Aeldari · Kill Team · Kill Team · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-blades-of-khaine
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-blades-of-khaine
 
 ## Verdict: GOOD VALUE
 
@@ -43,7 +43,7 @@ GOOD VALUE: $71.40 is 15% under MSRP ($84.00). Solid math without needing every 
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, targeted searches returned no Blades of Khaine team box |
-| Cardhaus Games | $71.40 | In stock, product page checked Dec 16, 2026 [Listing](https://www.cardhaus.com/warhammer-40k-kill-team-blades-of-khaine/) |
+| Cardhaus Games | $71.40 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/warhammer-40k-kill-team-blades-of-khaine/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DPMYCXRS?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

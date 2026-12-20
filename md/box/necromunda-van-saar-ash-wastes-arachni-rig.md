@@ -2,7 +2,7 @@
 
 House Van Saar · Necromunda · Vehicle Box · 2023 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-ash-wastes-arachni-rig
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-ash-wastes-arachni-rig
 
 ## Verdict: FAIR VALUE
 

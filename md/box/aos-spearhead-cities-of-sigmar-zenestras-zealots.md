@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-cities-of-sigmar-zenestras-zealots
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-cities-of-sigmar-zenestras-zealots
 
 ## Verdict: GOOD VALUE
 
@@ -46,7 +46,7 @@ GOOD VALUE: 44.9% under buying the contents separately ($132.60 against $240.50 
 | Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Spearhead-Cities-of-Sigmar-Zenestra-s-Zealots/GW-70-863-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026, no GBP price published. Not used in USD value math. |
-| Cardhaus Games | $132.60 | In stock, product page checked Dec 15, 2026 [Listing](https://www.cardhaus.com/warhammer-aos-cities-of-sigmar-spearhead-zenestra-s-zealots/) |
+| Cardhaus Games | $132.60 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/warhammer-aos-cities-of-sigmar-spearhead-zenestra-s-zealots/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H1DJ82RD?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

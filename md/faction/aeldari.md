@@ -2,11 +2,11 @@
 
 Older sculpts mixed with superb new kits define the Aeldari range: fast, specialised Aspect Warriors where each unit has one job. Ten boxes are catalogued across Warhammer 40,000 and Kill Team, including Combat Patrols, Battleboxes and Start Collecting sets. Check exactly which generation of kit is inside before trusting the points math. Specialisation cuts both ways, because a box of mismatched Aspects fields poorly.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari
 
 ## What is the best Aeldari box to start with?
 
-The best-value Aeldari box GreyHoard tracks right now is Kill Team: Blades of Khaine, rated GOOD VALUE at $71.40, checked Dec 16, 2026. It contains 10 models.
+The best-value Aeldari box GreyHoard tracks right now is Kill Team: Blades of Khaine, rated GOOD VALUE at $71.40, checked Dec 20, 2026. It contains 10 models.
 
 10 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 

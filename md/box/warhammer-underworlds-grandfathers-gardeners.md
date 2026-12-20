@@ -2,7 +2,7 @@
 
 Maggotkin of Nurgle · Warhammer Underworlds · Warband Box · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-grandfathers-gardeners
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-grandfathers-gardeners
 
 ## Verdict: FAIR VALUE
 
@@ -45,10 +45,10 @@ FAIR VALUE: $39.95 is 11.2% under MSRP ($45.00), priced about where its contents
 |---|---|---|
 | Games Workshop | $45.00 | Launch = last-verified MSRP carried, Warband Box (requires Embergard core + a Rivals deck). No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/warhammer-underworlds-grandfathers-gardeners-2024) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $39.95 | In stock, product page checked Dec 17, 2026 [Listing](https://au.nobleknight.com/P/2148252166/Grandfathers-Gardeners) |
+| Noble Knight Games | $39.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148252166/Grandfathers-Gardeners) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact listing surfaced Dec 10, 2026, ZIP 98446 (checked; results were other Underworlds boxes) |
-| Cardhaus Games | $41.65 | In stock, product page checked Dec 17, 2026 [Listing](https://www.cardhaus.com/warhammer-underworlds-grandfathers-gardeners/) |
+| Cardhaus Games | $41.65 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/warhammer-underworlds-grandfathers-gardeners/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DNFPBXNK?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

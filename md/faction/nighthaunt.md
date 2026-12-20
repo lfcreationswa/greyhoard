@@ -2,11 +2,11 @@
 
 Nagash's spectral processions are an army of ghosts: fast, fragile in isolation, and reliant on stacking debuffs and returning slain models. Eight boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, from Spearheads to warbands. Spearhead has no points system, so those boxes are judged on cost per model and discount. The larger Battleforces reward players who want the horde end of the range.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/nighthaunt
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/nighthaunt
 
 ## What is the best Nighthaunt box to start with?
 
-The best-value Nighthaunt box GreyHoard tracks right now is Battleforce: Court of the Undying King, rated GREAT VALUE at $216.75, checked Dec 15, 2026. It contains 33 models. The cheapest current Nighthaunt box is Warhammer Underworlds: Revenants of the Realms at $89.25, checked Dec 18, 2026.
+The best-value Nighthaunt box GreyHoard tracks right now is Battleforce: Court of the Undying King, rated GREAT VALUE at $216.75, checked Dec 20, 2026. It contains 33 models. The cheapest current Nighthaunt box is Warhammer Underworlds: Revenants of the Realms at $89.25, checked Dec 18, 2026.
 
 8 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 3 with a tracked best price.
 

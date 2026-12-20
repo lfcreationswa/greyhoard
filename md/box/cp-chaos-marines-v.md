@@ -2,7 +2,7 @@
 
 Chaos Space Marines · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-chaos-marines-v
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-chaos-marines-v
 
 ## Verdict: FAIR VALUE
 
@@ -46,9 +46,9 @@ Combat Patrol: Chaos Space Marines is 400 points from 26 models, rated FAIR VALU
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-chaos-space-marines-2024) |
-| Cardhaus Games | $150.45 | NEW, in stock, product page opened Dec 15, 2026. This is the price used for the value math. [Listing](https://www.cardhaus.com/warhammer-40k-combat-patrol-chaos-space-marines/?setCurrencyId=1) |
+| Cardhaus Games | $150.45 | NEW, in stock, product page opened Dec 20, 2026. This is the price used for the value math. [Listing](https://www.cardhaus.com/warhammer-40k-combat-patrol-chaos-space-marines/?setCurrencyId=1) |
 | Miniature Market | - | Not listed right now (their search showed only a different “Iron Warriors” patrol variant) |
-| Noble Knight Games | $145.95, USED ONLY | In stock but USED only, not used as the price basis; a new copy was not available. Checked Dec 15, 2026. [Listing](https://www.nobleknight.com/P/2148143415) |
+| Noble Knight Games | $145.95, USED ONLY | In stock but USED only, not used as the price basis; a new copy was not available. Checked Dec 20, 2026. [Listing](https://www.nobleknight.com/P/2148143415) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D3HZ2SG2?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

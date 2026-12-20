@@ -2,7 +2,7 @@
 
 Zharr-Naggrund Ziggurats (Chaos Dwarf) · Blood Bowl · Team Box · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-chaos-dwarf-team-zharr-naggrund-ziggurats
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-chaos-dwarf-team-zharr-naggrund-ziggurats
 
 ## Verdict: GOOD VALUE
 
@@ -45,7 +45,7 @@ GOOD VALUE: $47.18 is 18.7% under MSRP ($58.00). Solid math without needing ever
 |---|---|---|
 | Games Workshop | $58.00 | Last-verified MSRP, Team Box. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/blood-bowl-chaos-dwarf-team-2024) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $47.95 | In stock, new copy, product page checked Dec 16, 2026 [Listing](https://uk.nobleknight.com/P/2148200911/Chaos-Dwarf-Team---The-Zharr-Naggrund-Ziggurats?SS=GBP) |
+| Noble Knight Games | $47.95 | In stock, new copy, product page checked Dec 20, 2026 [Listing](https://uk.nobleknight.com/P/2148200911/Chaos-Dwarf-Team---The-Zharr-Naggrund-Ziggurats?SS=GBP) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category evidence not published) |
 | Walmart | $47.18 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/12758968614) |
 

@@ -2,7 +2,7 @@
 
 Idoneth Deepkin · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-idoneth-tide-guard
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-idoneth-tide-guard
 
 ## Verdict: GREAT VALUE
 
@@ -44,7 +44,7 @@ GREAT VALUE: 46.9% under buying the contents separately ($127.51 against $240.00
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-WW/shop/spearhead-idoneth-deepkin-akhelian-tide-guard-2025) |
 | Miniature Market | $132.99 | In stock, product page checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-idoneth-deepkin-akhelian-tide-guard-gw-70-873.html) |
 | Noble Knight Games | - | Out of stock, no price right now |
-| Element Games (UK) | £80.76 | In stock (6 at check), UK price in GBP (RRP £95.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/board-games/strategy-city-building/games-workshop/new-warhammer-age-of-sigmar/forces-of-order-/idoneth-deepkin/spearhead-idoneth-deepkin-akhelian-tide-guard) |
+| Element Games (UK) | £80.76 | In stock (5 in stock at check), UK price in GBP (RRP £95.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/board-games/strategy-city-building/games-workshop/new-warhammer-age-of-sigmar/forces-of-order-/idoneth-deepkin/spearhead-idoneth-deepkin-akhelian-tide-guard) |
 | Walmart | $127.51 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/17285506692) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FG32D2KZ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

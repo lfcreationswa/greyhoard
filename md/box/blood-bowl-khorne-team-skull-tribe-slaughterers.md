@@ -2,7 +2,7 @@
 
 Skull-tribe Slaughterers (Khorne) · Blood Bowl · Team Box · 2021 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-khorne-team-skull-tribe-slaughterers
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-khorne-team-skull-tribe-slaughterers
 
 ## Verdict: GOOD VALUE
 

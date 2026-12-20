@@ -2,11 +2,11 @@
 
 The Norsca Rampagers Norse team, Raider Linemen, Berserkers, Ulfwereners, Valkyries and both Beer Boar roster players; the Yhetee is a separate purchase. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/norsca-rampagers
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/norsca-rampagers
 
 ## What is the best Norsca Rampagers (Norse) box to start with?
 
-The best-value Norsca Rampagers (Norse) box GreyHoard tracks right now is Norse Team — Norsca Rampagers, rated GOOD VALUE at $47.95, checked Dec 15, 2026. It contains 14 models and 920,000 points.
+The best-value Norsca Rampagers (Norse) box GreyHoard tracks right now is Norse Team — Norsca Rampagers, rated GOOD VALUE at $47.95, checked Dec 20, 2026. It contains 14 models and 920,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

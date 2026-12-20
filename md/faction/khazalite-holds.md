@@ -2,11 +2,11 @@
 
 The duardin holds of the Mortal Realms, launched as their own faction in 2026, Hjulda Drakkblud, Clanshield infantry, Gholem constructs and Oathkeeper artillery. The launch Army Set builds the complete Drakkblud's Clanguard Spearhead force; Spearhead has no points, so its boxes are judged on cost per model, discount vs MSRP and separate-kit saving.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/khazalite-holds
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/khazalite-holds
 
 ## What is the best Khazalite Holds box to start with?
 
-The best-value Khazalite Holds box GreyHoard tracks right now is Khazalite Holds Army Set, rated GOOD VALUE at $178.50, checked Dec 16, 2026. It contains 15 models.
+The best-value Khazalite Holds box GreyHoard tracks right now is Khazalite Holds Army Set, rated GOOD VALUE at $178.50, checked Dec 20, 2026. It contains 15 models.
 
 1 decoded boxes across Warhammer Age of Sigmar. 1 with a tracked best price.
 

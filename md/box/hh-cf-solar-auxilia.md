@@ -2,7 +2,7 @@
 
 Solar Auxilia · Warhammer: The Horus Heresy · Combat Force · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-cf-solar-auxilia
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-cf-solar-auxilia
 
 ## Verdict: GOOD VALUE
 
@@ -45,7 +45,7 @@ GOOD VALUE: 38.3% under buying the contents separately ($150.45 against $244.00 
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program (GW product page, opened Dec 12, 2026). Launched 4 Oct 2025 at $170; now $177 after the price rise [Listing](https://www.warhammer.com/en-US/shop/horus-heresy-solar-auxilia-combat-force-2025) |
 | Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-Horus-Heresy-Combat-Force-Solar-Auxilia-New-Arrival/GW-31-137) |
 | Noble Knight Games | - | No 28mm Noble Knight product page for this box was found in repeated searches, no Noble Knight price is quoted for this box |
-| Element Games (UK) | £92.65 | In stock (7 at check), UK price in GBP (RRP £109.00), checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/games-workshop/horus-heresy-miniatures/horus-heresy-solar-auxilia-combat-force) |
+| Element Games (UK) | £92.65 | In stock (7 in stock at check), UK price in GBP (RRP £109.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/games-workshop/horus-heresy-miniatures/horus-heresy-solar-auxilia-combat-force) |
 | Walmart | $150.45 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/18135510601) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FRB4DTTB?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

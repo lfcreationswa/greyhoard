@@ -2,7 +2,7 @@
 
 Adepta Sororitas · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-celestian-insidiants
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-celestian-insidiants
 
 ## Verdict: FAIR VALUE
 
@@ -39,7 +39,7 @@ FAIR VALUE: $64.95 is 9.8% under MSRP ($72.00), priced about where its contents 
 |---|---|---|
 | Games Workshop | $72.00 | Current US MSRP (launch price in the notes), Standalone kill team. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/kill-team-celestian-insidiants-2026) |
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $64.95 | In stock, product page checked Dec 16, 2026 [Listing](https://au.nobleknight.com/P/2148467613/Celestian-Insidiants) |
+| Noble Knight Games | $64.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148467613/Celestian-Insidiants) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | $72.00 | Seller Little Big Wars LLC (Walmart Marketplace Seller), checked Dec 18, 2026, genuine exact listing, in stock at ZIP 98446 Dec 18, 2026 (connector search + get_product_details); at current MSRP [Listing](https://www.walmart.com/ip/20251704003) |
 

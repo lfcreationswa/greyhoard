@@ -2,7 +2,7 @@
 
 Middenheim Maulers (Old World Alliance) · Blood Bowl · Team Box · 2023 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-old-world-alliance-team-middenheim-maulers
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-old-world-alliance-team-middenheim-maulers
 
 ## Verdict: GOOD VALUE
 
@@ -50,7 +50,7 @@ GOOD VALUE: $49.30 is 15% under MSRP ($58.00). Solid math without needing every 
 |---|---|---|
 | Games Workshop | $58.00 | Last-verified MSRP, Team Box. No affiliate program |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $52.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148063045/Old-World-Alliance-Team--The-Middenheim-Maulers) |
+| Noble Knight Games | $52.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148063045/Old-World-Alliance-Team--The-Middenheim-Maulers) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $49.30 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5090514600) |
 

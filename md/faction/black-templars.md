@@ -2,7 +2,7 @@
 
 The eternal crusade fields close-combat Marines in tabards: Sword Brethren, Crusader Squads and character-led charges rather than gunlines. Only three boxes are catalogued, two Combat Patrols and an Army Box, so choice is narrow and each verdict carries weight. Melee armies live or die on delivery, so check what transport or deep-strike support a box includes. A cheap box of footslogging crusaders can be poor value in practice.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/black-templars
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/black-templars
 
 ## What is the best Black Templars box to start with?
 

@@ -2,20 +2,20 @@
 
 Fyreslayers · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-fyreslayers-magmic-fyrd
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-fyreslayers-magmic-fyrd
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 46.3% under buying the contents separately ($132.60 against $247.00 in separate kits), 15% under MSRP. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 46.2% under buying the contents separately ($132.99 against $247.00 in separate kits), 14.7% under MSRP. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 16 |
 | Points | n/a for this game or mode |
 | Games Workshop MSRP | $156.00 |
-| Best tracked price | $132.60 |
-| Discount vs MSRP | 15.0% |
-| Cost per model | $8.29 |
+| Best tracked price | $132.99 |
+| Discount vs MSRP | 14.7% |
+| Cost per model | $8.31 |
 | Buying contents separately | $247.00 |
 | Faction | [Fyreslayers](https://greyhoard.com/faction/fyreslayers.md) |
 
@@ -45,7 +45,7 @@ GREAT VALUE: 46.3% under buying the contents separately ($132.60 against $247.00
 | Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Spearhead-Magmic-Fyrd-New-Arrival/GW-84-71-2026) |
 | Noble Knight Games | - | Not verified, no verified Noble Knight price is published for this box |
 | Element Games (UK) | £80.75 | Stock on the way, dispatch due Dec 18, 2026; UK price in GBP, checked Dec 15, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/games-workshop/new-warhammer-age-of-sigmar/spearhead-magmic-fyrd) |
-| Golden Rhino Games | $132.60 | In stock, product page checked Dec 15, 2026 [Listing](https://goldenrhinogames.com/products/spearhead-magmic-fyrd) |
+| Golden Rhino Games | $132.60 | Out of stock right now, last-seen price, product page checked Dec 20, 2026. [Listing](https://goldenrhinogames.com/products/spearhead-magmic-fyrd) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HQ5F943V?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -2,7 +2,7 @@
 
 Brionne Barons (Bretonnian) · Blood Bowl · Boxed Game · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-third-season-edition
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-third-season-edition
 
 ## Verdict: FAIR VALUE
 
@@ -49,7 +49,7 @@ FAIR VALUE: $128.99 is 14.6% under MSRP ($151.00), priced about where its conten
 |---|---|---|
 | Games Workshop | $151.00 | Last-verified MSRP, Boxed Game. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/blood-bowl-third-season-edition-2025-eng) |
 | Miniature Market | $128.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/gw-200-01.html) |
-| Noble Knight Games | $130.95 | In stock, product page checked Dec 15, 2026 [Listing](https://www.nobleknight.com/P/2148370844/Blood-Bowl-3rd-Season-Edition) |
+| Noble Knight Games | $130.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148370844/Blood-Bowl-3rd-Season-Edition) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact listing surfaced Dec 10, 2026, ZIP 98446 (adjacent team/rulebook listings only) |
 

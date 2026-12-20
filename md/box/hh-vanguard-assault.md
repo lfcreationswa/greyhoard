@@ -2,7 +2,7 @@
 
 Legiones Astartes · Warhammer: The Horus Heresy · Battle Group · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-vanguard-assault
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-vanguard-assault
 
 ## Verdict: GOOD VALUE
 
@@ -47,7 +47,7 @@ GOOD VALUE: 44.6% under buying the contents separately ($229.95 against $414.75 
 | Games Workshop | $255.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/legions-astartes-vanguard-assault-battle-group-2026) |
 | Miniature Market | $216.99 | OUT OF STOCK right now, last-seen price, not the live price used for the value math. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-Horus-Heresy-Legiones-Astartes-Vanguard-Assault-Battle-Group-New-Arrival/GW-31-186-2026) |
 | Noble Knight Games | $229.95 | Out of stock, last stocked Dec 11, 2026, not a live price; product page checked Dec 14, 2026 [Listing](https://www.nobleknight.com/P/2148558638/Vanguard-Assault-Battle-Group) |
-| Element Games (UK) | £144.00 | No longer distributed to Element Games, Games Workshop direct only; UK price in GBP, checked Dec 14, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/horus-heresy-miniatures/horus-heresy-legiones-astartes-vanguard-assault-battle-group) |
+| Element Games (UK) | £144.00 | No longer distributed to Element Games, Games Workshop direct only; UK price in GBP, checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/horus-heresy-miniatures/horus-heresy-legiones-astartes-vanguard-assault-battle-group) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR39PCDS?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

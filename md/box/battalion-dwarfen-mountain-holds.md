@@ -2,7 +2,7 @@
 
 Dwarfen Mountain Holds · Warhammer: The Old World · Battalion · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-dwarfen-mountain-holds
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-dwarfen-mountain-holds
 
 ## Verdict: GOOD VALUE
 
@@ -48,7 +48,7 @@ GOOD VALUE: 3.91 points per dollar at $170.00, 4.8% under MSRP, and 43.3% under 
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | $170.00 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/8268459010) |
-| CMO Games | $170.00 | In stock, product page checked Dec 15, 2026 [Listing](https://cmogames.com/battalion-dwarfen-mountain-holds/) |
+| CMO Games | $170.00 | In stock, product page checked Dec 20, 2026 [Listing](https://cmogames.com/battalion-dwarfen-mountain-holds/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D9H3TWRW?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

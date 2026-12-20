@@ -2,7 +2,7 @@
 
 Necrons · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necron-host
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necron-host
 
 ## Verdict: FAIR VALUE
 
@@ -46,7 +46,7 @@ FAIR VALUE: 2.84 points per dollar at $225.25, 15% under MSRP, and 34.5% under b
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $265.00 | Current MSRP, launched at $255 on Jul 11, 2026 and repriced to $265 by Dec 2026. Only available while stocks last. No affiliate program |
-| Miniature Market | $225.99 | In stock, product page checked Dec 13, 2026 (retail $265.00) [Listing](https://www.miniaturemarket.com/Warhammer-40K-Battleforce-Necron-Host/GW-49-71-2026) |
+| Miniature Market | $225.99 | In stock, product page checked Dec 20, 2026 (retail $265.00) [Listing](https://www.miniaturemarket.com/Warhammer-40K-Battleforce-Necron-Host/GW-49-71-2026) |
 | Noble Knight Games | $229.95 | In stock, product page checked Dec 19, 2026 [Listing](https://www.nobleknight.com/P/2148490415/Battleforce---Necron-Host) |
 | Element Games (UK) | £132.00 | In stock (10+ In Stock. Dispatch due: Today at check), UK price in GBP (RRP £165.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://www.elementgames.co.uk/warhammer-40k/battleforce-necron-host) |
 | Walmart | $225.25 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/20650660464) |

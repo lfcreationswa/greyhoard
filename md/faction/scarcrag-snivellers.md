@@ -2,11 +2,11 @@
 
 The Scarcrag Snivellers Goblin team, twelve multi-part Goblin Linemen, with Trolls and Secret Weapons as separate purchases. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/scarcrag-snivellers
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/scarcrag-snivellers
 
 ## What is the best Scarcrag Snivellers (Goblin) box to start with?
 
-The best-value Scarcrag Snivellers (Goblin) box GreyHoard tracks right now is Goblin Team — Scarcrag Snivellers, rated GOOD VALUE at $49.30, checked Dec 15, 2026. It contains 12 models and 480,000 points.
+The best-value Scarcrag Snivellers (Goblin) box GreyHoard tracks right now is Goblin Team — Scarcrag Snivellers, rated GOOD VALUE at $49.30, checked Dec 20, 2026. It contains 12 models and 480,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

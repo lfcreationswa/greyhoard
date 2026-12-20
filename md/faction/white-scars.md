@@ -2,7 +2,7 @@
 
 For the Khan! Chogoris rides to war at full throttle, Suboden Khan on his grav-bike Thunder, Outriders on the flank, and Assault Intercessors delivered by Impulsor. Ten models, all momentum.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/white-scars
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/white-scars
 
 2 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Legiones Astartes · Warhammer: The Horus Heresy · Combat Force · 2025 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-cf-legiones-astartes
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-cf-legiones-astartes
 
 ## Verdict: GOOD VALUE
 
@@ -44,8 +44,8 @@ GOOD VALUE: 43.6% under buying the contents separately ($150.99 against $267.50 
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program (GW US Start Here page, opened Dec 12, 2026). Launched 4 Oct 2025 at $170; now $177 after the price rise [Listing](https://www.warhammer.com/en-US/shop/horus-heresy-legiones-astartes-combat-force-2025) |
 | Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 15, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-Horus-Heresy-Combat-Force-Legiones-Astartes/GW-31-140) |
-| Noble Knight Games | $139.95, used copy only | Used copy only (VG+/Mint, 1 left), a secondary-market price, never published here as a retail price; no new copy verified. Checked Dec 15, 2026. [Listing](https://www.nobleknight.com/P/2148352426/Combat-Force---Legiones-Astartes) |
-| Element Games (UK) | £92.65 | In stock (4 at check), UK price in GBP (RRP £109.00), checked Dec 15, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/horus-heresy-miniatures/horus-heresy-legiones-astartes-combat-force) |
+| Noble Knight Games | $139.95, used copy only | Out of stock right now (last stocked Dec 19, 2026); previously used copy only, a secondary-market price, never published here as a retail price; no new copy verified. Checked Dec 20, 2026. [Listing](https://www.nobleknight.com/P/2148352426/Combat-Force---Legiones-Astartes) |
+| Element Games (UK) | £92.65 | In stock (4 in stock at check), UK price in GBP (RRP £109.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/horus-heresy-miniatures/horus-heresy-legiones-astartes-combat-force) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FRB23KQV?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

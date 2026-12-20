@@ -2,11 +2,11 @@
 
 The Palanite Enforcers, Necromunda's hive law enforcement, with Subjugators as the heavy arm. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/palanite-enforcers
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/palanite-enforcers
 
 ## What is the best Palanite Enforcers box to start with?
 
-The best-value Palanite Enforcers box GreyHoard tracks right now is Necromunda: Palanite Justicars, rated GOOD VALUE at $37.95, checked Dec 17, 2026. It contains 5 models.
+The best-value Palanite Enforcers box GreyHoard tracks right now is Necromunda: Palanite Justicars, rated GOOD VALUE at $37.95, checked Dec 20, 2026. It contains 5 models.
 
 5 decoded boxes across Necromunda. 5 with a tracked best price.
 

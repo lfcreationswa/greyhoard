@@ -2,7 +2,7 @@
 
 Disciples of Tzeentch · Warhammer Age of Sigmar · Regiment of Renown · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/seekers-of-silver
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/seekers-of-silver
 
 ## Verdict: GREAT VALUE
 
@@ -41,7 +41,7 @@ GREAT VALUE: 4.58 points per dollar at $82.88, 15% under MSRP. Numbers this stro
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $97.50 | MSRP baseline, limited Regiment of Renown, while stocks last. No affiliate program. MSRP corrected Dec 11, 2026, see the Corrections Log. |
-| Miniature Market | $82.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Disciples-of-Tzeentch-Seekers-of-Silver/GW-83-108-2026) |
+| Miniature Market | $82.99 | In stock, product page checked Dec 20, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Disciples-of-Tzeentch-Seekers-of-Silver/GW-83-108-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); used copies never priced |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified Not used in USD value math. |
 | Walmart | $82.88 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/19641414464) |

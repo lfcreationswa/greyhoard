@@ -2,7 +2,7 @@
 
 Red Corsairs · Warhammer 40,000 · Battleforce · 2026 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/lords-of-the-maelstrom
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/lords-of-the-maelstrom
 
 ## Verdict: POOR VALUE
 
@@ -45,7 +45,7 @@ POOR VALUE: the best tracked price, $299.95, is 17.6% over the $255.00 MSRP, and
 |---|---|---|
 | Games Workshop | $255.00 | Launch MSRP, one production run, while stocks last and now discontinued. No affiliate program |
 | Miniature Market | - | Not listed right now |
-| Noble Knight Games | $299.95 | Out of stock, out of print, last-seen price above MSRP; product page checked Dec 13, 2026 [Listing](https://www.nobleknight.com/P/2148414881/Lords-of-the-Maelstrom) |
+| Noble Knight Games | $299.95 | Out of stock, out of print, last-seen price above MSRP; product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148414881/Lords-of-the-Maelstrom) |
 | Element Games (UK) | - | GBP, price and stock were not verified Dec 10, 2026 (stale pre-order category evidence only), so no Element price is published. Not used in USD value math. |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GMKF9SKS?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

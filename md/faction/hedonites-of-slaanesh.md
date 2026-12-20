@@ -2,11 +2,11 @@
 
 Slaanesh's daemonic revellers, impossibly fast, fragile, and always one charge from excess; twenty Daemonettes backed by Fiends and Seekers. Spearhead has no points, so the box is judged on cost per model and discount.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/hedonites-of-slaanesh
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/hedonites-of-slaanesh
 
 ## What is the best Hedonites of Slaanesh box to start with?
 
-The best-value Hedonites of Slaanesh box GreyHoard tracks right now is Spearhead: Hedonites of Slaanesh — Epicurean Revellers, rated GOOD VALUE at $132.60, checked Dec 15, 2026. It contains 31 models. The cheapest current Hedonites of Slaanesh box is Accursed Reflection at $70.65, checked Dec 18, 2026.
+The best-value Hedonites of Slaanesh box GreyHoard tracks right now is Spearhead: Hedonites of Slaanesh — Epicurean Revellers, rated GOOD VALUE at $132.60, checked Dec 20, 2026. It contains 31 models. The cheapest current Hedonites of Slaanesh box is Accursed Reflection at $70.65, checked Dec 18, 2026.
 
 6 decoded boxes across Warhammer Age of Sigmar, Warcry. 3 with a tracked best price.
 

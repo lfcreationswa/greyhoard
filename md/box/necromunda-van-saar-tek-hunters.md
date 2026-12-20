@@ -2,7 +2,7 @@
 
 House Van Saar · Necromunda · Reinforcement Box · 2024 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-tek-hunters
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-tek-hunters
 
 ## Verdict: GOOD VALUE
 
@@ -45,7 +45,7 @@ GOOD VALUE: $45.95 is 16.5% under MSRP ($55.00). Solid math without needing ever
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Reinforcement Box. No affiliate program [Listing](https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $45.95 | In stock, product page checked Dec 17, 2026 [Listing](https://au.nobleknight.com/P/2148481732/Van-Saar-Tek-Hunters?SS=AUD) |
+| Noble Knight Games | $45.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148481732/Van-Saar-Tek-Hunters?SS=AUD) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $46.75 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/9842369196) |
 

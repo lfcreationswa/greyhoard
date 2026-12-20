@@ -2,7 +2,7 @@
 
 Leagues of Votann · Warhammer 40,000 · Battleforce · 2025 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cthonian-prospect
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cthonian-prospect
 
 ## Verdict: POOR VALUE
 
@@ -46,7 +46,7 @@ POOR VALUE: only 2.40 points per dollar at $209.99, 16% under MSRP, and 43.1% un
 |---|---|---|
 | Games Workshop | $250.00 | Launch MSRP, box discontinued / while stocks last, but in stock at tracked retailers when checked Dec 10, 2026 |
 | Miniature Market | - | Not listed right now |
-| Noble Knight Games | $214.95 | In stock, product page checked Dec 13, 2026 [Listing](https://www.nobleknight.com/P/2148375794/Battleforce---Cthonian-Prospect) |
+| Noble Knight Games | $214.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148375794/Battleforce---Cthonian-Prospect) |
 | Element Games (UK) | £155.00 | Unavailable, no longer distributed by Games Workshop; UK price in GBP (RRP £155.00), checked Dec 10, 2026. Not used in USD value math. |
 | Walmart | $209.99 | In stock (Walmart Marketplace Seller): Card Monster Games, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/18702768868) |
 

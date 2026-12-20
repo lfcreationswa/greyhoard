@@ -2,11 +2,11 @@
 
 The Tech-Priests of Mars field a toolbox army of Skitarii infantry, Kataphron servitors, walkers and dual-build kits that can be assembled two ways. Fifteen boxes are catalogued across Warhammer 40,000 and Kill Team, one of the deeper back catalogues on the site. Points efficiency has historically been this faction's weak spot, so read points per dollar before cost per model. Flexible kits only pay off if you build the variant your list needs.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/admech
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/admech
 
 ## What is the best Adeptus Mechanicus box to start with?
 
-The best-value Adeptus Mechanicus box GreyHoard tracks right now is Kill Team: Battleclade, rated GOOD VALUE at $62.48, checked Dec 15, 2026. It contains 10 models.
+The best-value Adeptus Mechanicus box GreyHoard tracks right now is Kill Team: Battleclade, rated GOOD VALUE at $62.48, checked Dec 20, 2026. It contains 10 models.
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 

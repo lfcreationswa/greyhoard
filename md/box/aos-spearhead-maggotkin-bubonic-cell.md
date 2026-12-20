@@ -2,7 +2,7 @@
 
 Maggotkin of Nurgle · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-maggotkin-bubonic-cell
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-maggotkin-bubonic-cell
 
 ## Verdict: GREAT VALUE
 
@@ -44,7 +44,7 @@ GREAT VALUE: 45.3% under buying the contents separately ($127.50 against $233.00
 |---|---|---|
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-WW/shop/spearhead-maggotkin-of-nurgle-bubonic-cell-2026) |
 | Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Spearhead-Maggotkin-of-Nurgle-Bubonic-Cell/GW-70-838-2026) |
-| Noble Knight Games | $128.95 | In stock, product page checked Dec 15, 2026 This is the best price used for the value math. [Listing](https://ca.nobleknight.com/P/2148395180?SS=CAD) |
+| Noble Knight Games | $128.95 | In stock, product page checked Dec 20, 2026 This is the best price used for the value math. [Listing](https://ca.nobleknight.com/P/2148395180?SS=CAD) |
 | Element Games (UK) | £80.75 | Stock due, dispatch Dec 11, 2026, UK price in GBP (RRP £95.00), checked Dec 10, 2026. Not used in USD value math. |
 | Walmart | $127.50 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/19242263785) |
 

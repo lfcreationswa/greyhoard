@@ -2,7 +2,7 @@
 
 House Cawdor of Necromunda, candle-and-incense redemptionist gangs of the underhive. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-cawdor
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-cawdor
 
 ## What is the best House Cawdor box to start with?
 

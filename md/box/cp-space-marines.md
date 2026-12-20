@@ -2,13 +2,13 @@
 
 Space Marines · Warhammer 40,000 · Combat Patrol · 2023 · Discontinued
 
-Data as of December 19, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-space-marines
+Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-space-marines
 
 ## Verdict: FAIR VALUE
 
 FAIR VALUE: 2.68 points per dollar at $170.00, at MSRP, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Space Marines — Strike Force Octavius is 455 points from 12 models, rated FAIR VALUE at $170.00, checked Dec 13, 2026.
+Combat Patrol: Space Marines — Strike Force Octavius is 455 points from 12 models, rated FAIR VALUE at $170.00, checked Dec 20, 2026.
 
 | Measure | Value |
 |---|---|
@@ -48,7 +48,7 @@ Combat Patrol: Space Marines — Strike Force Octavius is 455 points from 12 mod
 | Miniature Market | - | Not listed right now |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | - | Not listed right now |
-| Gilded Raven Games | $170.00 | In stock, product page checked Dec 13, 2026 [Listing](https://gildedravengames.com/products/combat-patrol-space-marines) |
+| Gilded Raven Games | $170.00 | In stock, product page checked Dec 20, 2026 [Listing](https://gildedravengames.com/products/combat-patrol-space-marines) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CLVTKD9K?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
