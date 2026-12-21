@@ -2,7 +2,7 @@
 
 Lumineth Realm-lords · Warhammer Underworlds · Warband Box · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-thyrielles-zephyrites
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-thyrielles-zephyrites
 
 ## Verdict: GOOD VALUE
 
@@ -44,8 +44,8 @@ GOOD VALUE: $39.95 is 16.8% under MSRP ($48.00). Solid math without needing ever
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $48.00 | Launch = last-verified MSRP, Warband Box (requires core set + a Rivals deck; 5 models, 4 fighters). No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/warhammer-underworlds-thyrielles-zephyrites-2026) |
-| Miniature Market | $41.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Underworlds-Thyrielle-s-Zephyrites/GW-34-011-2026) |
-| Noble Knight Games | $39.95 | In stock, product page checked Dec 19, 2026 [Listing](https://ca.nobleknight.com/P/2148470049/Thyrielles-Zephyrites) |
+| Miniature Market | $41.99 | In stock, product page checked Dec 21, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Underworlds-Thyrielle-s-Zephyrites/GW-34-011-2026) |
+| Noble Knight Games | $39.95 | In stock, product page checked Dec 21, 2026 [Listing](https://ca.nobleknight.com/P/2148470049/Thyrielles-Zephyrites) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact listing surfaced Dec 10, 2026, ZIP 98446 (checked; results were other boxes) |
 

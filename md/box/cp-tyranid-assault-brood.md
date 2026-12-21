@@ -2,13 +2,13 @@
 
 Tyranids · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-tyranid-assault-brood
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-tyranid-assault-brood
 
 ## Verdict: FAIR VALUE
 
 FAIR VALUE: 2.72 points per dollar at $150.99, 14.7% under MSRP, and 18.5% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Tyranid Assault Brood is 410 points from 18 models, rated FAIR VALUE at $150.99, checked Dec 14, 2026.
+Combat Patrol: Tyranid Assault Brood is 410 points from 18 models, rated FAIR VALUE at $150.99, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|
@@ -47,8 +47,8 @@ Combat Patrol: Tyranid Assault Brood is 410 points from 18 models, rated FAIR VA
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-tyranid-assault-brood-2025) |
-| Miniature Market | $150.99 | OUT OF STOCK right now, last-seen price, not a live in-stock price. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-tyranid-assault-brood-gw-73-511.html) |
-| Noble Knight Games | $150.00 | Listed “Out of Print”, out of stock, last stocked Jun 18, 2026, not a live price. Checked Dec 19, 2026. [Listing](https://www.nobleknight.com/P/2148456764/Combat-Patrol---Tyranid-Assault-Brood) |
+| Miniature Market | $150.99 | In stock, product page checked Dec 21, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-combat-patrol-tyranid-assault-brood-gw-73-511.html) |
+| Noble Knight Games | $150.00 | Listed “Out of Print”, out of stock, last stocked Jun 18, 2026, not a live price. Checked Dec 21, 2026. [Listing](https://www.nobleknight.com/P/2148456764/Combat-Patrol---Tyranid-Assault-Brood) |
 | Element Games (UK) | £92.65 | In stock (10+ in stock at check), UK price in GBP (RRP £109.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-tyranid-assault-brood) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FJ8RTK8P?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

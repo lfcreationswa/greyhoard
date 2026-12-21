@@ -2,7 +2,7 @@
 
 Aeldari Exodites · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-exodite-dragon-masters
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-exodite-dragon-masters
 
 ## Verdict: FAIR VALUE
 

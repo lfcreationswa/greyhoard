@@ -1,6 +1,6 @@
 # GreyHoard
 
-LOOK INSIDE. KNOW THE VALUE. GreyHoard decodes what is inside 816 Warhammer boxed sets across 171 factions and 13 games, with 879 books and guides indexed. Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/
+LOOK INSIDE. KNOW THE VALUE. GreyHoard decodes what is inside 816 Warhammer boxed sets across 171 factions and 13 games, with 879 books and guides indexed. Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/
 
 GreyHoard is independent and unofficial, not affiliated with or endorsed by Games Workshop. It is a lookup, not a store. Markdown versions of head pages live at /index.md, /faction/<faction-id>.md for every faction, and /box/<box-id>.md for every box with a tracked price.
 
@@ -10,10 +10,10 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 - Factions: 171
 - Books and guides: 879
 - Boxes with a tracked best price: 306
-- GREAT VALUE: 83
-- GOOD VALUE: 138
-- FAIR VALUE: 61
-- POOR VALUE: 24
+- GREAT VALUE: 80
+- GOOD VALUE: 144
+- FAIR VALUE: 59
+- POOR VALUE: 23
 - NOT SCORED: 510
 
 ## Main sections
@@ -30,16 +30,16 @@ GreyHoard is independent and unofficial, not affiliated with or endorsed by Game
 
 ## Top boxes by verdict and internal links
 
-1. [Battleforce: Cult of Destruction](https://greyhoard.com/box/bf-cult-of-destruction.md) (Chaos Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $216.99 vs MSRP $255.00
-2. [Battleforce: Disciples of the Nekrosor](https://greyhoard.com/box/bf-disciples-of-the-nekrosor.md) (Necrons, Warhammer 40,000): GREAT VALUE, best tracked $216.75 vs MSRP $255.00
-3. [Combat Patrol: Grey Knights](https://greyhoard.com/box/cp-grey-knights.md) (Grey Knights, Warhammer 40,000): GREAT VALUE, best tracked $150.45 vs MSRP $177.00
-4. [Combat Patrol: Adeptus Custodes](https://greyhoard.com/box/combat-patrol-adeptus-custodes-2026.md) (Adeptus Custodes, Warhammer 40,000): GREAT VALUE, best tracked $150.00 vs MSRP $177.00
-5. [Warcry: Rotmire Creed](https://greyhoard.com/box/warcry-rotmire-creed.md) (Rotmire Creed, Warcry): GREAT VALUE, best tracked $41.60 vs MSRP $62.50
-6. [Battleforce: Null Myriad Phalanx](https://greyhoard.com/box/battleforce-null-myriad-phalanx.md) (Ossiarch Bonereapers, Warhammer Age of Sigmar): GREAT VALUE, best tracked $212.50 vs MSRP $250.00
-7. [Battleforce: Court of the Undying King](https://greyhoard.com/box/battleforce-court-of-the-undying-king.md) (Nighthaunt, Warhammer Age of Sigmar): GREAT VALUE, best tracked $216.75 vs MSRP $255.00
-8. [The Blacktalons](https://greyhoard.com/box/warcry-the-blacktalons.md) (The Blacktalons, Warcry): GREAT VALUE, best tracked $71.40 vs MSRP $82.00
-9. [Warhammer 40,000: Armageddon (11th Edition Launch Box)](https://greyhoard.com/box/armageddon-11e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $250.75 vs MSRP $295.00
-10. [Warhammer 40,000: Ultimate Starter Set (10th Edition)](https://greyhoard.com/box/ultimate-starter-10e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $187.00 vs MSRP $220.00
+1. [Warcry: Rotmire Creed](https://greyhoard.com/box/warcry-rotmire-creed.md) (Rotmire Creed, Warcry): GREAT VALUE, best tracked $41.60 vs MSRP $62.50
+2. [Warcry: Pyre and Flood](https://greyhoard.com/box/warcry-pyre-and-flood.md) (Pyregheists, Warcry): GREAT VALUE, best tracked $119.34 vs MSRP $135.00
+3. [Mechanicum Infantry](https://greyhoard.com/box/legions-imperialis-mechanicum-infantry.md) (Mechanicum, Legions Imperialis): GREAT VALUE, best tracked $36.00 vs MSRP $53.00
+4. [Mechanicum Battle-Automata](https://greyhoard.com/box/legions-imperialis-mechanicum-battle-automata.md) (Mechanicum, Legions Imperialis): GREAT VALUE, best tracked $40.61 vs MSRP $53.00
+5. [Solar Auxilia Combined Arms Battle Group](https://greyhoard.com/box/legions-imperialis-solar-auxilia-combined-arms-battle-group.md) (Solar Auxilia, Legions Imperialis): GREAT VALUE, best tracked $182.75 vs MSRP $215.00
+6. [Mirkwood Battlehost](https://greyhoard.com/box/middle-earth-mirkwood-battlehost.md) (Mirkwood, Middle-earth Strategy Battle Game): GREAT VALUE, best tracked $85.00 vs MSRP $100.00
+7. [Age of Sigmar Starter Set (2024)](https://greyhoard.com/box/age-of-sigmar-starter-set-2024.md) (Stormcast Eternals, Warhammer Age of Sigmar): GREAT VALUE, best tracked $100.30 vs MSRP $118.00
+8. [Combat Patrol: Adeptus Custodes](https://greyhoard.com/box/combat-patrol-adeptus-custodes-2026.md) (Adeptus Custodes, Warhammer 40,000): GREAT VALUE, best tracked $150.00 vs MSRP $177.00
+9. [Wood Elf Realms: Battle March Army](https://greyhoard.com/box/wood-elf-realms-battle-march-army.md) (Wood Elf Realms, Warhammer: The Old World): GREAT VALUE, best tracked $97.75 vs MSRP $115.00
+10. [Warhammer 40,000: Armageddon (11th Edition Launch Box)](https://greyhoard.com/box/armageddon-11e.md) (Space Marines, Warhammer 40,000): GREAT VALUE, best tracked $250.75 vs MSRP $295.00
 
 ## Factions (markdown)
 

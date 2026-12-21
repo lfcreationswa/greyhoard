@@ -2,11 +2,11 @@
 
 Giant hungry ogors and their gnoblar hangers-on, trawling battlefields for scrap and meat. The Scrapglutt is 31 models of it, judged on cost per model, because Spearhead has no points.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ogor-mawtribes
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ogor-mawtribes
 
 ## What is the best Ogor Mawtribes box to start with?
 
-The best-value Ogor Mawtribes box GreyHoard tracks right now is Spearhead: Ogor Mawtribes — Scrapglutt, rated GOOD VALUE at $127.50, checked Dec 18, 2026. It contains 31 models.
+The best-value Ogor Mawtribes box GreyHoard tracks right now is Spearhead: Ogor Mawtribes — Scrapglutt, rated GOOD VALUE at $127.50, checked Dec 21, 2026. It contains 31 models.
 
 8 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 1 with a tracked best price.
 

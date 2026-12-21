@@ -2,7 +2,7 @@
 
 Gouged Eye (Orc) · Blood Bowl · Team Box · 2017 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-orc-team-gouged-eye
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-orc-team-gouged-eye
 
 ## Verdict: FAIR VALUE
 
@@ -47,7 +47,7 @@ FAIR VALUE: $52.20 is 10% under MSRP ($58.00), priced about where its contents s
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $58.00 | In stock Dec 18, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/7771708999) |
+| Walmart | $58.00 | In stock Dec 21, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/7771708999) |
 | Rogue Traders Gaming | $52.20 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/orc-blood-bowl-team) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B06XY9TP95?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

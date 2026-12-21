@@ -2,7 +2,7 @@
 
 Plague cultists, Nurglings and a Beast of Nurgle spreading Grandfather's gifts. Durable and forgiving, the Bubonic Cell is judged on cost per model and discount, because Spearhead has no points.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/maggotkin-of-nurgle
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/maggotkin-of-nurgle
 
 ## What is the best Maggotkin of Nurgle box to start with?
 
@@ -15,7 +15,7 @@ The best-value Maggotkin of Nurgle box GreyHoard tracks right now is Battleforce
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Battleforce: Plaguesworn Host](https://greyhoard.com/box/battleforce-plaguesworn-host.md) | Battleforce | Current | 42 | 910 | $255.00 | $216.99 | GREAT VALUE |
-| [Spearhead: Maggotkin of Nurgle - Bubonic Cell](https://greyhoard.com/box/aos-spearhead-maggotkin-bubonic-cell.md) | Spearhead | Current | 18 | n/a | $156.00 | $127.50 | GREAT VALUE |
+| [Spearhead: Maggotkin of Nurgle - Bubonic Cell](https://greyhoard.com/box/aos-spearhead-maggotkin-bubonic-cell.md) | Spearhead | Current | 18 | n/a | $156.00 | $128.95 | GOOD VALUE |
 | [Spearhead: Maggotkin of Nurgle - Bleak Host](https://greyhoard.com/box/aos-spearhead-maggotkin-of-nurgle-bleak-host) | Spearhead | Discontinued | 18 | n/a | $150.00 | not tracked | NOT SCORED |
 | [Battleforce: Shudderblight Cyst](https://greyhoard.com/box/battleforce-shudderblight-cyst) | Battleforce | Discontinued | 20 | 760 | $240.00 | not tracked | NOT SCORED |
 | [Phulgoth's Shudderhood](https://greyhoard.com/box/phulgoths-shudderhood) | Regiment of Renown | Discontinued | 8 | 460 | $130.00 | not tracked | NOT SCORED |

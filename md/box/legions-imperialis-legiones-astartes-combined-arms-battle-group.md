@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Battle Group · 2025 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-combined-arms-battle-group
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-combined-arms-battle-group
 
 ## Verdict: GREAT VALUE
 
@@ -60,7 +60,7 @@ GREAT VALUE: 9.54 points per dollar at $182.75, 15% under MSRP. Numbers this str
 | Miniature Market | $182.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Legions-Imperialis-Legiones-Astartes-Combined-Arms-Battle-Group/GW-03-82-2025) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
-| Walmart | $182.75 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/19047222837) |
+| Walmart | $182.75 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/19047222837) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0G4XJC7JW?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

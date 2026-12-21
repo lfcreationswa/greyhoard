@@ -2,7 +2,7 @@
 
 Palanite Enforcers · Necromunda · Reinforcement Box · 2023 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-enforcer-sanctioner-pattern-automata
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-enforcer-sanctioner-pattern-automata
 
 ## Verdict: FAIR VALUE
 

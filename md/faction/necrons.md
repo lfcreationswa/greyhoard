@@ -2,11 +2,11 @@
 
 Durable, forgiving to paint and regularly bundled, Necrons are an elite-to-midrange army of robotic infantry, destroyers and monolith-class centrepieces. Eighteen boxes are catalogued across Warhammer 40,000 and Kill Team, including six Battleforces and two Combat Patrols. Starter-set splits have often been the cheapest route in. Because the range is deep, older boxes must beat current ones on numbers, not nostalgia.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/necrons
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/necrons
 
 ## What is the best Necrons box to start with?
 
-The best-value Necrons box GreyHoard tracks right now is Battleforce: Disciples of the Nekrosor, rated GREAT VALUE at $216.75, checked Dec 18, 2026. It contains 20 models and 880 points. The cheapest current Necrons box is Kill Team: Canoptek Circle at $67.76, checked Dec 20, 2026.
+The best-value Necrons box GreyHoard tracks right now is Battleforce: Disciples of the Nekrosor, rated GREAT VALUE at $216.75, checked Dec 21, 2026. It contains 20 models and 880 points. The cheapest current Necrons box is Kill Team: Canoptek Circle at $67.76, checked Dec 20, 2026.
 
 18 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 

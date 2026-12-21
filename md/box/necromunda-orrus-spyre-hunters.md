@@ -2,7 +2,7 @@
 
 Spyre Hunters · Necromunda · Reinforcement Box · 2024 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orrus-spyre-hunters
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orrus-spyre-hunters
 
 ## Verdict: GOOD VALUE
 
@@ -45,7 +45,7 @@ GOOD VALUE: $46.75 is 15% under MSRP ($55.00). Solid math without needing every 
 | Miniature Market | $47.99 | In stock, product page checked Dec 19, 2026 [Listing](https://www.miniaturemarket.com/necromunda-orrus-spyre-hunters-gw-301-32.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $46.75 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/9839873429) |
+| Walmart | $46.75 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Little Big Wars LLC, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/9839873429) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DD3XWJR2?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

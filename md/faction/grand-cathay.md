@@ -2,7 +2,7 @@
 
 The Celestial Empire's jade-armoured armies, Jade Warriors and Lancers backed by Grand Cannons and Shugengan Lords. Rank-and-flank points are their own system; battalions and Battle March armies are judged on points, cost per model and separate-kit saving.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/grand-cathay
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/grand-cathay
 
 ## What is the best Grand Cathay box to start with?
 

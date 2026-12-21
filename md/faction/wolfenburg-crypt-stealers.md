@@ -2,11 +2,11 @@
 
 The Wolfenburg Crypt-stealers Necromantic Horror team, Zombies, Ghoul Runners, Wraiths, Werewolves and Flesh Golems, every positional at roster maximum. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/wolfenburg-crypt-stealers
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/wolfenburg-crypt-stealers
 
 ## What is the best Wolfenburg Crypt-stealers (Necromantic Horror) box to start with?
 
-The best-value Wolfenburg Crypt-stealers (Necromantic Horror) box GreyHoard tracks right now is Necromantic Horror Team — Wolfenburg Crypt-stealers, rated GOOD VALUE at $49.30, checked Dec 18, 2026. It contains 14 models and 1,060,000 points.
+The best-value Wolfenburg Crypt-stealers (Necromantic Horror) box GreyHoard tracks right now is Necromantic Horror Team — Wolfenburg Crypt-stealers, rated GOOD VALUE at $49.30, checked Dec 21, 2026. It contains 14 models and 1,060,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

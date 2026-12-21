@@ -2,11 +2,11 @@
 
 Khorne in the Mortal Realms mixes mortal Bloodbound infantry with daemonic hounds and Bloodthirsters. Ten boxes are catalogued across Age of Sigmar and Warhammer Underworlds, including two Spearheads, an Army Box and four warbands. Melee delivery decides games, so boxes that add speed or summoning support outvalue raw model count. Warband boxes are the budget entry, judged on their own format's terms.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blades-of-khorne
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blades-of-khorne
 
 ## What is the best Blades of Khorne box to start with?
 
-The best-value Blades of Khorne box GreyHoard tracks right now is Warhammer Underworlds: Kamandora's Blades, rated GOOD VALUE at $39.95, checked Dec 19, 2026. It contains 5 models.
+The best-value Blades of Khorne box GreyHoard tracks right now is Warhammer Underworlds: Kamandora's Blades, rated GOOD VALUE at $39.95, checked Dec 21, 2026. It contains 5 models.
 
 10 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 4 with a tracked best price.
 

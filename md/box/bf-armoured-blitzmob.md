@@ -2,7 +2,7 @@
 
 Orks · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-armoured-blitzmob
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-armoured-blitzmob
 
 ## Verdict: FAIR VALUE
 
@@ -46,10 +46,10 @@ FAIR VALUE: 2.84 points per dollar at $216.75, 15% under MSRP, and 44.2% under b
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $255.00 | In stock, product page checked Dec 20, 2026 [Listing](https://www.warhammer.com/en-US/shop/orks-armoured-blitzmob-2026) |
-| Miniature Market | $216.99 | New Arrival on MM's in-stock-filtered page right now, price used for the value math. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Orks-Battleforce-Armoured-Blitzmob-New-Arrival/GW-50-76-2026) |
+| Miniature Market | $216.99 | New Arrival on MM's in-stock-filtered page right now, price used for the value math. Checked Dec 21, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Orks-Battleforce-Armoured-Blitzmob-New-Arrival/GW-50-76-2026) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £136.00 | In stock (10+ In Stock. Dispatch due: Today at check), UK price in GBP (RRP £160.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/season-christmasbargains/army-boxes/orks-armoured-blitzmob) |
-| Brookhurst Hobbies | $216.75 | In stock, product page checked Dec 19, 2026 [Listing](https://brookhursthobbies.com/gw50-76-orks-battleforce-armoured-blitzmob/) |
+| Brookhurst Hobbies | $216.75 | In stock, product page checked Dec 21, 2026 [Listing](https://brookhursthobbies.com/gw50-76-orks-battleforce-armoured-blitzmob/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR3BY5BY?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -2,7 +2,7 @@
 
 Blades of Khorne · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-khorne-fangs
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-khorne-fangs
 
 ## Verdict: GOOD VALUE
 
@@ -44,7 +44,7 @@ GOOD VALUE: 43.2% under buying the contents separately ($127.51 against $224.50 
 | Miniature Market | $132.99 | In stock, product page checked Dec 14, 2026 [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-blades-khorne-fangs-blood-god-gw-70-837.html) |
 | Noble Knight Games | $128.95 | New, in stock (5 at check), product page checked Dec 14, 2026. [Listing](https://www.nobleknight.com/P/2148330215/Spearhead---Fangs-of-the-Blood-God) |
 | Element Games (UK) | £80.76 | In stock (4 in stock at check), UK price in GBP (RRP £95.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/forces-of-chaos/spearhead-fangs-of-the-blood-god) |
-| Walmart | $127.51 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/17588861442) |
+| Walmart | $127.51 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/17588861442) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FHHNS29Y?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

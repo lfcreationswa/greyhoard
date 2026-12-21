@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Age of Sigmar · Regiment of Renown · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/ven-densts-hounds
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/ven-densts-hounds
 
 ## Verdict: FAIR VALUE
 
@@ -43,7 +43,7 @@ FAIR VALUE: 2.78 points per dollar at $82.88, 15% under MSRP, priced about where
 | Miniature Market | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); used copies never priced |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified Not used in USD value math. |
-| Walmart | $97.50 | Out of stock Dec 18, 2026 (Walmart Marketplace Seller) Midwest Estore, checked Dec 18, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/20254324023) |
+| Walmart | $97.50 | Out of stock Dec 21, 2026 (Walmart Marketplace Seller) War Battle Games, checked Dec 21, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/20254324023) |
 | Brookhurst Hobbies | $82.88 | In stock, product page checked Dec 20, 2026 [Listing](https://brookhursthobbies.com/preorder-gw86-90-cities-of-sigmar-regiment-of-renown-ven-denst-s-hounds/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H1DFVFGN?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

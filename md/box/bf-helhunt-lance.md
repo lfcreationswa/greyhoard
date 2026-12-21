@@ -2,7 +2,7 @@
 
 Chaos Knights · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-helhunt-lance
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-helhunt-lance
 
 ## Verdict: GREAT VALUE
 
@@ -42,7 +42,7 @@ GREAT VALUE: 3.99 points per dollar at $216.75, 15% under MSRP, and 46.9% under 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $255.00 | US MSRP baseline, no affiliate program (MSRP via Miniature Market retail line) [Listing](https://www.warhammer.com/en-US/shop/chaos-knights-helhunt-lance-battleforce-2026) |
-| Miniature Market | $216.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Chaos-Knights-Battleforce-Helhunt-Lance-New-Arrival/GW-43-116-2026) |
+| Miniature Market | $216.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 21, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Chaos-Knights-Battleforce-Helhunt-Lance-New-Arrival/GW-43-116-2026) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £136.00 | No longer distributed to Element Games, Games Workshop direct only; UK price in GBP, checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/chaos-knights-battleforce-helhunt-lance) |
 | Pangaea Gaming | $216.75 | In stock, product page checked Dec 15, 2026 [Listing](https://www.pangaeagaming.com/product/warhammer-40000--helhunt-lance-battleforce--games-workshop/MN4M3FC3CYWGZELPQE4FTF6Y) |

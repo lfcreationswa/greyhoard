@@ -2,7 +2,7 @@
 
 Chaos Space Marines · Kill Team · Kill Team · 2023 · Discontinued
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-fellgor-ravagers
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-fellgor-ravagers
 
 ## Verdict: GOOD VALUE
 
@@ -42,7 +42,7 @@ GOOD VALUE: $58.65 is 15% under MSRP ($69.00). Solid math without needing every 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Walmart | $58.65 | In stock, KAB Sports Cards (Walmart Marketplace Seller), checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/3668928196) |
+| Walmart | $58.65 | In stock, KAB Sports Cards (Walmart Marketplace Seller), checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/3668928196) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DPMY3Y5Z?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

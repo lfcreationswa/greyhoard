@@ -2,7 +2,7 @@
 
 Gloomspite Gitz · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-gloomspite-snarlpack-huntaz
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-gloomspite-snarlpack-huntaz
 
 ## Verdict: GREAT VALUE
 
@@ -46,6 +46,6 @@ GREAT VALUE: 47.8% under buying the contents separately ($132.60 against $254.00
 | Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026. [Listing](https://www.miniaturemarket.com/Age-of-Sigmar-Spearhead-Gloomspite-Gitz-Snarlpack-Huntaz/GW-70-894) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £80.75 | In stock (5 in stock at check), UK price in GBP (RRP £95.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/moonclan-grots/spearhead-snarlpack-huntaz) |
-| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Little Big Wars LLC, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/17987822870) |
+| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Little Big Wars LLC, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/17987822870) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

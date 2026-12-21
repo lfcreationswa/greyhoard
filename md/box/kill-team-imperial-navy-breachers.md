@@ -2,7 +2,7 @@
 
 Imperial Agents · Kill Team · Kill Team · 2023 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-imperial-navy-breachers
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-imperial-navy-breachers
 
 ## Verdict: FAIR VALUE
 

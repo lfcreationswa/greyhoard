@@ -2,7 +2,7 @@
 
 Aeldari Corsairs · Warhammer 40,000 · Combat Patrol · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-aeldari-corsairs
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-aeldari-corsairs
 
 ## Verdict: FAIR VALUE
 
@@ -50,7 +50,7 @@ Combat Patrol: Aeldari Corsairs is 375 points from 17 models, rated FAIR VALUE a
 | Miniature Market | - | Not listed right nows |
 | Noble Knight Games | - | Listings unreliable/conflicting ($219.95 vs $134.95), not used |
 | Element Games (UK) | £89.25 | In stock (6 in stock at check), UK price in GBP, checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-aeldari-corsairs) |
-| Walmart | $176.80 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/19885401122) |
+| Walmart | $176.80 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/19885401122) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GQVG5S6K?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

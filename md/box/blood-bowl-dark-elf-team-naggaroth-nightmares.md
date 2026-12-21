@@ -2,7 +2,7 @@
 
 Naggaroth Nightmares (Dark Elf) · Blood Bowl · Team Box · 2018 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-dark-elf-team-naggaroth-nightmares
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-dark-elf-team-naggaroth-nightmares
 
 ## Verdict: GOOD VALUE
 
@@ -47,7 +47,7 @@ GOOD VALUE: $49.30 is 15% under MSRP ($58.00). Solid math without needing every 
 | Miniature Market | $49.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/gw-200-54.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $49.30 | In stock Dec 18, 2026 (Walmart Marketplace Seller) KAB Sports Cards, checked Dec 18, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/468755062) |
+| Walmart | $49.30 | In stock Dec 21, 2026 (Walmart Marketplace Seller) KAB Sports Cards, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/468755062) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B07FBDFLLC?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

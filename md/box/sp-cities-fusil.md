@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-cities-fusil
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-cities-fusil
 
 ## Verdict: GOOD VALUE
 
@@ -44,10 +44,10 @@ GOOD VALUE: 40.5% under buying the contents separately ($132.60 against $223.00 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program |
-| Miniature Market | $132.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-cities-sigmar-fusil-platoon-gw-70-862.html) |
+| Miniature Market | $132.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 21, 2026. [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-cities-sigmar-fusil-platoon-gw-70-862.html) |
 | Noble Knight Games | - | Used copies only ($128.95) right now, excluded, never shown as a retail price |
 | Element Games (UK) | - | Not listed right now |
-| Brookhurst Hobbies | $132.60 | In stock, product page checked Dec 20, 2026 [Listing](https://brookhursthobbies.com/preorder-gw70-862-spearhead-cities-of-sigmar-fusil-platoon/) |
+| Brookhurst Hobbies | $132.60 | In stock, product page checked Dec 21, 2026 [Listing](https://brookhursthobbies.com/preorder-gw70-862-spearhead-cities-of-sigmar-fusil-platoon/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F9YW8SZ5?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

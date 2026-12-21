@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Age of Sigmar · Regiment of Renown · 2024 · Discontinued
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/saviours-of-cinderfall
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/saviours-of-cinderfall
 
 ## Verdict: GOOD VALUE
 
@@ -47,7 +47,7 @@ GOOD VALUE: 3.78 points per dollar at $71.40, 9.6% under MSRP. Solid math withou
 | Miniature Market | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified Not used in USD value math. |
-| Walmart | $71.40 | In stock Dec 18, 2026, (Walmart Marketplace Seller) Zentra, LLC, ZIP 98446, checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/5525100447) |
+| Walmart | $71.40 | In stock Dec 21, 2026, (Walmart Marketplace Seller) Zentra, LLC, ZIP 98446, checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/5525100447) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CX1VTFZX?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

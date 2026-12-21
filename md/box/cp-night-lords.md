@@ -2,7 +2,7 @@
 
 Night Lords · Warhammer 40,000 · Combat Patrol · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-night-lords
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-night-lords
 
 ## Verdict: FAIR VALUE
 

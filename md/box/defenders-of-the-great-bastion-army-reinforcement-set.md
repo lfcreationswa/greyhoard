@@ -2,7 +2,7 @@
 
 Grand Cathay · Warhammer: The Old World · Army Reinforcement Set · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/defenders-of-the-great-bastion-army-reinforcement-set
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/defenders-of-the-great-bastion-army-reinforcement-set
 
 ## Verdict: POOR VALUE
 

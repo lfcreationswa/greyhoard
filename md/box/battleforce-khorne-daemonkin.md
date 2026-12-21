@@ -2,7 +2,7 @@
 
 World Eaters · Warhammer 40,000 · Battleforce · 2026 · Discontinued
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-khorne-daemonkin
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-khorne-daemonkin
 
 ## Verdict: GOOD VALUE
 
@@ -48,7 +48,7 @@ GOOD VALUE: 3.33 points per dollar at $214.95, 14% under MSRP, and 41.9% under b
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price |
 | Noble Knight Games | $214.95 | In stock (new) Dec 10, 2026. Checked Dec 20, 2026. [Listing](https://www.nobleknight.com/P/2148407496/Battleforce---Khorne-Daemonkin) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026, no GBP price published. Not used in USD value math. |
-| Walmart | $219.71 | In stock (Walmart Marketplace Seller): Fun Times, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/19526571340) |
+| Walmart | $219.71 | In stock (Walmart Marketplace Seller): Fun Times, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/19526571340) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GJV16P9M?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

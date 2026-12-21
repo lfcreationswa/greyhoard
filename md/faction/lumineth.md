@@ -2,11 +2,11 @@
 
 The aelves of Hysh field disciplined spear blocks, archers and elemental spirits drawn from four elemental temples. Seven boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, including two Spearheads and two Battleforces. Temple identity matters: a wind-temple box does little for a mountain-temple list. Spearhead contents are judged on cost per model and discount, since that format uses no points.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/lumineth
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/lumineth
 
 ## What is the best Lumineth Realm-lords box to start with?
 
-The best-value Lumineth Realm-lords box GreyHoard tracks right now is Spearhead: Lumineth Realm-lords — Hurakan Vanguard, rated GREAT VALUE at $128.95, checked Dec 20, 2026. It contains 17 models. The cheapest current Lumineth Realm-lords box is Warhammer Underworlds: Thyrielle's Zephyrites at $39.95, checked Dec 19, 2026.
+The best-value Lumineth Realm-lords box GreyHoard tracks right now is Spearhead: Lumineth Realm-lords — Hurakan Vanguard, rated GREAT VALUE at $128.95, checked Dec 20, 2026. It contains 17 models. The cheapest current Lumineth Realm-lords box is Warhammer Underworlds: Thyrielle's Zephyrites at $39.95, checked Dec 21, 2026.
 
 7 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 3 with a tracked best price.
 

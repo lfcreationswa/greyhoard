@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Age of Sigmar · Starter Set · 2024 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/age-of-sigmar-ultimate-starter-set-2024
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/age-of-sigmar-ultimate-starter-set-2024
 
 ## Verdict: GREAT VALUE
 
@@ -51,7 +51,7 @@ GREAT VALUE: 4.86 points per dollar at $195.50, 15% under MSRP. Numbers this str
 | Miniature Market | $195.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/age-sigmar-ultimate-starter-set-gw-80-01-2024.html) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) ; no GBP figure published as verified |
-| Walmart | $195.50 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 18, 2026. Walmart connector ZIP 98446 Dec 18, 2026: exact listing $195.50, War Battle Games (third-party/marketplace), in stock [Listing](https://www.walmart.com/ip/8632961216) |
+| Walmart | $195.50 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 21, 2026. Walmart connector ZIP 98446 Dec 21, 2026: exact listing $195.50, War Battle Games (third-party/marketplace), in stock [Listing](https://www.walmart.com/ip/8632961216) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D9W5JC6J?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

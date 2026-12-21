@@ -2,7 +2,7 @@
 
 Caledor Dragons (High Elf) · Blood Bowl · Team Box · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-high-elf-team-caledor-dragons
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-high-elf-team-caledor-dragons
 
 ## Verdict: GOOD VALUE
 

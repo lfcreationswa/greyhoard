@@ -2,7 +2,7 @@
 
 Drakfang Thirsters (Vampire) · Blood Bowl · Team Box · 2023 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-vampire-team-drakfang-thirsters
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-vampire-team-drakfang-thirsters
 
 ## Verdict: GOOD VALUE
 
@@ -47,7 +47,7 @@ GOOD VALUE: $47.00 is 19% under MSRP ($58.00). Solid math without needing every 
 | Miniature Market | $49.99 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/blood-bowl-vampire-team-the-drakfang-thirsters-gw-202-36.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $47.00 | In stock Dec 18, 2026 (Walmart Marketplace Seller) Steelspire Trading, checked Dec 18, 2026, ZIP 98446; listing title misspells 'Drakfand' [Listing](https://www.walmart.com/ip/5085865145) |
+| Walmart | $47.00 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Steelspire Trading, checked Dec 21, 2026, ZIP 98446; listing title misspells 'Drakfand' [Listing](https://www.walmart.com/ip/5085865145) |
 | Cardhaus Games | $49.30 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/blood-bowl-vampire-team-the-drakfang-thirsters/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CJ9BM8TK?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

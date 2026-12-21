@@ -2,11 +2,11 @@
 
 Soul-stealing aelves of the deep, riding Akhelian eels around Namarti infantry. The Start Collecting! box is the older, cheaper way in, Spearhead has no points, so its boxes are judged on cost per model and separate-kit saving.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/idoneth-deepkin
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/idoneth-deepkin
 
 ## What is the best Idoneth Deepkin box to start with?
 
-The best-value Idoneth Deepkin box GreyHoard tracks right now is Spearhead: Idoneth Deepkin — Akhelian Tide Guard, rated GREAT VALUE at $127.51, checked Dec 18, 2026. It contains 17 models.
+The best-value Idoneth Deepkin box GreyHoard tracks right now is Spearhead: Idoneth Deepkin — Akhelian Tide Guard, rated GREAT VALUE at $127.51, checked Dec 21, 2026. It contains 17 models.
 
 7 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 1 with a tracked best price.
 

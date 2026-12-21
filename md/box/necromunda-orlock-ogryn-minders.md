@@ -2,7 +2,7 @@
 
 House Orlock · Necromunda · Reinforcement Box · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-ogryn-minders
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-ogryn-minders
 
 ## Verdict: FAIR VALUE
 

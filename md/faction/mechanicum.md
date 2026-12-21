@@ -2,11 +2,11 @@
 
 The priesthood of Mars at epic Legions Imperialis scale, Tech-Thralls, Thallax and battle-automata in Combat Forces, Battle Groups and formation boxes, usable loyalist or as Dark Mechanicum. Legions Imperialis points are their own system and are never mixed into 40K or Horus Heresy rankings.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mechanicum
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mechanicum
 
 ## What is the best Mechanicum (Legions Imperialis) box to start with?
 
-The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry, rated GREAT VALUE at $36.00, checked Dec 18, 2026. It contains 32 models and 422 points.
+The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry, rated GREAT VALUE at $36.00, checked Dec 21, 2026. It contains 32 models and 422 points.
 
 4 decoded boxes across Legions Imperialis. 4 with a tracked best price.
 
@@ -15,7 +15,7 @@ The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry,
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Mechanicum Infantry](https://greyhoard.com/box/legions-imperialis-mechanicum-infantry.md) | Formation | Current | 32 | 422 | $53.00 | $36.00 | GREAT VALUE |
-| [Mechanicum Battle-Automata](https://greyhoard.com/box/legions-imperialis-mechanicum-battle-automata.md) | Formation | Current | 12 | 430 | $53.00 | $44.20 | GREAT VALUE |
+| [Mechanicum Battle-Automata](https://greyhoard.com/box/legions-imperialis-mechanicum-battle-automata.md) | Formation | Current | 12 | 430 | $53.00 | $40.61 | GREAT VALUE |
 | [Mechanicum Combat Force](https://greyhoard.com/box/legions-imperialis-mechanicum-combat-force.md) | Combat Force | Current | 60 | 1424 | $177.00 | $148.45 | GREAT VALUE |
 | [Mechanicum Battle Group](https://greyhoard.com/box/legions-imperialis-mechanicum-battle-group.md) | Battle Group | Discontinued | 56 | 1278 | $160.00 | $160.00 | GOOD VALUE |
 

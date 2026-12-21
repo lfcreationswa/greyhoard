@@ -2,11 +2,11 @@
 
 Horde value lives here. Orks pack more models per box than almost any army, from Boyz mobs to ramshackle vehicles and walkers. Eighteen boxes are catalogued across Warhammer 40,000 and Kill Team, including five Battleforces and two Combat Patrols. Points per model run low, so judge Ork boxes on cost per model and separate-kit savings, not points alone. A box short on transports can strand the mob it sells you.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/orks
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/orks
 
 ## What is the best Orks box to start with?
 
-The best-value Orks box GreyHoard tracks right now is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 18, 2026. It contains 61 models and 1,475 points. The cheapest current Orks box is Kill Team: Wrecka Krew at $61.20, checked Dec 20, 2026.
+The best-value Orks box GreyHoard tracks right now is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 21, 2026. It contains 61 models and 1,475 points. The cheapest current Orks box is Kill Team: Wrecka Krew at $61.20, checked Dec 21, 2026.
 
 18 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 

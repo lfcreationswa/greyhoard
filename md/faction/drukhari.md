@@ -2,11 +2,11 @@
 
 The Dark City's raiders are fast, fragile and lethal, built around Kabalite infantry, Wych cults, Haemonculus covens and open-topped transports. Twelve boxes are catalogued across Warhammer 40,000 and Kill Team, spanning Start Collecting sets, Battleforces and a Maelstrom Battalion. Sub-faction matters here: a Coven box does little for a Kabal list. Judge each box against the third of the range you actually intend to field.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/drukhari
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/drukhari
 
 ## What is the best Drukhari box to start with?
 
-The best-value Drukhari box GreyHoard tracks right now is Kill Team: Mandrakes, rated GOOD VALUE at $71.40, checked Dec 18, 2026. It contains 10 models.
+The best-value Drukhari box GreyHoard tracks right now is Kill Team: Mandrakes, rated GOOD VALUE at $71.40, checked Dec 21, 2026. It contains 10 models.
 
 12 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 

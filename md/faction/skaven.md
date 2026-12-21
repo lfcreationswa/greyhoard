@@ -2,11 +2,11 @@
 
 The ratmen swarm is a horde army of Clanrats backed by war machines, weapon teams and mutated monsters. Nine boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, including a Spearhead, three Battleforces and three warbands. None currently carries a tracked price, so no verdict is published rather than guessed. Clanrat-heavy boxes should be judged on cost per model once pricing returns.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skaven
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skaven
 
 ## What is the best Skaven box to start with?
 
-The best-value Skaven box GreyHoard tracks right now is Age of Sigmar Starter Set (2024), rated GREAT VALUE at $100.30, checked Dec 18, 2026. It contains 35 models. The cheapest current Skaven box is Age of Sigmar Introductory Set (2024) at $61.99, checked Dec 15, 2026.
+The best-value Skaven box GreyHoard tracks right now is Age of Sigmar Starter Set (2024), rated GREAT VALUE at $100.30, checked Dec 21, 2026. It contains 35 models. The cheapest current Skaven box is Age of Sigmar Introductory Set (2024) at $61.99, checked Dec 15, 2026.
 
 9 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 0 with a tracked best price.
 

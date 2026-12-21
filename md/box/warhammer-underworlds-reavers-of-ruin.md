@@ -2,7 +2,7 @@
 
 Slaves to Darkness · Warhammer Underworlds · Warband Bundle · 2025 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-reavers-of-ruin
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-reavers-of-ruin
 
 ## Verdict: GOOD VALUE
 
@@ -58,7 +58,7 @@ GOOD VALUE: $89.25 is 15% under MSRP ($105.00). Solid math without needing every
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $89.25 | In stock, Zentra, LLC (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; exact listing [Listing](https://www.walmart.com/ip/18490204887) |
+| Walmart | $89.25 | In stock, Zentra, LLC (Walmart Marketplace Seller), ZIP 98446, checked Dec 21, 2026; exact listing [Listing](https://www.walmart.com/ip/18490204887) |
 | Rogue Traders Gaming | $89.25 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/warhammer-underworlds-reavers-of-ruin) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

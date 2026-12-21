@@ -2,7 +2,7 @@
 
 House Orlock of Necromunda, road-gang miners and Outrider Quad crews. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-orlock
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-orlock
 
 ## What is the best House Orlock box to start with?
 

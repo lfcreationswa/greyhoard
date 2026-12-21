@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Underworlds · Warband Bundle · 2025 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-seekers-in-shadow
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-seekers-in-shadow
 
 ## Verdict: GOOD VALUE
 
@@ -58,11 +58,11 @@ GOOD VALUE: $89.25 is 15% under MSRP ($105.00). Solid math without needing every
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $105.00 | Launch = last-verified MSRP, Warband Bundle (requires Embergard core + Rivals decks). No affiliate program. MSRP corrected Dec 11, 2026, see the Corrections Log. |
-| Miniature Market | $89.99 | In stock, product page checked Dec 13, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Underworlds-Seekers-in-Shadow/GW-109-40) |
+| Miniature Market | $89.99 | In stock, product page checked Dec 21, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Underworlds-Seekers-in-Shadow/GW-109-40) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (15 results inspected, only wrong-SKU items; not proven unlisted) |
-| Rogue Traders Gaming | $89.25 | In stock, product page checked Dec 19, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/warhammer-underworlds-seekers-in-shadow) |
+| Rogue Traders Gaming | $89.25 | In stock, product page checked Dec 21, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/warhammer-underworlds-seekers-in-shadow) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FT42WX9B?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

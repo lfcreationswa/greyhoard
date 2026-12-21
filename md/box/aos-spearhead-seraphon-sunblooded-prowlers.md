@@ -2,7 +2,7 @@
 
 Seraphon · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-seraphon-sunblooded-prowlers
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-seraphon-sunblooded-prowlers
 
 ## Verdict: GOOD VALUE
 
@@ -48,7 +48,7 @@ GOOD VALUE: 41.4% under buying the contents separately ($132.99 against $227.00 
 | Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-seraphon-sunblooded-prowlers-gw-70-882.html) |
 | Noble Knight Games | $128.95 | Out of stock, last stocked Dec 11, 2026, not a live price; product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148312215/Spearhead---Sunblooded-Prowlers) |
 | Element Games (UK) | £80.76 | No longer distributed to Element Games, Games Workshop direct only; UK price in GBP, checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/seraphon/spearhead-seraphon-sunblooded-prowlers) |
-| Walmart | $139.84 | Out of stock (Walmart Marketplace Seller): Izzi's Gym, Walmart Marketplace listing checked Dec 18, 2026; last in-stock price shown [Listing](https://www.walmart.com/ip/16773622370) |
+| Walmart | $139.84 | Out of stock (Walmart Marketplace Seller): Izzi's Gym, Walmart Marketplace listing checked Dec 21, 2026; last in-stock price shown [Listing](https://www.walmart.com/ip/16773622370) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F9YT2H9W?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

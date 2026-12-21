@@ -2,7 +2,7 @@
 
 Ossiarch Bonereapers · Warhammer Underworlds · Warband Box · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-thanateks-tithe
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-thanateks-tithe
 
 ## Verdict: GOOD VALUE
 
@@ -48,7 +48,7 @@ GOOD VALUE: $39.95 is 16.8% under MSRP ($48.00). Solid math without needing ever
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $39.95 | In stock, product page checked Dec 19, 2026 [Listing](https://ca.nobleknight.com/P/2148418726/Thanateks-Tithe) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $41.65 | In stock, Champion Card Collector (Walmart Marketplace Seller), ZIP 98446, checked Dec 18, 2026; exact listing (title drops the apostrophe: 'Thanateks Tithe') [Listing](https://www.walmart.com/ip/19695608756) |
+| Walmart | $41.65 | In stock, Little Big Wars LLC (Walmart Marketplace Seller), ZIP 98446, checked Dec 21, 2026; exact listing (title drops the apostrophe: 'Thanateks Tithe') [Listing](https://www.walmart.com/ip/19695608756) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GNNHNG8C?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

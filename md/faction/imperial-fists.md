@@ -2,7 +2,7 @@
 
 The praetorians of Terra. Dorn's sons hold the wall and dare you to move them, Company Heroes and Terminators behind a gunline of Heavy Intercessors, with an upgrade frame to make them unmistakably Fists.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-fists
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/imperial-fists
 
 4 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

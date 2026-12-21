@@ -2,7 +2,7 @@
 
 The Sylvaneth are Alarielle's tree-spirits of Ghyran: Dryads and Revenants beneath towering Treelords, spreading creeping overgrowth that makes them tougher and harder to pin down. A new battletome in April 2026 refreshed the range alongside the Grove Guardian, the Spitewing Flight Spearhead and the Strongroot Grove Battleforce. Spearhead boxes carry no points; Battleforces and Regiments of Renown are judged on matched-play points per dollar.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sylvaneth
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sylvaneth
 
 ## What is the best Sylvaneth box to start with?
 
@@ -15,7 +15,7 @@ The best-value Sylvaneth box GreyHoard tracks right now is Spearhead: Sylvaneth 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Battleforce: Strongroot Grove](https://greyhoard.com/box/battleforce-strongroot-grove.md) | Battleforce | Discontinued | 9 | 1160 | $250.00 | $216.75 | GREAT VALUE |
-| [Battleforce: Outcast Spitegrove](https://greyhoard.com/box/battleforce-outcast-spitegrove.md) | Battleforce | Discontinued | 37 | 1070 | $250.00 | $219.71 | GREAT VALUE |
+| [Battleforce: Outcast Spitegrove](https://greyhoard.com/box/battleforce-outcast-spitegrove.md) | Battleforce | Discontinued | 37 | 1070 | $250.00 | $219.47 | GREAT VALUE |
 | [The Twisted Branch](https://greyhoard.com/box/the-twisted-branch.md) | Regiment of Renown | Current | 9 | 210 | $77.00 | $65.95 | GOOD VALUE |
 | [Spearhead: Sylvaneth - Bitterbark Copse](https://greyhoard.com/box/aos-spearhead-sylvaneth-bitterbark-copse) | Spearhead | Discontinued | 10 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Battleforce: Revenant Wargrove](https://greyhoard.com/box/battleforce-revenant-wargrove) | Battleforce | Discontinued | 29 | n/a | $210.00 | not tracked | NOT SCORED |

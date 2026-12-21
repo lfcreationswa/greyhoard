@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Age of Sigmar · Spearhead · 2024 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-stormcast-yndrasta
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-stormcast-yndrasta
 
 ## Verdict: GREAT VALUE
 
@@ -47,7 +47,7 @@ GREAT VALUE: 49.6% under buying the contents separately ($132.60 against $263.00
 | Miniature Market | - | Not listed right now |
 | Noble Knight Games | - | Listed out of print / out of stock, no price right now |
 | Element Games (UK) | £80.76 | In stock (10+ in stock at check), UK price in GBP (RRP £95.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/games-workshop/new-warhammer-age-of-sigmar/age-of-sigmar-spearhead/spearhead-boxed-sets/spearhead-stormcast-eternals) |
-| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Flipside Gaming, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/5375388229) |
+| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Flipside Gaming, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/5375388229) |
 | Flipside Gaming | $132.60 | In stock, product page checked Dec 20, 2026 [Listing](https://flipsidegaming.com/products/spearhead-stormcast-eternals) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HQ93NZMB?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

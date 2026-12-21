@@ -2,7 +2,7 @@
 
 Drukhari · Kill Team · Kill Team · 2023 · Discontinued
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-hand-of-the-archon
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-hand-of-the-archon
 
 ## Verdict: FAIR VALUE
 
@@ -42,7 +42,7 @@ FAIR VALUE: $54.75 is 8.8% under MSRP ($60.00), priced about where its contents 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Walmart | $54.75 | In stock, KAB Sports Cards (Walmart Marketplace Seller), checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/2173592160) |
+| Walmart | $54.75 | In stock, KAB Sports Cards (Walmart Marketplace Seller), checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/2173592160) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DPMY5CGJ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

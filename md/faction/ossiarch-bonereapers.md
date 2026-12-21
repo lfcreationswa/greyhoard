@@ -2,11 +2,11 @@
 
 Nagash's bone-tithe empire: disciplined constructs harvested from the dead, Mortek phalanxes, Kavalos cavalry and towering elite war-goliaths, each legion a perfectly ordered machine of bone. Spearhead has no points, so its boxes are judged on cost per model and separate-kit saving.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ossiarch-bonereapers
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ossiarch-bonereapers
 
 ## What is the best Ossiarch Bonereapers box to start with?
 
-The best-value Ossiarch Bonereapers box GreyHoard tracks right now is Heralds of the Bone-Tithe, rated GREAT VALUE at $82.88, checked Dec 18, 2026. It contains 14 models. The cheapest current Ossiarch Bonereapers box is Warhammer Underworlds: Thanatek's Tithe at $39.95, checked Dec 19, 2026.
+The best-value Ossiarch Bonereapers box GreyHoard tracks right now is Heralds of the Bone-Tithe, rated GREAT VALUE at $82.88, checked Dec 21, 2026. It contains 14 models. The cheapest current Ossiarch Bonereapers box is Warhammer Underworlds: Thanatek's Tithe at $39.95, checked Dec 19, 2026.
 
 9 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 4 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Kruleboyz · Warhammer Age of Sigmar · Spearhead · 2024 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-orruk-warclans-kruleboyz
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-orruk-warclans-kruleboyz
 
 ## Verdict: GREAT VALUE
 
@@ -47,7 +47,7 @@ GREAT VALUE: 46.4% under buying the contents separately ($132.60 against $247.50
 | Miniature Market | - | Not listed right now |
 | Noble Knight Games | - used copy only | Used copy only, a secondary-market price, never published here as a retail price [Listing](https://www.nobleknight.com/P/2148510140/Spearhead---Orruk-Warclans) |
 | Element Games (UK) | £80.76 | In stock (7 at check), UK price in GBP (RRP £95.00), checked Dec 10, 2026. Not used in USD value math. |
-| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Collectors Expedition, Walmart Marketplace listing checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/14414958590) |
+| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Collectors Expedition, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/14414958590) |
 | On Board Gaming | $132.60 | In stock, product page checked Dec 20, 2026 [Listing](https://on-boardgaming.com/collections/orruk-warclans/products/spearhead-orruk-warclans) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

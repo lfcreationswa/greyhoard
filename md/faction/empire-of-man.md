@@ -2,11 +2,11 @@
 
 State Troops, missile troops, Flagellants and Pistoliers under a General of the Empire. The Battle March army is a complete ~600-point force, judged on points per dollar, cost per model and separate-kit saving.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/empire-of-man
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/empire-of-man
 
 ## What is the best Empire of Man box to start with?
 
-The best-value Empire of Man box GreyHoard tracks right now is Empire of Man: Battle March Army, rated GREAT VALUE at $144.50, checked Dec 18, 2026. It contains 56 models and 600 points.
+The best-value Empire of Man box GreyHoard tracks right now is Empire of Man: Battle March Army, rated GREAT VALUE at $144.50, checked Dec 21, 2026. It contains 56 models and 600 points.
 
 2 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 

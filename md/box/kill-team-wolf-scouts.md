@@ -2,7 +2,7 @@
 
 Space Wolves · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-wolf-scouts
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-wolf-scouts
 
 ## Verdict: FAIR VALUE
 
@@ -43,7 +43,7 @@ FAIR VALUE: $61.20 is 11.3% under MSRP ($69.00), priced about where its contents
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $62.95 | In stock, product page checked Dec 20, 2026 [Listing](https://eu.nobleknight.com/P/2148404196/Wolf-Scouts?SS=EUR) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Walmart | $61.20 | In stock, Champion Card Collector (Walmart Marketplace Seller), checked Dec 18, 2026 [Listing](https://www.walmart.com/ip/19519055489) |
+| Walmart | $61.20 | In stock, Champion Card Collector (Walmart Marketplace Seller), checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/19519055489) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GHP5LMM5?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

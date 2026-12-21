@@ -2,7 +2,7 @@
 
 The Blacktalons, Neave Blacktalon's named Stormcast heroes, a Warcry warband that is also an Age of Sigmar Regiment of Renown for Order armies. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/the-blacktalons
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/the-blacktalons
 
 1 decoded boxes across Warcry. 1 with a tracked best price.
 
@@ -10,7 +10,7 @@ Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. 
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [The Blacktalons](https://greyhoard.com/box/warcry-the-blacktalons.md) | Warband Box | Discontinued | 5 | 980 | $82.00 | $71.40 | GREAT VALUE |
+| [The Blacktalons](https://greyhoard.com/box/warcry-the-blacktalons.md) | Warband Box | Discontinued | 5 | 980 | $82.00 | $69.70 | GREAT VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 

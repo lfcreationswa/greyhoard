@@ -2,11 +2,11 @@
 
 Sigmar's golden host is the poster army of Age of Sigmar and the deepest catalogue on this site, with thirty-three boxes across Age of Sigmar, Warcry and Warhammer Underworlds. Starter sets, launch boxes, Spearheads and warbands all compete for the same wallet. That depth is a trap as much as a gift: older starter contents often duplicate what newer boxes include. Compare verdicts across eras before buying twice.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/stormcast-eternals
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/stormcast-eternals
 
 ## What is the best Stormcast Eternals box to start with?
 
-The best-value Stormcast Eternals box GreyHoard tracks right now is Age of Sigmar Starter Set (2024), rated GREAT VALUE at $100.30, checked Dec 18, 2026. It contains 35 models. The cheapest current Stormcast Eternals box is Age of Sigmar Introductory Set (2024) at $61.99, checked Dec 15, 2026.
+The best-value Stormcast Eternals box GreyHoard tracks right now is Age of Sigmar Starter Set (2024), rated GREAT VALUE at $100.30, checked Dec 21, 2026. It contains 35 models. The cheapest current Stormcast Eternals box is Age of Sigmar Introductory Set (2024) at $61.99, checked Dec 15, 2026.
 
 33 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 14 with a tracked best price.
 

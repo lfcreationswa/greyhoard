@@ -2,11 +2,11 @@
 
 Tanks and troops in volume. The Guard is a horde of infantry backed by artillery and armoured vehicles, and twenty-four boxes are catalogued across Warhammer 40,000 and Kill Team, including eleven Kill Team boxes. Army boxes are usually the value play, because buying infantry squads one at a time is the most expensive route in the hobby. Kill Team boxes double as cheap squad reinforcements.
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/astra
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/astra
 
 ## What is the best Astra Militarum box to start with?
 
-The best-value Astra Militarum box GreyHoard tracks right now is Kill Team: Ratlings, rated GREAT VALUE at $49.46, checked Dec 18, 2026. It contains 11 models.
+The best-value Astra Militarum box GreyHoard tracks right now is Kill Team: Ratlings, rated GREAT VALUE at $49.46, checked Dec 21, 2026. It contains 11 models.
 
 24 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Astra Militarum box GreyHoard tracks right now is Kill Team: Ratl
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Battleforce: Astra Militarum Platoon](https://greyhoard.com/box/astra-militarum-platoon.md) | Battleforce | Current | 20 | 605 | $265.00 | $225.25 | FAIR VALUE |
+| [Battleforce: Astra Militarum Platoon](https://greyhoard.com/box/astra-militarum-platoon.md) | Battleforce | Current | 20 | 605 | $265.00 | $223.04 | FAIR VALUE |
 | [Combat Patrol: Astra Militarum](https://greyhoard.com/box/cp-astra-v.md) | Combat Patrol | Current | 25 | 285 | $177.00 | $139.95 | POOR VALUE |
 | [Armageddon Battalion: Astra Militarum](https://greyhoard.com/box/armageddon-battalion-astra-militarum) | Battalion | Discontinued | 14 | 505 | $255.00 | not tracked | NOT SCORED |
 | [Battleforce: Cadian Defence Force](https://greyhoard.com/box/astra-army) | Battleforce | Discontinued | 27 | 680 | $230.00 | not tracked | NOT SCORED |

@@ -2,7 +2,7 @@
 
 Maggotkin of Nurgle · Warhammer Age of Sigmar · Battleforce · 2026 · Current
 
-Data as of December 20, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-plaguesworn-host
+Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-plaguesworn-host
 
 ## Verdict: GREAT VALUE
 
