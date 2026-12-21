@@ -23,11 +23,7 @@ POOR VALUE: the best tracked price, $58.65, is 12.8% over the $52.00 MSRP, and e
 
 | Unit | Models | Points |
 |---|---|---|
-| Knight-Arcanum (Stormcast Eternals) | 1 | 110 |
-| Vindictors (Stormcast Eternals) | 5 | 90 |
-| Killaboss (Kruleboyz) | 1 | - |
-| Stab-grot (Kruleboyz) | 1 | - |
-| Gutrippaz (Kruleboyz) | 10 | 150 |
+| Killaboss (Kruleboyz) + Stab-grot (Kruleboyz) (points combined) | 2 | 70 |
 
 ## Strengths
 

@@ -19,6 +19,13 @@ module.exports = async (req, res) => {
     return;
   }
   const body = await readBody(req);
+  // Honeypot spam trap (Dec 21, 2026, code audit finding 10): real forms
+  // never fill the hidden "website" field; bots do. Answer 200 and store
+  // nothing so the trap stays invisible.
+  if (body && String(body.website || '').trim()) {
+    res.status(200).json({ ok: true });
+    return;
+  }
   const email = String((body && body.email) || '').trim();
   const source = String((body && body.source) || '').slice(0, 40);
   if (email.length > 254 || !EMAIL.test(email)) {

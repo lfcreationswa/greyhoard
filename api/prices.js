@@ -76,6 +76,10 @@ module.exports = async (req, res) => {
     return res.status(200).json({ ok: true, inserted, rejected });
   }
   if (req.method !== 'GET') return res.status(405).json({ ok: false, error: 'method not allowed' });
+  // Read path hardened Dec 21, 2026 (code audit finding 5): the full
+  // observation trail is only returned to the sweep secret holder; public
+  // callers get the daily-best aggregate the hidden display needs.
+  const fullAccess = !!process.env.SWEEP_SECRET && (req.headers['x-sweep-secret'] || '') === process.env.SWEEP_SECRET;
   const box = String((req.query && req.query.box) || '').trim();
   const empty = { ok: true, box, available: false, rows: [], dailyBest: [], lastChecked: null, trackingSince: '2026-12' };
   if (!/^[a-z0-9][a-z0-9-]{0,120}$/.test(box)) return res.status(200).json(empty);
@@ -92,14 +96,14 @@ module.exports = async (req, res) => {
          FROM price_history
          WHERE box_id = $1 AND in_stock AND currency = 'USD'
        ) s ORDER BY day ASC, price ASC`, [box]);
-    const outRows = rows.map((r) => ({
+    const outRows = fullAccess ? rows.map((r) => ({
       retailer: r.retailer,
       price: Number(r.price),
       currency: r.currency,
       in_stock: !!r.in_stock,
       checked_at: r.checked_at instanceof Date ? r.checked_at.toISOString() : String(r.checked_at),
       url: r.url || null,
-    }));
+    })) : [];
     const dailyBest = (daily || []).map((r) => ({
       day: r.day instanceof Date ? r.day.toISOString().slice(0, 10) : String(r.day).slice(0, 10),
       price: Number(r.price),

@@ -1,6 +1,6 @@
 # Necrons
 
-Durable, forgiving to paint and regularly bundled, Necrons are an elite-to-midrange army of robotic infantry, destroyers and monolith-class centrepieces. Eighteen boxes are catalogued across Warhammer 40,000 and Kill Team, including six Battleforces and two Combat Patrols. Starter-set splits have often been the cheapest route in. Because the range is deep, older boxes must beat current ones on numbers, not nostalgia.
+Durable, forgiving to paint and regularly bundled, Necrons are an elite-to-midrange army of robotic infantry, destroyers and monolith-class centrepieces. Twenty-four boxes are catalogued across Warhammer 40,000 and Kill Team, including six Battleforces and two Combat Patrols. Starter-set splits have often been the cheapest route in. Because the range is deep, older boxes must beat current ones on numbers, not nostalgia.
 
 Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/necrons
 

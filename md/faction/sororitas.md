@@ -1,6 +1,6 @@
 # Adepta Sororitas
 
-The Daughters of the Emperor field faith-driven infantry in power armour, backed by flamers, melta weapons and penitent engines. Fifteen boxes are catalogued across Warhammer 40,000 and Kill Team, including four Battleforces and six Kill Team boxes. Infantry-heavy contents make cost per model a fair test alongside points. Character duplicates are the usual waste in this range, so check the hero count.
+The Daughters of the Emperor field faith-driven infantry in power armour, backed by flamers, melta weapons and penitent engines. Sixteen boxes are catalogued across Warhammer 40,000 and Kill Team, including four Battleforces and six Kill Team boxes. Infantry-heavy contents make cost per model a fair test alongside points. Character duplicates are the usual waste in this range, so check the hero count.
 
 Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sororitas
 

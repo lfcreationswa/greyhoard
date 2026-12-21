@@ -1,6 +1,6 @@
 # Nighthaunt
 
-Nagash's spectral processions are an army of ghosts: fast, fragile in isolation, and reliant on stacking debuffs and returning slain models. Eight boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, from Spearheads to warbands. Spearhead has no points system, so those boxes are judged on cost per model and discount. The larger Battleforces reward players who want the horde end of the range.
+Nagash's spectral processions are an army of ghosts: fast, fragile in isolation, and reliant on stacking debuffs and returning slain models. Twelve boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, from Spearheads to warbands. Spearhead has no points system, so those boxes are judged on cost per model and discount. The larger Battleforces reward players who want the horde end of the range.
 
 Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/nighthaunt
 

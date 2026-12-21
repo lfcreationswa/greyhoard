@@ -1,6 +1,6 @@
 # T'au Empire
 
-For the Greater Good: a shooting army of Fire Warriors, battlesuits and auxiliaries that wins at range and folds in close combat. Eighteen boxes are catalogued across Warhammer 40,000 and Kill Team, including three Combat Patrols and five Battleforces. Model-count-heavy boxes flatter cost per model, so points per dollar is the sterner test. Check that a box balances infantry, suits and marker support rather than doubling one role.
+For the Greater Good: a shooting army of Fire Warriors, battlesuits and auxiliaries that wins at range and folds in close combat. Twenty boxes are catalogued across Warhammer 40,000 and Kill Team, including three Combat Patrols and five Battleforces. Model-count-heavy boxes flatter cost per model, so points per dollar is the sterner test. Check that a box balances infantry, suits and marker support rather than doubling one role.
 
 Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tau
 

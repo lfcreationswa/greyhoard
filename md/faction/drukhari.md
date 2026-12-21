@@ -1,6 +1,6 @@
 # Drukhari
 
-The Dark City's raiders are fast, fragile and lethal, built around Kabalite infantry, Wych cults, Haemonculus covens and open-topped transports. Twelve boxes are catalogued across Warhammer 40,000 and Kill Team, spanning Start Collecting sets, Battleforces and a Maelstrom Battalion. Sub-faction matters here: a Coven box does little for a Kabal list. Judge each box against the third of the range you actually intend to field.
+The Dark City's raiders are fast, fragile and lethal, built around Kabalite infantry, Wych cults, Haemonculus covens and open-topped transports. Thirteen boxes are catalogued across Warhammer 40,000 and Kill Team, spanning Start Collecting sets, Battleforces and a Maelstrom Battalion. Sub-faction matters here: a Coven box does little for a Kabal list. Judge each box against the third of the range you actually intend to field.
 
 Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/drukhari
 
