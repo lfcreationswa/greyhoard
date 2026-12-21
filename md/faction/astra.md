@@ -32,7 +32,7 @@ The best-value Astra Militarum box GreyHoard tracks right now is Kill Team: Ratl
 | [Kill Team: Starter Set (2022)](https://greyhoard.com/box/kill-team-starter-set-2022) | Kill Team | Discontinued | 23 | n/a | $99.00 | not tracked | NOT SCORED |
 | [Kill Team: Terror on Devlan](https://greyhoard.com/box/kill-team-terror-on-devlan) | Kill Team | Discontinued | 23 | n/a | $165.00 | not tracked | NOT SCORED |
 | [Kill Team: Veteran Guardsmen](https://greyhoard.com/box/kill-team-veteran-guardsmen) | Kill Team | Discontinued | 11 | n/a | $55.00 | not tracked | NOT SCORED |
-| [Battleforce: Krieg Siege Platoon](https://greyhoard.com/box/krieg-siege-platoon) | Battleforce | Discontinued | 34 | 445 | $250.00 | not tracked | NOT SCORED |
+| [Battleforce: Krieg Siege Platoon](https://greyhoard.com/box/krieg-siege-platoon) | Battleforce | Discontinued | 33 | 445 | $250.00 | not tracked | NOT SCORED |
 | [Kill Team: Hivestorm](https://greyhoard.com/box/kt-hivestorm) | Kill Team | Discontinued | 22 | n/a | $230.00 | not tracked | NOT SCORED |
 | [Kill Team: Ratlings](https://greyhoard.com/box/kt-ratlings.md) | Kill Team | Current | 11 | n/a | $72.00 | $49.46 | GREAT VALUE |
 | [Kill Team: Tempestus Aquilons](https://greyhoard.com/box/kt-tempestus-aquilons.md) | Kill Team | Current | 11 | n/a | $72.00 | $61.20 | GOOD VALUE |

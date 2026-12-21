@@ -16,7 +16,7 @@ The best-value T'au Empire box GreyHoard tracks right now is Kill Team: Vespid S
 |---|---|---|---|---|---|---|---|
 | [Combat Patrol: T'au Empire](https://greyhoard.com/box/cp-tau.md) | Combat Patrol | Current | 29 | 320 | $177.00 | $144.55 | POOR VALUE |
 | [T'au Empire Army Box: Kroot Hunting Pack](https://greyhoard.com/box/kroot-hunting-pack.md) | Army Box | Discontinued | 26 | 365 | $220.00 | $180.00 | FAIR VALUE |
-| [Battleforce: Rapid Insertion Cadre](https://greyhoard.com/box/battleforce-rapid-insertion-cadre) | Battleforce | Discontinued | 24 | 530 | $170.00 | not tracked | NOT SCORED |
+| [Battleforce: Rapid Insertion Cadre](https://greyhoard.com/box/battleforce-rapid-insertion-cadre) | Battleforce | Discontinued | 23 | 530 | $170.00 | not tracked | NOT SCORED |
 | [Battleforce: Starclaimer Hunter Cadre](https://greyhoard.com/box/battleforce-starclaimer-hunter-cadre) | Battleforce | Discontinued | 29 | 420 | $170.00 | not tracked | NOT SCORED |
 | [Battleforce: Starpulse Cadre](https://greyhoard.com/box/battleforce-starpulse-cadre) | Battleforce | Discontinued | 41 | 470 | $210.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: T'au Empire](https://greyhoard.com/box/boarding-patrol-tau-empire) | Boarding Patrol | Discontinued | 23 | 250 | $130.00 | not tracked | NOT SCORED |
