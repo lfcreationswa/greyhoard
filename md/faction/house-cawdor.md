@@ -17,7 +17,7 @@ The best-value House Cawdor box GreyHoard tracks right now is Necromunda: Cawdor
 | [Necromunda: Cawdor Gang](https://greyhoard.com/box/necromunda-cawdor-gang.md) | Gang Box | Current | 10 | n/a | $55.00 | $46.75 | GOOD VALUE |
 | [Necromunda: Cawdor Redemptionists](https://greyhoard.com/box/necromunda-cawdor-redemptionists.md) | Reinforcement Box | Current | 6 | n/a | $55.00 | $45.99 | GOOD VALUE |
 | [Necromunda: Cawdor Ridge Walkers](https://greyhoard.com/box/necromunda-cawdor-ridge-walkers.md) | Vehicle Box | Current | 4 | n/a | $55.00 | $46.75 | GOOD VALUE |
-| [Necromunda: Cawdor Underhive Crew](https://greyhoard.com/box/necromunda-cawdor-underhive-crew.md) | Gang Box | Current | 16 | n/a | $97.50 | $79.91 | FAIR VALUE |
+| [Necromunda: Cawdor Underhive Crew](https://greyhoard.com/box/necromunda-cawdor-underhive-crew.md) | Gang Box | Current | 16 | n/a | $97.50 | $79.90 | FAIR VALUE |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology
 
