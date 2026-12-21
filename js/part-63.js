@@ -117,3 +117,9 @@ var GH_KIT_PRICES={"grey-knights-castellan-crowe-gw-57-12":[["Noble Knight",43.9
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* Initial route: called only after every part (incl. GH_KITS/GH_BOX_UNITS
+   in part-62/63) has loaded. Moved here Dec 20, 2026 (visitor audit item 1):
+   calling it at the end of part-61 threw on box pages and left the generic
+   snapshot showing on cold loads. */
+route();

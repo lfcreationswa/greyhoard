@@ -370,6 +370,10 @@ select,input{font-size:16px}
  .hero img{max-width:150px}
  .quick{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px;-webkit-overflow-scrolling:touch}
  .quick button{flex:none}
+ .quick{scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 88%,transparent 100%);mask-image:linear-gradient(to right,#000 88%,transparent 100%)}
+ .quick::-webkit-scrollbar{display:none}
+ .breadcrumb{font-size:13px}
+ .breadcrumb a,.breadcrumb span{min-height:36px;padding:6px 0}
  .filters label{font-size:12px}
  .filters select,.filters input{min-height:44px;font-size:16px}
  .foot{grid-template-columns:1fr 1fr;padding:20px 12px 18px;gap:14px}
@@ -437,3 +441,15 @@ body *{visibility:hidden}
 .cheatsheet th,.cheatsheet td{border:1px solid #999;padding:5pt 8pt;text-align:left}
 .cheatsheet .cs-foot{font-size:9pt;color:#444}
 }
+
+/* Visitor-benefit fixes Dec 20, 2026 */
+.heroprice{margin:12px auto 0;max-width:660px;color:var(--silver);line-height:1.6}
+.heroprice a{color:var(--redtext)}
+.fcard .fbest{margin-top:8px;color:var(--silver)}
+.fcard .fbest b{color:#fff}
+.top10{margin:10px 0 4px;padding-left:22px;line-height:2}
+.top10 a{color:var(--redtext);font-weight:600}
+.stickybar .sbdate{color:var(--muted);font-size:13px}
+.byline-g{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.byline-g a{color:var(--redtext)}
+.filtertoggle .fset{font-weight:400;text-transform:none;letter-spacing:0}
