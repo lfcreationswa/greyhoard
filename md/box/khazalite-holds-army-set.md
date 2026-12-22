@@ -2,7 +2,7 @@
 
 Khazalite Holds · Warhammer Age of Sigmar · Army Box · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/khazalite-holds-army-set
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/khazalite-holds-army-set
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 The Heresy-era priesthood of Mars is a different range from the 41st Millennium's Adeptus Mechanicus: Thralls, Thallax, Castellax robots and automata in 30k styling. Four boxes are catalogued for Warhammer: The Horus Heresy, three Battle Groups and a Combat Force. Heresy points are loadout-dependent, so verdicts lean on discount and separate-kit savings. Model counts run low and cost per model runs high by design.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mechanicum-hh
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mechanicum-hh
 
 ## What is the best Mechanicum (Horus Heresy) box to start with?
 

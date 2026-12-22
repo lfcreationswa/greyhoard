@@ -2,7 +2,7 @@
 
 Imperial Agents · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-imperial-agents
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-imperial-agents
 
 ## Verdict: POOR VALUE
 
@@ -50,8 +50,8 @@ Combat Patrol: Imperial Agents is 330 points from 28 models, rated POOR VALUE at
 | US FLGS stores (Brookhurst Hobbies / WargamesUSA / Flipside Gaming) | $150.45 | Shown in stock in SEARCH SNIPPETS, product pages not opened. Provisional price basis, labelled as such |
 | Dicehead Games | $150.45 | Category page shows $150.45 sale / $177.00 regular, but its product page showed no price or stock status, stock unstated Category listing checked Dec 14, 2026. [Listing](https://www.dicehead.com/collections/aos-idoneth-deepkin-copy) |
 | Miniature Market | - | Not listed right nows |
-| Noble Knight Games | $149.95 | Listed “Out of Print”, OUT OF STOCK, last stocked Feb 8, 2026, not a live price. Checked Dec 21, 2026. [Listing](https://www.Nobleknight.com/P/2148183372/Combat-Patrol---Imperial-Agents) |
-| Element Games (UK) | £92.65 | In stock (10+ In Stock at check), UK price in GBP (RRP £109.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-imperial-agents) |
+| Noble Knight Games | $149.95 | Listed “Out of Print”, OUT OF STOCK, last stocked Feb 8, 2026, not a live price. Checked Dec 22, 2026. [Listing](https://www.Nobleknight.com/P/2148183372/Combat-Patrol---Imperial-Agents) |
+| Element Games (UK) | £92.65 | In stock (10+ in stock at check), UK price in GBP (RRP £109.00), checked Dec 22, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-imperial-agents) |
 | Walmart | $150.45 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/9394961680) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DC6QK8DN?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

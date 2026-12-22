@@ -2,7 +2,7 @@
 
 Drukhari · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-drukhari
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-drukhari
 
 ## Verdict: POOR VALUE
 

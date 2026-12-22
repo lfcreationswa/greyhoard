@@ -2,7 +2,7 @@
 
 The Underhive Brutes of Necromunda, Ambots, Servitor Ogryns and other hired muscle any gang can field. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underhive-brutes
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underhive-brutes
 
 ## What is the best Underhive Brutes box to start with?
 

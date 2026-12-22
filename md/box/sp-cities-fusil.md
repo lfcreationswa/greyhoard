@@ -2,7 +2,7 @@
 
 Cities of Sigmar · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-cities-fusil
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-cities-fusil
 
 ## Verdict: GOOD VALUE
 

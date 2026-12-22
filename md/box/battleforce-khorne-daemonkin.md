@@ -2,7 +2,7 @@
 
 World Eaters · Warhammer 40,000 · Battleforce · 2026 · Discontinued
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-khorne-daemonkin
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-khorne-daemonkin
 
 ## Verdict: GOOD VALUE
 

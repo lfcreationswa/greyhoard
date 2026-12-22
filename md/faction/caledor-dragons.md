@@ -2,7 +2,7 @@
 
 The Caledor Dragons High Elf team, Linemen, Phoenix Warriors, Dragon Princes and White Lions on Third Season fees. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/caledor-dragons
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/caledor-dragons
 
 ## What is the best Caledor Dragons (High Elf) box to start with?
 

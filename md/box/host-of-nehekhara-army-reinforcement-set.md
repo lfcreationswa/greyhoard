@@ -2,7 +2,7 @@
 
 Tomb Kings of Khemri · Warhammer: The Old World · Army Reinforcement Set · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/host-of-nehekhara-army-reinforcement-set
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/host-of-nehekhara-army-reinforcement-set
 
 ## Verdict: FAIR VALUE
 
@@ -45,7 +45,7 @@ FAIR VALUE: 2.95 points per dollar at $193.38, 15% under MSRP, and 48.6% under b
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $227.50 | Last-verified MSRP (launch price in the notes), While-stocks-last Army Reinforcement Set (no general, no rules). No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/host-of-nehekhara-army-reinforcement-set-2026) |
-| Miniature Market | $193.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-The-Old-World-Tomb-Kings-of-Khemri-Host-of-Nehekhara-Army-Reinforcement-Set-New-Arrival/GW-70-23-2026) |
+| Miniature Market | $193.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-The-Old-World-Tomb-Kings-of-Khemri-Host-of-Nehekhara-Army-Reinforcement-Set-New-Arrival/GW-70-23-2026) |
 | Noble Knight Games | - | Exact page surfaced only as a search snippet; not verified from an opened page Dec 10, 2026, price/link not published |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
 | Walmart | $193.38 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/21261816894) |

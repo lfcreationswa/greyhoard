@@ -2,7 +2,7 @@
 
 Fire Mountain Gut Busters (Ogre) · Blood Bowl · Team Box · 2019 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-ogre-team-fire-mountain-gut-busters
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-ogre-team-fire-mountain-gut-busters
 
 ## Verdict: GOOD VALUE
 
@@ -43,7 +43,7 @@ GOOD VALUE: $49.30 is 15% under MSRP ($58.00). Solid math without needing every 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $58.00 | Last-verified MSRP, Team Box. No affiliate program |
-| Miniature Market | $49.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/gw-202-02.html) |
+| Miniature Market | $49.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/gw-202-02.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $49.30 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 21, 2026, ZIP 98446; listing title is generic 'Blood Bowl: Ogre Team', the only Ogre team box in the census, product image is this box (flagged); a second exact-title listing at $58.00 (Little Shop of Magic) also surfaced [Listing](https://www.walmart.com/ip/6285371341) |

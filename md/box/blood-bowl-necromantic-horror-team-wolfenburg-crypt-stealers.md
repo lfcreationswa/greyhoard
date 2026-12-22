@@ -2,7 +2,7 @@
 
 Wolfenburg Crypt-stealers (Necromantic Horror) · Blood Bowl · Team Box · 2020 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-necromantic-horror-team-wolfenburg-crypt-stealers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-necromantic-horror-team-wolfenburg-crypt-stealers
 
 ## Verdict: GOOD VALUE
 

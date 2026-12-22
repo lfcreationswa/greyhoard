@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Combat Patrol · 2023 · Discontinued
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-space-marines
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-space-marines
 
 ## Verdict: FAIR VALUE
 

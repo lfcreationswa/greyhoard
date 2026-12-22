@@ -2,7 +2,7 @@
 
 The undying legions of Nehekhara, skeleton blocks, chariots and a Necrolith Bone Dragon. Their core box packs 93 models and a 1,250-point muster; Old World points are never mixed into 40K rankings.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tomb-kings-of-khemri
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tomb-kings-of-khemri
 
 ## What is the best Tomb Kings of Khemri box to start with?
 

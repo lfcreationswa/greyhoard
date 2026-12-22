@@ -2,7 +2,7 @@
 
 Pirates of the void, the Corsairs are a small, fast raiding force built around Skyreavers, Voidreavers and a Wave Serpent transport. Four boxes are catalogued across Warhammer 40,000 and Kill Team, including a Combat Patrol and a Battleforce. Small ranges mean each box is close to a complete starting force. Judge them on cohesion and separate-kit savings, because there is little redundancy to absorb a dud unit.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari-corsairs
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari-corsairs
 
 ## What is the best Aeldari Corsairs box to start with?
 

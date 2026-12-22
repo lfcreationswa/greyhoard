@@ -2,7 +2,7 @@
 
 Nurgle's Rotters (Nurgle) · Blood Bowl · Team Box · 2018 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-nurgle-team-nurgles-rotters
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-nurgle-team-nurgles-rotters
 
 ## Verdict: GOOD VALUE
 

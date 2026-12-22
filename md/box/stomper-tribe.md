@@ -2,7 +2,7 @@
 
 Sons of Behemat · Warhammer Age of Sigmar · Value bundle · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/stomper-tribe
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/stomper-tribe
 
 ## Verdict: GOOD VALUE
 

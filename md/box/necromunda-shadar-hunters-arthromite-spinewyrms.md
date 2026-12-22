@@ -2,7 +2,7 @@
 
 Ash Waste Nomads · Necromunda · Reinforcement Box · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-shadar-hunters-arthromite-spinewyrms
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-shadar-hunters-arthromite-spinewyrms
 
 ## Verdict: GOOD VALUE
 

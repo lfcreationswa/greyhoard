@@ -2,7 +2,7 @@
 
 Helsmiths of Hashut · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-helsmiths-of-hashut-helforge-host
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-helsmiths-of-hashut-helforge-host
 
 ## Verdict: GREAT VALUE
 

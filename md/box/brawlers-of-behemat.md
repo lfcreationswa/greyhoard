@@ -2,7 +2,7 @@
 
 Sons of Behemat · Warhammer Age of Sigmar · Boxed Game · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/brawlers-of-behemat
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/brawlers-of-behemat
 
 ## Verdict: FAIR VALUE
 
@@ -40,7 +40,7 @@ FAIR VALUE: 2.76 points per dollar at $267.75, 15% under MSRP, and 41.2% under b
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $315.00 | Launch/last-verified MSRP, Standalone two-player Mega-Gargant duel game (2026), NOT a plain value bundle. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/age-of-sigmar-brawlers-of-behemat-2026-eng) |
-| Miniature Market | $267.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Sons-of-Behemat-Brawlers-of-Behemat/GW-93-14-2026) |
+| Miniature Market | $267.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Sons-of-Behemat-Brawlers-of-Behemat/GW-93-14-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | $267.75 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 21, 2026. Walmart search_products ZIP 98446 checked Dec 21, 2026: genuine exact listing 'Sons of Behemat - Brawlers of Behemat', marketplace seller Zentra, LLC, $267.75, in stock [Listing](https://www.walmart.com/ip/21115507139) |

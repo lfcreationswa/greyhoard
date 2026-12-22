@@ -2,7 +2,7 @@
 
 House Delaque · Necromunda · Gang Box · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-delaque-underhive-crew
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-delaque-underhive-crew
 
 ## Verdict: FAIR VALUE
 

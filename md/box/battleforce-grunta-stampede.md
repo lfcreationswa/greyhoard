@@ -2,7 +2,7 @@
 
 Ironjawz · Warhammer Age of Sigmar · Battleforce · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-grunta-stampede
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-grunta-stampede
 
 ## Verdict: GREAT VALUE
 
@@ -42,10 +42,10 @@ GREAT VALUE: 3.64 points per dollar at $216.75, 15% under MSRP, and 40.8% under 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $255.00 | Current MSRP, Christmas 2026 wave, while stocks last. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/orruk-warclans-grunta-stampede-2026) |
-| Miniature Market | $216.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Orruk-Warclans-Battleforce-Grunta-Stampede-New-Arrival/GW-71-891-2026) |
+| Miniature Market | $216.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Orruk-Warclans-Battleforce-Grunta-Stampede-New-Arrival/GW-71-891-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
-| GameNerdz | $216.75 | In stock, product page checked Dec 20, 2026 [Listing](https://www.gamenerdz.com/warhammer-age-of-sigmar-orruk-warclans-battleforce-grunta-stampede) |
+| GameNerdz | $216.75 | In stock, product page checked Dec 22, 2026 [Listing](https://www.gamenerdz.com/warhammer-age-of-sigmar-orruk-warclans-battleforce-grunta-stampede) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR3N866S?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

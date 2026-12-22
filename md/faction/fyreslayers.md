@@ -2,11 +2,11 @@
 
 The Grimmdron's duardin, now mustered under the Khazalite Holds banner, the Magmic Fyrd box is Khazalite Holds branded and built around a Runefather on a fire-breathing Magmadroth. Spearhead has no points, so it is judged on cost per model and discount.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fyreslayers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fyreslayers
 
 ## What is the best Fyreslayers box to start with?
 
-The best-value Fyreslayers box GreyHoard tracks right now is Fjori's Vengeance, rated GREAT VALUE at $89.25, checked Dec 20, 2026. It contains 7 models.
+The best-value Fyreslayers box GreyHoard tracks right now is Fjori's Vengeance, rated GREAT VALUE at $89.25, checked Dec 22, 2026. It contains 7 models.
 
 5 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 

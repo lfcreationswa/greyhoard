@@ -2,7 +2,7 @@
 
 Three gargants and nothing else, the smallest Spearhead in the game, and the easiest to paint: stomp objectives, stuff enemies in bags. Spearhead has no points, and cost per model means little at three models, so availability and price carry the verdict.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sons-of-behemat
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sons-of-behemat
 
 ## What is the best Sons of Behemat box to start with?
 

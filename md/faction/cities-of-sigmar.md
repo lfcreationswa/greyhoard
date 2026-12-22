@@ -2,11 +2,11 @@
 
 The free cities' mortal defenders combine human infantry and artillery with duardin and aelven allies in one coalition army. Fifteen boxes are catalogued across Age of Sigmar and Warhammer Underworlds, including three Spearheads and three Regiments of Renown. Mixed-alliance contents can strand units if your list leans one way. Gunline boxes reward patience; check that a box's units support the same battle plan.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/cities-of-sigmar
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/cities-of-sigmar
 
 ## What is the best Cities of Sigmar box to start with?
 
-The best-value Cities of Sigmar box GreyHoard tracks right now is Battleforce: Knights of Hammerhal, rated GREAT VALUE at $216.99, checked Dec 16, 2026. It contains 12 models. The cheapest current Cities of Sigmar box is Ven Denst's Hounds at $82.88, checked Dec 20, 2026.
+The best-value Cities of Sigmar box GreyHoard tracks right now is Battleforce: Knights of Hammerhal, rated GREAT VALUE at $216.99, checked Dec 22, 2026. It contains 12 models. The cheapest current Cities of Sigmar box is Ven Denst's Hounds at $82.88, checked Dec 20, 2026.
 
 15 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 6 with a tracked best price.
 

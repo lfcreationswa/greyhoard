@@ -2,7 +2,7 @@
 
 Tanks and troops in volume. The Guard is a horde of infantry backed by artillery and armoured vehicles, and twenty-four boxes are catalogued across Warhammer 40,000 and Kill Team, including eleven Kill Team boxes. Army boxes are usually the value play, because buying infantry squads one at a time is the most expensive route in the hobby. Kill Team boxes double as cheap squad reinforcements.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/astra
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/astra
 
 ## What is the best Astra Militarum box to start with?
 

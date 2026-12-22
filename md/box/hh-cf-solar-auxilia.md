@@ -2,7 +2,7 @@
 
 Solar Auxilia · Warhammer: The Horus Heresy · Combat Force · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-cf-solar-auxilia
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-cf-solar-auxilia
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 Soulblight Gravelords · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-soulblight-tomb-host
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-soulblight-tomb-host
 
 ## Verdict: GOOD VALUE
 
@@ -42,9 +42,9 @@ GOOD VALUE: 35.8% under buying the contents separately ($132.60 against $206.50 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-GB/shop/spearhead-soulblight-gravelords-deathrattle-tomb-host-2025) |
-| Miniature Market | $132.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 14, 2026. [Listing](https://www.miniaturemarket.com/Age-of-Sigmar-Spearhead-Soulblight-Gravelords-Deathrattle-Tomb-Host/GW-70-916) |
+| Miniature Market | $132.99 | OUT OF STOCK right now, last-seen price, not live. Checked Dec 22, 2026. [Listing](https://www.miniaturemarket.com/Age-of-Sigmar-Spearhead-Soulblight-Gravelords-Deathrattle-Tomb-Host/GW-70-916) |
 | Noble Knight Games | - | Out of stock, no price right now |
-| Element Games (UK) | £80.75 | In stock (10+ in stock at check), UK price in GBP (RRP £95.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/forces-of-death/spearhead-soulblight-gravelords-deathrattle-tomb-host) |
+| Element Games (UK) | £80.75 | In stock (10+ in stock at check), UK price in GBP (RRP £95.00), checked Dec 22, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/forces-of-death/spearhead-soulblight-gravelords-deathrattle-tomb-host) |
 | Walmart | $132.60 | In stock (Walmart Marketplace Seller): Little Big Wars LLC, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/18029513353) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FQ6Z71CQ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

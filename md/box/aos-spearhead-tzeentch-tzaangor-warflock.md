@@ -2,7 +2,7 @@
 
 Disciples of Tzeentch · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-tzeentch-tzaangor-warflock
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-tzeentch-tzaangor-warflock
 
 ## Verdict: GOOD VALUE
 
@@ -44,8 +44,8 @@ GOOD VALUE: 40.6% under buying the contents separately ($130.12 against $219.00 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/spearhead-tzaangor-warflock-2026) |
-| Miniature Market | $132.99 | Out of stock, product page checked Dec 15, 2026; last-seen price, not a live price [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Disciples-of-Tzeentch-Spearhead-Tzaangor-Warflock-Preorder/GW-70-839-2026) |
-| Noble Knight Games | $135.95 | In stock, product page checked Dec 20, 2026 [Listing](https://jp.nobleknight.com/P/2148411024/Spearhead---Tzaangor-Warflock?SS=JPY) |
+| Miniature Market | $132.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Disciples-of-Tzeentch-Spearhead-Tzaangor-Warflock-Preorder/GW-70-839-2026) |
+| Noble Knight Games | $135.95 | In stock, product page checked Dec 22, 2026 [Listing](https://jp.nobleknight.com/P/2148411024/Spearhead---Tzaangor-Warflock?SS=JPY) |
 | Element Games (UK) | £80.75 | In stock (10+ at check), UK price in GBP (RRP £95.00), checked Dec 10, 2026. Not used in USD value math. |
 | Walmart | $130.12 | In stock (Walmart Marketplace Seller): Izzi's Gym, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/19624417899) |
 

@@ -2,7 +2,7 @@
 
 The Gwaka'moli Crater Gators Lizardmen team, all six Saurus Blockers with Skink and Chameleon Skink Runners; the Kroxigor is a separate purchase. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/gwakamoli-crater-gators
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/gwakamoli-crater-gators
 
 ## What is the best Gwaka'moli Crater Gators (Lizardmen) box to start with?
 

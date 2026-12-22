@@ -2,20 +2,20 @@
 
 Imperial Agents · Kill Team · Kill Team · 2024 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-inquisitorial-agents
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-inquisitorial-agents
 
-## Verdict: FAIR VALUE
+## Verdict: GOOD VALUE
 
-FAIR VALUE: $52.65 is 12.3% under MSRP ($60.00), priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
+GOOD VALUE: $51.00 is 15% under MSRP ($60.00). Solid math without needing every model in the box to earn its place.
 
 | Measure | Value |
 |---|---|
 | Models | 7 |
 | Points | n/a for this game or mode |
 | Games Workshop MSRP | $60.00 |
-| Best tracked price | $52.65 |
-| Discount vs MSRP | 12.3% |
-| Cost per model | $7.52 |
+| Best tracked price | $51.00 |
+| Discount vs MSRP | 15.0% |
+| Cost per model | $7.29 |
 | Faction | [Imperial Agents](https://greyhoard.com/faction/imperial-agents.md) |
 
 ## Contents
@@ -33,7 +33,7 @@ FAIR VALUE: $52.65 is 12.3% under MSRP ($60.00), priced about where its contents
 ## Strengths
 
 - Seven hugely varied, dual-build specialist sculpts, superb modelling/painting variety
-- Dual-use in Imperial Agents 40K; $52.65 verified at Walmart Marketplace is 12% under MSRP
+- Dual-use in Imperial Agents 40K; $51.00 verified at Miniature Market is 15% under MSRP
 
 ## Watch out
 
@@ -45,8 +45,8 @@ FAIR VALUE: $52.65 is 12.3% under MSRP ($60.00), priced about where its contents
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $60.00 | Current US MSRP (launch price in the notes), Standalone kill team. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/kill-team-inquisitorial-agents-2024) |
-| Miniature Market | $51.00 | Out of stock right now, last-seen price, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/kill-team-inquisitorial-agents-gw-103-38-2024.html) |
-| Noble Knight Games | $49.95 | Out of stock right now, last-seen price, product page checked Dec 20, 2026. [Listing](https://www.nobleknight.com/P/2148213788/Inquisitorial-Agents-Kill-Team) |
+| Miniature Market | $51.00 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/kill-team-inquisitorial-agents-gw-103-38-2024.html) |
+| Noble Knight Games | $49.95 | Out of stock right now, last-seen price, product page checked Dec 22, 2026. [Listing](https://www.nobleknight.com/P/2148213788/Inquisitorial-Agents-Kill-Team) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | $52.65 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/13614614464) |
 

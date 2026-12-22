@@ -2,7 +2,7 @@
 
 Palanite Enforcers · Necromunda · Gang Box · 2019 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-palanite-enforcer-patrol
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-palanite-enforcer-patrol
 
 ## Verdict: GOOD VALUE
 

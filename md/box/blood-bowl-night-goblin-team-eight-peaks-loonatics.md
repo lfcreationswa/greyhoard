@@ -2,7 +2,7 @@
 
 Eight Peaks Loonatics (Night Goblin) · Blood Bowl · Team Box · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-night-goblin-team-eight-peaks-loonatics
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-night-goblin-team-eight-peaks-loonatics
 
 ## Verdict: GOOD VALUE
 

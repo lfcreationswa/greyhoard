@@ -2,7 +2,7 @@
 
 Astra Militarum · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-spectre-squad
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-spectre-squad
 
 ## Verdict: GOOD VALUE
 

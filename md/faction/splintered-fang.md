@@ -2,7 +2,7 @@
 
 The Splintered Fang, serpent-worshipping Chaos gladiators fighting with poisoned blades, a Warcry warband from the 2019 launch wave. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/splintered-fang
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/splintered-fang
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

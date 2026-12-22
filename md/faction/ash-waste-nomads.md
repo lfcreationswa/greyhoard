@@ -2,7 +2,7 @@
 
 The Ash Waste Nomads, mounted raiders of Necromunda's ash wastes, riding Dustback Helamites. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ash-waste-nomads
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ash-waste-nomads
 
 ## What is the best Ash Waste Nomads box to start with?
 

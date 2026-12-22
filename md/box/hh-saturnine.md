@@ -2,7 +2,7 @@
 
 Legiones Astartes · Warhammer: The Horus Heresy · Starter Set · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-saturnine
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/hh-saturnine
 
 ## Verdict: GOOD VALUE
 

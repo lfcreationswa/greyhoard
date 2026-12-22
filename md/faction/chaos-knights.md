@@ -2,7 +2,7 @@
 
 Fallen Knight houses field the same towering war engines as their loyalist cousins, twisted by Chaos. Three boxes are catalogued, two Battleforces and an Army Box, so each verdict effectively prices the whole faction. Five models can be most of an army, which makes points density the metric that matters. Cost per model will never flatter a Knight box and should be ignored here.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos-knights
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos-knights
 
 ## What is the best Chaos Knights box to start with?
 

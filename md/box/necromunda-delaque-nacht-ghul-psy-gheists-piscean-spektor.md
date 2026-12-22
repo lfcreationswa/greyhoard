@@ -2,7 +2,7 @@
 
 House Delaque · Necromunda · Reinforcement Box · 2021 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-delaque-nacht-ghul-psy-gheists-piscean-spektor
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-delaque-nacht-ghul-psy-gheists-piscean-spektor
 
 ## Verdict: GOOD VALUE
 

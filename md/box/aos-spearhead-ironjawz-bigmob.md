@@ -2,7 +2,7 @@
 
 Ironjawz · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ironjawz-bigmob
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ironjawz-bigmob
 
 ## Verdict: GOOD VALUE
 
@@ -43,7 +43,7 @@ GOOD VALUE: 44.6% under buying the contents separately ($127.51 against $230.00 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-WW/shop/spearhead-orruk-warclans-ironjawz-bigmob-2025) |
-| Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-orruk-warclans-ironjawz-bigmob-gw-70-893.html) |
+| Miniature Market | $132.99 | Out of stock right now, last-seen price, product page checked Dec 22, 2026. [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-orruk-warclans-ironjawz-bigmob-gw-70-893.html) |
 | Noble Knight Games | - | Not listed right now |
 | Element Games (UK) | £80.76 | In stock (9 at check), UK price in GBP (RRP £95.00), checked Dec 10, 2026. Not used in USD value math. |
 | Walmart | $127.51 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/14898801063) |

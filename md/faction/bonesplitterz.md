@@ -2,7 +2,7 @@
 
 Savage orruks of the Mortal Realms who daub themselves in warpaint and hunt the biggest monsters they can find. Hedkrakka's Madmob is their Underworlds warband, Underworlds has no points system, so it is judged on cost per model and contents.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/bonesplitterz
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/bonesplitterz
 
 1 decoded boxes across Warhammer Underworlds. 0 with a tracked best price.
 

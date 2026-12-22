@@ -2,7 +2,7 @@
 
 World Eaters · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-goremongers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-goremongers
 
 ## Verdict: FAIR VALUE
 
@@ -38,8 +38,8 @@ FAIR VALUE: $61.99 is 4.6% under MSRP ($65.00), priced about where its contents 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $65.00 | Launch MSRP baseline, a current repricing is unverified and flagged on this page, not published. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/kill-team-goremongers-2025) |
-| Miniature Market | $61.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/kill-team-goremongers-gw-103-89.html) |
-| Noble Knight Games | $64.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148317256/Goremongers) |
+| Miniature Market | $61.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/kill-team-goremongers-gw-103-89.html) |
+| Noble Knight Games | $64.95 | In stock, product page checked Dec 22, 2026 [Listing](https://www.nobleknight.com/P/2148317256/Goremongers) |
 | Element Games (UK) | - | Exact product page checked Dec 10, 2026, GBP price and stock did not surface, so no Element price is published. Not used in USD value math. [Listing](https://elementgames.co.uk/kill-team/kill-team-goremongers) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FCG8V21Z?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

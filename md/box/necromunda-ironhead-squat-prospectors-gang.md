@@ -2,7 +2,7 @@
 
 Ironhead Squat Prospectors · Necromunda · Gang Box · 2022 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ironhead-squat-prospectors-gang
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ironhead-squat-prospectors-gang
 
 ## Verdict: GOOD VALUE
 

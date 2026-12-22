@@ -2,11 +2,11 @@
 
 The Crud Creek Nosepickers Snotling team, Linemen, Fungus Flingas, Fun-Hoppas, Stilty Runnas and Pump Wagons on Second Season fees. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/crud-creek-nosepickers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/crud-creek-nosepickers
 
 ## What is the best Crud Creek Nosepickers (Snotling) box to start with?
 
-The best-value Crud Creek Nosepickers (Snotling) box GreyHoard tracks right now is Snotling Team — Crud Creek Nosepickers, rated FAIR VALUE at $49.99, checked Dec 15, 2026. It contains 20 models and 530,000 points.
+The best-value Crud Creek Nosepickers (Snotling) box GreyHoard tracks right now is Snotling Team — Crud Creek Nosepickers, rated FAIR VALUE at $49.99, checked Dec 22, 2026. It contains 20 models and 530,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Underworlds · Warband Bundle · 2022 · Discontinued
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-rivals-of-harrowdeep
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-rivals-of-harrowdeep
 
 ## Verdict: GOOD VALUE
 

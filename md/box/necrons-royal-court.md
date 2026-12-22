@@ -2,7 +2,7 @@
 
 Necrons · Warhammer 40,000 · Army Box · 2021 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necrons-royal-court
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necrons-royal-court
 
 ## Verdict: POOR VALUE
 

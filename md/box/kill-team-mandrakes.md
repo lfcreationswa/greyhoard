@@ -2,7 +2,7 @@
 
 Drukhari · Kill Team · Kill Team · 2024 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-mandrakes
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-mandrakes
 
 ## Verdict: GOOD VALUE
 

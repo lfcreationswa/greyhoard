@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Starter Set · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/getting-started-with-space-marines-assault-force
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/getting-started-with-space-marines-assault-force
 
 ## Verdict: GOOD VALUE
 
@@ -45,7 +45,7 @@ GOOD VALUE: 3.06 points per dollar at $150.45, 15% under MSRP, and 53.2% under b
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $177.00 | Current US MSRP, Single-faction starter set with paints (Assault Force Combat Patrol, 2026). No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/getting-started-with-space-marines-2026-eng) |
-| Miniature Market | $150.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-40K-Getting-Started-with-Space-Marines/GW-60-52-2026) |
+| Miniature Market | $150.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-40K-Getting-Started-with-Space-Marines/GW-60-52-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | $150.45 | In stock (Walmart Marketplace Seller): Little Big Wars LLC, $150.45, exact listing verified at ZIP 98446, checked Dec 21, 2026, shipping; contents/paints/brush/spreader/booklet confirmed via get_product_details [Listing](https://www.walmart.com/ip/20703314570) |

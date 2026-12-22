@@ -2,7 +2,7 @@
 
 High Elf Realms · Warhammer: The Old World · Battle March Army · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/high-elf-realms-battle-march-army
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/high-elf-realms-battle-march-army
 
 ## Verdict: GREAT VALUE
 
@@ -46,7 +46,7 @@ GREAT VALUE: 4.15 points per dollar at $144.50, 15% under MSRP. Numbers this str
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $170.00 | Current US MSRP, Complete Battle March army (incl. general). No affiliate program [Listing](https://www.warhammer.com/en-US/shop/high-elf-realms-battle-march-army-2026) |
-| Miniature Market | $144.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-The-Old-World-High-Elf-Realms-Battle-March-Army-New-Arrival/GW-13-23-2026) |
+| Miniature Market | $144.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-The-Old-World-High-Elf-Realms-Battle-March-Army-New-Arrival/GW-13-23-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | $144.50 | In stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20966959230) |

@@ -2,7 +2,7 @@
 
 Ogor Mawtribes · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ogor-scrapglutt
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ogor-scrapglutt
 
 ## Verdict: GOOD VALUE
 
@@ -44,7 +44,7 @@ GOOD VALUE: 34.9% under buying the contents separately ($127.50 against $196.00 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program |
-| Miniature Market | $132.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-ogor-mawtribes-scrapglutt-gw-70-952.html) |
+| Miniature Market | $132.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/warhammer-age-sigmar-spearhead-ogor-mawtribes-scrapglutt-gw-70-952.html) |
 | Noble Knight Games | - | Not verified, the former product page no longer resolves, so no Noble Knight price is quoted |
 | Element Games (UK) | £80.76 | In stock (4 at check), UK price in GBP (RRP £95.00), checked Dec 10, 2026. Not used in USD value math. |
 | Walmart | $127.50 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/16825963820) |

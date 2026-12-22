@@ -2,7 +2,7 @@
 
 Deathwatch · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-deathwatch
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-deathwatch
 
 ## Verdict: FAIR VALUE
 
@@ -39,8 +39,8 @@ FAIR VALUE: $61.99 is 13.9% under MSRP ($72.00), priced about where its contents
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $72.00 | Current US MSRP (launch price in the notes), Standalone kill team. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/kill-team-deathwatch-2025) |
-| Miniature Market | $61.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Kill-Team-Deathwatch/GW-103-93-2025) |
-| Noble Knight Games | $64.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148373780/Deathwatch) |
+| Miniature Market | $61.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Kill-Team-Deathwatch/GW-103-93-2025) |
+| Noble Knight Games | $64.95 | In stock, product page checked Dec 22, 2026 [Listing](https://www.nobleknight.com/P/2148373780/Deathwatch) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, results were Armageddon Battalion: Deathwatch, Deathwatch Upgrades and other Kill Team boxes, excluded |
 

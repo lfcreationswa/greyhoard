@@ -2,7 +2,7 @@
 
 Adepta Sororitas · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kt-sanctifiers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kt-sanctifiers
 
 ## Verdict: GOOD VALUE
 
@@ -39,9 +39,9 @@ GOOD VALUE: $58.65 is 18.5% under MSRP ($72.00). Solid math without needing ever
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $72.00 | US MSRP baseline, no affiliate program (MSRP via Miniature Market retail line) [Listing](https://www.warhammer.com/en-US/shop/kill-team-sanctifiers-2025) |
-| Miniature Market | $61.99 | In stock, product page opened Dec 15, 2026. (Its contents list carries the flagged transfer-sheet line, see caveat.) [Listing](https://www.miniaturemarket.com/kill-team-sanctifiers-gw-103-90.html) |
+| Miniature Market | $61.99 | In stock, product page opened Dec 22, 2026. (Its contents list carries the flagged transfer-sheet line, see caveat.) [Listing](https://www.miniaturemarket.com/kill-team-sanctifiers-gw-103-90.html) |
 | Noble Knight Games | - | Not listed right now |
-| Element Games (UK) | £37.39 | In stock (10+ in stock at check), UK price in GBP (RRP £44.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/kill-team/kill-team-sanctifiers) |
+| Element Games (UK) | £37.39 | In stock (10+ in stock at check), UK price in GBP (RRP £44.00), checked Dec 22, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/kill-team/kill-team-sanctifiers) |
 | Walmart | $58.65 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/16886971933) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FCG9TJ21?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

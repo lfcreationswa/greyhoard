@@ -2,7 +2,7 @@
 
 The classic Orc Blood Bowl team, Linemen, Throwers, Blitzers and Black Orc Blockers. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/gouged-eye
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/gouged-eye
 
 ## What is the best Gouged Eye (Orc) box to start with?
 

@@ -2,7 +2,7 @@
 
 The Skaven Blood Bowl team, fast, fragile, and built around Gutter Runners. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skavenblight-scramblers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skavenblight-scramblers
 
 ## What is the best Skavenblight Scramblers (Skaven) box to start with?
 

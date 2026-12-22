@@ -2,7 +2,7 @@
 
 House Goliath · Necromunda · Reinforcement Box · 2020 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-stimmers-forge-born
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-stimmers-forge-born
 
 ## Verdict: GOOD VALUE
 

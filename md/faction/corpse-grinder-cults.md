@@ -2,7 +2,7 @@
 
 The Corpse Grinder Cults of Necromunda, Khorne-worshipping cannibal cultists from Dark Uprising. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/corpse-grinder-cults
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/corpse-grinder-cults
 
 ## What is the best Corpse Grinder Cults box to start with?
 

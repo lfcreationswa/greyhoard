@@ -2,11 +2,11 @@
 
 Duardin sky-traders fight from gunships, with infantry in pressure suits dropping onto objectives. Seven boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, including two Spearheads and a Battleforce. Ship-heavy boxes run few models, so cost per model climbs fast and discount does the real work. Check whether a box includes the transport hulls the army's tactics depend on.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kharadron
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kharadron
 
 ## What is the best Kharadron Overlords box to start with?
 
-The best-value Kharadron Overlords box GreyHoard tracks right now is Spearhead: Kharadron Overlords — Grundstok Trailblazers, rated GOOD VALUE at $128.95, checked Dec 14, 2026. It contains 10 models.
+The best-value Kharadron Overlords box GreyHoard tracks right now is Spearhead: Kharadron Overlords — Grundstok Trailblazers, rated GOOD VALUE at $128.95, checked Dec 22, 2026. It contains 10 models.
 
 7 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 1 with a tracked best price.
 

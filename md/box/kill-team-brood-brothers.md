@@ -2,7 +2,7 @@
 
 Genestealer Cults · Kill Team · Kill Team · 2024 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-brood-brothers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-brood-brothers
 
 ## Verdict: GOOD VALUE
 
@@ -39,9 +39,9 @@ GOOD VALUE: $61.20 is 15% under MSRP ($72.00). Solid math without needing every 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $72.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-WW/shop/kill-team-brood-brothers-2024) |
-| Miniature Market | $61.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-kill-team-genestealer-cults-brood-brothers-gw-103-31.html) |
-| Noble Knight Games | $62.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148198391/Brood-Brothers) |
-| Element Games (UK) | £37.39 | In stock (10+ in stock at check), UK price in GBP (RRP £44.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/seasonal/starting-kill-team/kill-team-brood-brothers-2024) |
+| Miniature Market | $61.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-kill-team-genestealer-cults-brood-brothers-gw-103-31.html) |
+| Noble Knight Games | $62.95 | In stock, product page checked Dec 22, 2026 [Listing](https://www.nobleknight.com/P/2148198391/Brood-Brothers) |
+| Element Games (UK) | £37.39 | In stock (10+ in stock at check), UK price in GBP (RRP £44.00), checked Dec 22, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/seasonal/starting-kill-team/kill-team-brood-brothers-2024) |
 | Walmart | $61.20 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/12173011326) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DH4X7DYS?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

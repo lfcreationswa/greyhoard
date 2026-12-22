@@ -2,7 +2,7 @@
 
 Thunder Valley Greenskins (Black Orc) · Blood Bowl · Team Box · 2021 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-black-orc-team-thunder-valley-greenskins
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-black-orc-team-thunder-valley-greenskins
 
 ## Verdict: GOOD VALUE
 

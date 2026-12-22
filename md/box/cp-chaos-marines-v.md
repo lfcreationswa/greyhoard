@@ -2,7 +2,7 @@
 
 Chaos Space Marines · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-chaos-marines-v
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-chaos-marines-v
 
 ## Verdict: FAIR VALUE
 

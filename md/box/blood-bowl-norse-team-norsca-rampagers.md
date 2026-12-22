@@ -2,7 +2,7 @@
 
 Norsca Rampagers (Norse) · Blood Bowl · Team Box · 2022 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-norse-team-norsca-rampagers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-norse-team-norsca-rampagers
 
 ## Verdict: GOOD VALUE
 

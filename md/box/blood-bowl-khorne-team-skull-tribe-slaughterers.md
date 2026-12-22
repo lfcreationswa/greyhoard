@@ -2,7 +2,7 @@
 
 Skull-tribe Slaughterers (Khorne) · Blood Bowl · Team Box · 2021 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-khorne-team-skull-tribe-slaughterers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-khorne-team-skull-tribe-slaughterers
 
 ## Verdict: GOOD VALUE
 
@@ -43,7 +43,7 @@ GOOD VALUE: $49.30 is 15% under MSRP ($58.00). Solid math without needing every 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $58.00 | Last-verified MSRP, Team Box. No affiliate program |
-| Miniature Market | $49.99 | In stock, product page checked Dec 15, 2026 [Listing](https://www.miniaturemarket.com/gw-202-19.html) |
+| Miniature Market | $49.99 | Out of stock right now, last-seen price, product page checked Dec 22, 2026. [Listing](https://www.miniaturemarket.com/gw-202-19.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts as price) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted); no GBP figure verified (snippet/category figures not published) |
 | Walmart | $49.30 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/463882889) |

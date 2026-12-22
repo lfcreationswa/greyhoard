@@ -2,7 +2,7 @@
 
 House Van Saar · Necromunda · Reinforcement Box · 2024 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-tek-hunters
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-tek-hunters
 
 ## Verdict: GOOD VALUE
 

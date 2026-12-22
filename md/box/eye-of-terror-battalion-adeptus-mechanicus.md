@@ -2,7 +2,7 @@
 
 Adeptus Mechanicus · Warhammer 40,000 · Battalion · 2026 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/eye-of-terror-battalion-adeptus-mechanicus
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/eye-of-terror-battalion-adeptus-mechanicus
 
 ## Verdict: FAIR VALUE
 

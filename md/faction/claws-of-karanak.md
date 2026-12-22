@@ -2,7 +2,7 @@
 
 The Claws of Karanak, Khornate hunters and Blood Whelps tracking prey for the Hound of Wrath, a Warcry warband that doubles as a Blades of Khorne unit in Age of Sigmar. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/claws-of-karanak
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/claws-of-karanak
 
 1 decoded boxes across Warcry. 1 with a tracked best price.
 

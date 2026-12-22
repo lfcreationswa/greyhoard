@@ -2,7 +2,7 @@
 
 Skavenblight Scramblers (Skaven) · Blood Bowl · Team Box · 2016 · Current
 
-Data as of December 21, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-skaven-team-skavenblight-scramblers
+Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-skaven-team-skavenblight-scramblers
 
 ## Verdict: GOOD VALUE
 
