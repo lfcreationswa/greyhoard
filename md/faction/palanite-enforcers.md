@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Palanite Enforcers box to start with?
 
-The best-value Palanite Enforcers box GreyHoard tracks right now is Necromunda: Palanite Justicars, rated GOOD VALUE at $37.95, checked Dec 20, 2026. It contains 5 models.
+The best-value Palanite Enforcers box GreyHoard tracks right now is Necromunda: Palanite Justicars, rated GOOD VALUE at $37.95, checked Dec 20, 2026. It contains 5 models. After that first box, the next best-value Palanite Enforcers box is Necromunda: Palanite Enforcer Captains & Sergeants, rated GOOD VALUE at $46.75, checked Dec 21, 2026.
 
 5 decoded boxes across Necromunda. 5 with a tracked best price.
 

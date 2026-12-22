@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Stormcast Eternals box to start with?
 
-The best-value Stormcast Eternals box GreyHoard tracks right now is Age of Sigmar Starter Set (2024), rated GREAT VALUE at $100.30, checked Dec 21, 2026. It contains 35 models. The cheapest current Stormcast Eternals box is Age of Sigmar Introductory Set (2024) at $61.99, checked Dec 22, 2026.
+The best-value Stormcast Eternals box GreyHoard tracks right now is Age of Sigmar Starter Set (2024), rated GREAT VALUE at $100.30, checked Dec 21, 2026. It contains 35 models. The cheapest current Stormcast Eternals box is Age of Sigmar Introductory Set (2024) at $61.99, checked Dec 22, 2026. After that first box, the next best-value Stormcast Eternals box is Age of Sigmar Ultimate Starter Set (2024), rated GREAT VALUE at $195.50, checked Dec 21, 2026.
 
 33 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 14 with a tracked best price.
 

@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Soulblight Gravelords box to start with?
 
-The best-value Soulblight Gravelords box GreyHoard tracks right now is Spearhead: Soulblight Gravelords — Deathrattle Tomb Host, rated GOOD VALUE at $132.60, checked Dec 21, 2026. It contains 36 models. The cheapest current Soulblight Gravelords box is Warhammer Underworlds: Morbid Minions at $89.25, checked Dec 20, 2026.
+The best-value Soulblight Gravelords box GreyHoard tracks right now is Spearhead: Soulblight Gravelords — Deathrattle Tomb Host, rated GOOD VALUE at $132.60, checked Dec 21, 2026. It contains 36 models. The cheapest current Soulblight Gravelords box is Warhammer Underworlds: Morbid Minions at $89.25, checked Dec 20, 2026. After that first box, the next best-value Soulblight Gravelords box is Warhammer Underworlds: Morbid Minions, rated GOOD VALUE at $89.25, checked Dec 20, 2026.
 
 14 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 

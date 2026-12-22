@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Adepta Sororitas box to start with?
 
-The best-value Adepta Sororitas box GreyHoard tracks right now is Kill Team: Sanctifiers, rated GOOD VALUE at $58.65, checked Dec 21, 2026. It contains 11 models.
+The best-value Adepta Sororitas box GreyHoard tracks right now is Kill Team: Sanctifiers, rated GOOD VALUE at $58.65, checked Dec 21, 2026. It contains 11 models. After that first box, the next best-value Adepta Sororitas box is Kill Team: Celestian Insidiants, rated FAIR VALUE at $61.87, checked Dec 21, 2026.
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 

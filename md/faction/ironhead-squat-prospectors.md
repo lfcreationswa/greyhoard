@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Ironhead Squat Prospectors box to start with?
 
-The best-value Ironhead Squat Prospectors box GreyHoard tracks right now is Necromunda: Ironhead Squat Prospectors Exo-kyn, rated GOOD VALUE at $41.95, checked Dec 20, 2026. It contains 6 models.
+The best-value Ironhead Squat Prospectors box GreyHoard tracks right now is Necromunda: Ironhead Squat Prospectors Exo-kyn, rated GOOD VALUE at $41.95, checked Dec 20, 2026. It contains 6 models. After that first box, the next best-value Ironhead Squat Prospectors box is Necromunda: Ironhead Squat Prospectors Gang, rated GOOD VALUE at $45.95, checked Dec 20, 2026.
 
 4 decoded boxes across Necromunda. 4 with a tracked best price.
 

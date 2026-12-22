@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Fyreslayers box to start with?
 
-The best-value Fyreslayers box GreyHoard tracks right now is Fjori's Vengeance, rated GREAT VALUE at $89.25, checked Dec 22, 2026. It contains 7 models.
+The best-value Fyreslayers box GreyHoard tracks right now is Fjori's Vengeance, rated GREAT VALUE at $89.25, checked Dec 22, 2026. It contains 7 models. After that first box, the next best-value Fyreslayers box is Spearhead: Fyreslayers — Magmic Fyrd, rated GREAT VALUE at $132.99, checked Dec 22, 2026.
 
 5 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 

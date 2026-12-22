@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Solar Auxilia box to start with?
 
-The best-value Solar Auxilia box GreyHoard tracks right now is Solar Auxilia Combined Arms Battle Group, rated GREAT VALUE at $182.75, checked Dec 21, 2026. It contains 76 models and 1,923 points. The cheapest current Solar Auxilia box is Solar Auxilia Support at $45.05, checked Dec 21, 2026.
+The best-value Solar Auxilia box GreyHoard tracks right now is Solar Auxilia Combined Arms Battle Group, rated GREAT VALUE at $182.75, checked Dec 21, 2026. It contains 76 models and 1,923 points. The cheapest current Solar Auxilia box is Solar Auxilia Support at $45.05, checked Dec 21, 2026. After that first box, the next best-value Solar Auxilia box is Warhammer: The Horus Heresy – Legions Imperialis, rated GREAT VALUE at $187.00, checked Dec 21, 2026.
 
 7 decoded boxes across Legions Imperialis, Warhammer: The Horus Heresy. 5 with a tracked best price.
 

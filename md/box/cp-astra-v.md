@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 POOR VALUE: only 2.04 points per dollar at $139.95, 20.9% under MSRP, and 29.5% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
-Combat Patrol: Astra Militarum is 285 points from 25 models, rated POOR VALUE at $139.95, checked Dec 21, 2026.
+Combat Patrol: Astra Militarum is 285 points from 25 models, rated POOR VALUE at $139.95, checked Dec 21, 2026. The contents bought as separate kits run $198.51, so the box saves $58.56 (29.5% under buying the contents separately). The best-value next Astra Militarum box after this one is Kill Team: Ratlings, rated GREAT VALUE at $49.46, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

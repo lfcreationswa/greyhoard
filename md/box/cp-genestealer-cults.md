@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.60 points per dollar at $144.50, 18.4% under MSRP, and 35.1% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Genestealer Cults is 375 points from 17 models, rated FAIR VALUE at $144.50, checked Dec 21, 2026.
+Combat Patrol: Genestealer Cults is 375 points from 17 models, rated FAIR VALUE at $144.50, checked Dec 21, 2026. The contents bought as separate kits run $222.50, so the box saves $78.00 (35.1% under buying the contents separately). The best-value next Genestealer Cults box after this one is Kill Team: Brood Brothers, rated GOOD VALUE at $61.20, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

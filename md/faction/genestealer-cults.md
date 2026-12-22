@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Genestealer Cults box to start with?
 
-The best-value Genestealer Cults box GreyHoard tracks right now is Kill Team: Brood Brothers, rated GOOD VALUE at $61.20, checked Dec 21, 2026. It contains 10 models.
+The best-value Genestealer Cults box GreyHoard tracks right now is Kill Team: Brood Brothers, rated GOOD VALUE at $61.20, checked Dec 21, 2026. It contains 10 models. After that first box, the next best-value Genestealer Cults box is Combat Patrol: Genestealer Cults, rated FAIR VALUE at $144.50, checked Dec 21, 2026.
 
 8 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 

@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.72 points per dollar at $150.99, 14.7% under MSRP, and 18.5% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Tyranid Assault Brood is 410 points from 18 models, rated FAIR VALUE at $150.99, checked Dec 21, 2026.
+Combat Patrol: Tyranid Assault Brood is 410 points from 18 models, rated FAIR VALUE at $150.99, checked Dec 21, 2026. The contents bought as separate kits run $185.20, so the box saves $34.21 (18.5% under buying the contents separately). The best-value next Tyranids box after this one is Kill Team: Raveners, rated GOOD VALUE at $58.65, checked Dec 20, 2026.
 
 | Measure | Value |
 |---|---|

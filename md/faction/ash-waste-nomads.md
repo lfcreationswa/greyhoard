@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Ash Waste Nomads box to start with?
 
-The best-value Ash Waste Nomads box GreyHoard tracks right now is Necromunda: Sha'dar Hunters & Arthromite Spinewyrms, rated GOOD VALUE at $45.95, checked Dec 20, 2026. It contains 10 models.
+The best-value Ash Waste Nomads box GreyHoard tracks right now is Necromunda: Sha'dar Hunters & Arthromite Spinewyrms, rated GOOD VALUE at $45.95, checked Dec 20, 2026. It contains 10 models. After that first box, the next best-value Ash Waste Nomads box is Necromunda: Ash Waste Nomads Dustback Helamites, rated GOOD VALUE at $46.75, checked Dec 21, 2026.
 
 5 decoded boxes across Necromunda. 4 with a tracked best price.
 

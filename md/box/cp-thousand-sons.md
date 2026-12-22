@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GOOD VALUE: 3.26 points per dollar at $150.45, 15% under MSRP, and 4.2% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
-Combat Patrol: Thousand Sons is 490 points from 15 models, rated GOOD VALUE at $150.45, checked Dec 21, 2026.
+Combat Patrol: Thousand Sons is 490 points from 15 models, rated GOOD VALUE at $150.45, checked Dec 21, 2026. The contents bought as separate kits run $157.10, so the box saves $6.65 (4.2% under buying the contents separately).
 
 | Measure | Value |
 |---|---|

@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Disciples of Tzeentch box to start with?
 
-The best-value Disciples of Tzeentch box GreyHoard tracks right now is Seekers of Silver, rated GREAT VALUE at $82.88, checked Dec 21, 2026. It contains 5 models.
+The best-value Disciples of Tzeentch box GreyHoard tracks right now is Seekers of Silver, rated GREAT VALUE at $82.88, checked Dec 21, 2026. It contains 5 models. After that first box, the next best-value Disciples of Tzeentch box is Spearhead: Disciples of Tzeentch — Tzaangor Warflock, rated GOOD VALUE at $130.12, checked Dec 21, 2026.
 
 8 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 2 with a tracked best price.
 

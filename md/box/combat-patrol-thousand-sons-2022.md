@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 POOR VALUE: the best tracked price, $174.72, is 16.5% over the $150.00 MSRP, and even 2.49 points per dollar does not excuse a markup. Do not pay over MSRP for this box, wait for a restock or a reprint, or buy the contents separately.
 
-Combat Patrol: Thousand Sons (2022) is 435 points from 26 models, rated POOR VALUE at $174.72, checked Dec 21, 2026.
+Combat Patrol: Thousand Sons (2022) is 435 points from 26 models, rated POOR VALUE at $174.72, checked Dec 21, 2026. The contents bought as separate kits run $234.50, so the box saves $59.78 (25.5% under buying the contents separately). The best-value next Thousand Sons box after this one is Combat Patrol: Thousand Sons, rated GOOD VALUE at $150.45, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

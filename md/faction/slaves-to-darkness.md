@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Slaves to Darkness box to start with?
 
-The best-value Slaves to Darkness box GreyHoard tracks right now is Battleforce: Legion of Damnation, rated GREAT VALUE at $216.75, checked Dec 20, 2026. It contains 24 models. The cheapest current Slaves to Darkness box is Warhammer Underworlds: Despoilers and Daemons at $89.25, checked Dec 21, 2026.
+The best-value Slaves to Darkness box GreyHoard tracks right now is Battleforce: Legion of Damnation, rated GREAT VALUE at $216.75, checked Dec 20, 2026. It contains 24 models. The cheapest current Slaves to Darkness box is Warhammer Underworlds: Despoilers and Daemons at $89.25, checked Dec 21, 2026. After that first box, the next best-value Slaves to Darkness box is Spearhead: Slaves to Darkness — Darkoath Raiders, rated GREAT VALUE at $112.10, checked Dec 21, 2026.
 
 17 decoded boxes across Warcry, Warhammer Age of Sigmar, Warhammer Underworlds. 6 with a tracked best price.
 

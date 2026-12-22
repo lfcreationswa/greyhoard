@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Underhive Brutes box to start with?
 
-The best-value Underhive Brutes box GreyHoard tracks right now is Necromunda: Luther Pattern Excavation Automata "Ambot", rated GOOD VALUE at $45.95, checked Dec 20, 2026. It contains 2 models. The cheapest current Underhive Brutes box is Necromunda: Jotunn H-Grade Servitor Ogryns at $42.50, checked Dec 20, 2026.
+The best-value Underhive Brutes box GreyHoard tracks right now is Necromunda: Luther Pattern Excavation Automata "Ambot", rated GOOD VALUE at $45.95, checked Dec 20, 2026. It contains 2 models. The cheapest current Underhive Brutes box is Necromunda: Jotunn H-Grade Servitor Ogryns at $42.50, checked Dec 20, 2026. After that first box, the next best-value Underhive Brutes box is Necromunda: Jotunn H-Grade Servitor Ogryns, rated GOOD VALUE at $42.50, checked Dec 20, 2026.
 
 2 decoded boxes across Necromunda. 2 with a tracked best price.
 

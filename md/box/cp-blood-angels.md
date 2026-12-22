@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GREAT VALUE: 3.86 points per dollar at $139.95, 20.9% under MSRP, and 25.9% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
-Combat Patrol: Blood Angels is 540 points from 17 models, rated GREAT VALUE at $139.95, checked Dec 21, 2026.
+Combat Patrol: Blood Angels is 540 points from 17 models, rated GREAT VALUE at $139.95, checked Dec 21, 2026. The contents bought as separate kits run $188.97, so the box saves $49.02 (25.9% under buying the contents separately). The best-value next Blood Angels box after this one is Battleforce: Angelus Assault Force, rated GREAT VALUE at $178.50, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

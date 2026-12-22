@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Blades of Khorne box to start with?
 
-The best-value Blades of Khorne box GreyHoard tracks right now is Warhammer Underworlds: Kamandora's Blades, rated GOOD VALUE at $39.95, checked Dec 22, 2026. It contains 5 models.
+The best-value Blades of Khorne box GreyHoard tracks right now is Warhammer Underworlds: Kamandora's Blades, rated GOOD VALUE at $39.95, checked Dec 22, 2026. It contains 5 models. After that first box, the next best-value Blades of Khorne box is Spearhead: Blades of Khorne — Fangs of the Blood God, rated GOOD VALUE at $127.51, checked Dec 21, 2026.
 
 10 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 4 with a tracked best price.
 

@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Orc & Goblin Tribes box to start with?
 
-The best-value Orc & Goblin Tribes box GreyHoard tracks right now is Orc & Goblin Tribes: Battle March Army, rated GREAT VALUE at $144.50, checked Dec 20, 2026. It contains 29 models and 600 points.
+The best-value Orc & Goblin Tribes box GreyHoard tracks right now is Orc & Goblin Tribes: Battle March Army, rated GREAT VALUE at $144.50, checked Dec 20, 2026. It contains 29 models and 600 points. After that first box, the next best-value Orc & Goblin Tribes box is Battalion: Orc & Goblin Tribes, rated FAIR VALUE at $165.75, checked Dec 21, 2026.
 
 2 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 

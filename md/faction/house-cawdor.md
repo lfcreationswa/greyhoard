@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best House Cawdor box to start with?
 
-The best-value House Cawdor box GreyHoard tracks right now is Necromunda: Cawdor Redemptionists, rated GOOD VALUE at $45.99, checked Dec 16, 2026. It contains 6 models.
+The best-value House Cawdor box GreyHoard tracks right now is Necromunda: Cawdor Redemptionists, rated GOOD VALUE at $45.99, checked Dec 16, 2026. It contains 6 models. After that first box, the next best-value House Cawdor box is Necromunda: Cawdor Gang, rated GOOD VALUE at $46.75, checked Dec 21, 2026.
 
 4 decoded boxes across Necromunda. 4 with a tracked best price.
 

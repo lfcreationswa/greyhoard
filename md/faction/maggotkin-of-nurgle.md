@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Maggotkin of Nurgle box to start with?
 
-The best-value Maggotkin of Nurgle box GreyHoard tracks right now is Battleforce: Plaguesworn Host, rated GREAT VALUE at $216.99, checked Dec 22, 2026. It contains 42 models. The cheapest current Maggotkin of Nurgle box is Warhammer Underworlds: Grandfather's Gardeners at $39.95, checked Dec 20, 2026.
+The best-value Maggotkin of Nurgle box GreyHoard tracks right now is Battleforce: Plaguesworn Host, rated GREAT VALUE at $216.99, checked Dec 22, 2026. It contains 42 models. The cheapest current Maggotkin of Nurgle box is Warhammer Underworlds: Grandfather's Gardeners at $39.95, checked Dec 20, 2026. After that first box, the next best-value Maggotkin of Nurgle box is Spearhead: Maggotkin of Nurgle — Bubonic Cell, rated GOOD VALUE at $128.95, checked Dec 22, 2026.
 
 7 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 3 with a tracked best price.
 

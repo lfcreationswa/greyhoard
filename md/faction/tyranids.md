@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Tyranids box to start with?
 
-The best-value Tyranids box GreyHoard tracks right now is Kill Team: Raveners, rated GOOD VALUE at $58.65, checked Dec 20, 2026. It contains 5 models.
+The best-value Tyranids box GreyHoard tracks right now is Kill Team: Raveners, rated GOOD VALUE at $58.65, checked Dec 20, 2026. It contains 5 models. After that first box, the next best-value Tyranids box is Combat Patrol: Tyranid Assault Brood, rated FAIR VALUE at $150.99, checked Dec 21, 2026.
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 

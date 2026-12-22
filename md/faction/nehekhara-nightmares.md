@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Nehekhara Nightmares (Tomb Kings) box to start with?
 
-The best-value Nehekhara Nightmares (Tomb Kings) box GreyHoard tracks right now is Tomb Kings Team — Nehekhara Nightmares, rated GOOD VALUE at $47.95, checked Dec 20, 2026. It contains 14 models and 1,000,000 points.
+The best-value Nehekhara Nightmares (Tomb Kings) box GreyHoard tracks right now is Tomb Kings Team — Nehekhara Nightmares, rated GOOD VALUE at $47.95, checked Dec 20, 2026. It contains 14 models and 1,000,000 points. After that first box, the next best-value Nehekhara Nightmares (Tomb Kings) box is Blood Bowl: Third Season Edition, rated FAIR VALUE at $128.99, checked Dec 22, 2026.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

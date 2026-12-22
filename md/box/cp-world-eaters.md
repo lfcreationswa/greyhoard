@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GOOD VALUE: 3.21 points per dollar at $150.99, 14.7% under MSRP, and 22.2% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
-Combat Patrol: World Eaters is 485 points from 22 models, rated GOOD VALUE at $150.99, checked Dec 21, 2026.
+Combat Patrol: World Eaters is 485 points from 22 models, rated GOOD VALUE at $150.99, checked Dec 21, 2026. The contents bought as separate kits run $194.15, so the box saves $43.16 (22.2% under buying the contents separately). The best-value next World Eaters box after this one is Kill Team: Goremongers, rated FAIR VALUE at $61.99, checked Dec 22, 2026.
 
 | Measure | Value |
 |---|---|

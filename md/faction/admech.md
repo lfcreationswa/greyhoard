@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Adeptus Mechanicus box to start with?
 
-The best-value Adeptus Mechanicus box GreyHoard tracks right now is Kill Team: Battleclade, rated GOOD VALUE at $62.48, checked Dec 20, 2026. It contains 10 models.
+The best-value Adeptus Mechanicus box GreyHoard tracks right now is Kill Team: Battleclade, rated GOOD VALUE at $62.48, checked Dec 20, 2026. It contains 10 models. After that first box, the next best-value Adeptus Mechanicus box is Eye of Terror Battalion: Adeptus Mechanicus, rated FAIR VALUE at $144.50, checked Dec 20, 2026.
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 

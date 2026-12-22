@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Mechanicum (Legions Imperialis) box to start with?
 
-The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry, rated GREAT VALUE at $36.00, checked Dec 21, 2026. It contains 32 models and 422 points.
+The best-value Mechanicum box GreyHoard tracks right now is Mechanicum Infantry, rated GREAT VALUE at $36.00, checked Dec 21, 2026. It contains 32 models and 422 points. After that first box, the next best-value Mechanicum box is Mechanicum Battle-Automata, rated GREAT VALUE at $40.61, checked Dec 21, 2026.
 
 4 decoded boxes across Legions Imperialis. 4 with a tracked best price.
 

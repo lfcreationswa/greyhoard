@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 POOR VALUE: only 2.59 points per dollar at $144.95, 18.1% under MSRP, and 24.8% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
-Combat Patrol: Adepta Sororitas is 375 points from 27 models, rated POOR VALUE at $144.95, checked Dec 21, 2026.
+Combat Patrol: Adepta Sororitas is 375 points from 27 models, rated POOR VALUE at $144.95, checked Dec 21, 2026. The contents bought as separate kits run $192.70, so the box saves $47.75 (24.8% under buying the contents separately). The best-value next Adepta Sororitas box after this one is Kill Team: Sanctifiers, rated GOOD VALUE at $58.65, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

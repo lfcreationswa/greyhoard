@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best House Escher box to start with?
 
-The best-value House Escher box GreyHoard tracks right now is Necromunda: Escher Death-maidens & Wyld Runners, rated GOOD VALUE at $45.05, checked Dec 21, 2026. It contains 10 models.
+The best-value House Escher box GreyHoard tracks right now is Necromunda: Escher Death-maidens & Wyld Runners, rated GOOD VALUE at $45.05, checked Dec 21, 2026. It contains 10 models. After that first box, the next best-value House Escher box is Necromunda: Escher Gang, rated GOOD VALUE at $46.13, checked Dec 21, 2026.
 
 9 decoded boxes across Necromunda. 7 with a tracked best price.
 

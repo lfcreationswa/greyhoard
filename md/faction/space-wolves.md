@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Space Wolves box to start with?
 
-The best-value Space Wolves box GreyHoard tracks right now is Battleforce: Champions of Fenris, rated GREAT VALUE at $216.75, checked Dec 21, 2026. It contains 17 models and 840 points. The cheapest current Space Wolves box is Kill Team: Wolf Scouts at $61.20, checked Dec 21, 2026.
+The best-value Space Wolves box GreyHoard tracks right now is Battleforce: Champions of Fenris, rated GREAT VALUE at $216.75, checked Dec 21, 2026. It contains 17 models and 840 points. The cheapest current Space Wolves box is Kill Team: Wolf Scouts at $61.20, checked Dec 21, 2026. After that first box, the next best-value Space Wolves box is Combat Patrol: Space Wolves, rated GOOD VALUE at $147.51, checked Dec 21, 2026.
 
 12 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 

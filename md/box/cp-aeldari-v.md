@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.98 points per dollar at $144.50, 18.4% under MSRP, and 31.0% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Aeldari is 430 points from 21 models, rated FAIR VALUE at $144.50, checked Dec 21, 2026.
+Combat Patrol: Aeldari is 430 points from 21 models, rated FAIR VALUE at $144.50, checked Dec 21, 2026. The contents bought as separate kits run $209.38, so the box saves $64.88 (31.0% under buying the contents separately). The best-value next Aeldari box after this one is Kill Team: Blades of Khaine, rated GOOD VALUE at $71.40, checked Dec 22, 2026.
 
 | Measure | Value |
 |---|---|

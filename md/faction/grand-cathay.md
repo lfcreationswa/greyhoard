@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Grand Cathay box to start with?
 
-The best-value Grand Cathay box GreyHoard tracks right now is Armies of Grand Cathay: Battle March Army, rated GREAT VALUE at $161.99, checked Dec 22, 2026. It contains 36 models and 597 points.
+The best-value Grand Cathay box GreyHoard tracks right now is Armies of Grand Cathay: Battle March Army, rated GREAT VALUE at $161.99, checked Dec 22, 2026. It contains 36 models and 597 points. After that first box, the next best-value Grand Cathay box is Defenders of the Great Bastion Army Reinforcement Set, rated POOR VALUE at $182.75, checked Dec 20, 2026.
 
 3 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 

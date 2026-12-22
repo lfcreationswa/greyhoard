@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.66 points per dollar at $150.45, 15% under MSRP, and 24.4% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Chaos Space Marines is 400 points from 26 models, rated FAIR VALUE at $150.45.
+Combat Patrol: Chaos Space Marines is 400 points from 26 models, rated FAIR VALUE at $150.45. The contents bought as separate kits run $199.08, so the box saves $48.63 (24.4% under buying the contents separately). The best-value next Chaos Space Marines box after this one is Battleforce: Cult of Destruction, rated GREAT VALUE at $216.99, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

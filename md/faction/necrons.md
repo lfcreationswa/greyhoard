@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Necrons box to start with?
 
-The best-value Necrons box GreyHoard tracks right now is Battleforce: Disciples of the Nekrosor, rated GREAT VALUE at $216.75, checked Dec 21, 2026. It contains 20 models and 880 points. The cheapest current Necrons box is Kill Team: Canoptek Circle at $67.76, checked Dec 20, 2026.
+The best-value Necrons box GreyHoard tracks right now is Battleforce: Disciples of the Nekrosor, rated GREAT VALUE at $216.75, checked Dec 21, 2026. It contains 20 models and 880 points. The cheapest current Necrons box is Kill Team: Canoptek Circle at $67.76, checked Dec 20, 2026. After that first box, the next best-value Necrons box is Combat Patrol: Necrons, rated GOOD VALUE at $139.95, checked Dec 21, 2026.
 
 18 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 

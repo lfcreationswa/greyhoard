@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Wood Elf Realms box to start with?
 
-The best-value Wood Elf Realms box GreyHoard tracks right now is Wood Elf Realms: Battle March Army, rated GREAT VALUE at $97.75, checked Dec 21, 2026. It contains 28 models and 600 points.
+The best-value Wood Elf Realms box GreyHoard tracks right now is Wood Elf Realms: Battle March Army, rated GREAT VALUE at $97.75, checked Dec 21, 2026. It contains 28 models and 600 points. After that first box, the next best-value Wood Elf Realms box is Battalion: Wood Elf Realms, rated GREAT VALUE at $150.00, checked Dec 20, 2026.
 
 2 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 

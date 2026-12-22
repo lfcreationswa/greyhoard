@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Imperial Agents box to start with?
 
-The best-value Imperial Agents box GreyHoard tracks right now is Kill Team: Inquisitorial Agents, rated GOOD VALUE at $51.00, checked Dec 22, 2026. It contains 7 models.
+The best-value Imperial Agents box GreyHoard tracks right now is Kill Team: Inquisitorial Agents, rated GOOD VALUE at $51.00, checked Dec 22, 2026. It contains 7 models. After that first box, the next best-value Imperial Agents box is Kill Team: Imperial Navy Breachers, rated FAIR VALUE at $60.00, checked Dec 20, 2026.
 
 13 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 

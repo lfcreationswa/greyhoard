@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Gloomspite Gitz box to start with?
 
-The best-value Gloomspite Gitz box GreyHoard tracks right now is Spearhead: Gloomspite Gitz — Snarlpack Huntaz, rated GREAT VALUE at $132.60, checked Dec 21, 2026. It contains 11 models. The cheapest current Gloomspite Gitz box is Warhammer Underworlds: Borgit's Beastgrabbaz at $39.95, checked Dec 20, 2026.
+The best-value Gloomspite Gitz box GreyHoard tracks right now is Spearhead: Gloomspite Gitz — Snarlpack Huntaz, rated GREAT VALUE at $132.60, checked Dec 21, 2026. It contains 11 models. The cheapest current Gloomspite Gitz box is Warhammer Underworlds: Borgit's Beastgrabbaz at $39.95, checked Dec 20, 2026. After that first box, the next best-value Gloomspite Gitz box is Warhammer Underworlds: Brutes and Bandits, rated GOOD VALUE at $89.25, checked Dec 21, 2026.
 
 20 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 5 with a tracked best price.
 

@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Night Lords box to start with?
 
-The best-value Night Lords box GreyHoard tracks right now is Kill Team: Nemesis Claw, rated GOOD VALUE at $65.95, checked Dec 20, 2026. It contains 10 models.
+The best-value Night Lords box GreyHoard tracks right now is Kill Team: Nemesis Claw, rated GOOD VALUE at $65.95, checked Dec 20, 2026. It contains 10 models. After that first box, the next best-value Night Lords box is Kill Team: Murderwing, rated GOOD VALUE at $69.70, checked Dec 20, 2026.
 
 4 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 

@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GREAT VALUE: 7.33 points per dollar at $150.00, 15.3% under MSRP, and 38.5% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
-Combat Patrol: Adeptus Custodes is 1,100 points from 11 models, rated GREAT VALUE at $150.00, checked Dec 20, 2026.
+Combat Patrol: Adeptus Custodes is 1,100 points from 11 models, rated GREAT VALUE at $150.00, checked Dec 20, 2026. The contents bought as separate kits run $244.00, so the box saves $94.00 (38.5% under buying the contents separately).
 
 | Measure | Value |
 |---|---|

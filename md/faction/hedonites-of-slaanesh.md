@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Hedonites of Slaanesh box to start with?
 
-The best-value Hedonites of Slaanesh box GreyHoard tracks right now is Spearhead: Hedonites of Slaanesh — Epicurean Revellers, rated GOOD VALUE at $132.60, checked Dec 20, 2026. It contains 31 models. The cheapest current Hedonites of Slaanesh box is Accursed Reflection at $70.65, checked Dec 21, 2026.
+The best-value Hedonites of Slaanesh box GreyHoard tracks right now is Spearhead: Hedonites of Slaanesh — Epicurean Revellers, rated GOOD VALUE at $132.60, checked Dec 20, 2026. It contains 31 models. The cheapest current Hedonites of Slaanesh box is Accursed Reflection at $70.65, checked Dec 21, 2026. After that first box, the next best-value Hedonites of Slaanesh box is Accursed Reflection, rated POOR VALUE at $70.65, checked Dec 21, 2026.
 
 6 decoded boxes across Warhammer Age of Sigmar, Warcry. 3 with a tracked best price.
 

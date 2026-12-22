@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Cities of Sigmar box to start with?
 
-The best-value Cities of Sigmar box GreyHoard tracks right now is Battleforce: Knights of Hammerhal, rated GREAT VALUE at $216.99, checked Dec 22, 2026. It contains 12 models. The cheapest current Cities of Sigmar box is Ven Denst's Hounds at $82.88, checked Dec 20, 2026.
+The best-value Cities of Sigmar box GreyHoard tracks right now is Battleforce: Knights of Hammerhal, rated GREAT VALUE at $216.99, checked Dec 22, 2026. It contains 12 models. The cheapest current Cities of Sigmar box is Ven Denst's Hounds at $82.88, checked Dec 20, 2026. After that first box, the next best-value Cities of Sigmar box is Spearhead: Cities of Sigmar — Fusil-Platoon, rated GOOD VALUE at $132.60, checked Dec 21, 2026.
 
 15 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 6 with a tracked best price.
 

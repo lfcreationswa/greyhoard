@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.97 points per dollar at $149.99, 15.3% under MSRP, and 38.7% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Night Lords is 445 points from 17 models, rated FAIR VALUE at $149.99.
+Combat Patrol: Night Lords is 445 points from 17 models, rated FAIR VALUE at $149.99. The contents bought as separate kits run $244.50, so the box saves $94.51 (38.7% under buying the contents separately). The best-value next Night Lords box after this one is Kill Team: Nemesis Claw, rated GOOD VALUE at $65.95, checked Dec 20, 2026.
 
 | Measure | Value |
 |---|---|

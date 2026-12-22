@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GREAT VALUE: 4.45 points per dollar at $150.45, 15% under MSRP, and 1.1% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
-Combat Patrol: Grey Knights is 670 points from 17 models, rated GREAT VALUE at $150.45, checked Dec 21, 2026.
+Combat Patrol: Grey Knights is 670 points from 17 models, rated GREAT VALUE at $150.45, checked Dec 21, 2026. The contents bought as separate kits run $152.15, so the box saves $1.70 (1.1% under buying the contents separately).
 
 | Measure | Value |
 |---|---|

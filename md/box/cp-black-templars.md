@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GREAT VALUE: 3.47 points per dollar at $139.95, 20.9% under MSRP, and 27.0% under buying the contents separately. Numbers this strong are rare; buy it before the price moves.
 
-Combat Patrol: Black Templars is 485 points from 19 models, rated GREAT VALUE at $139.95, checked Dec 21, 2026.
+Combat Patrol: Black Templars is 485 points from 19 models, rated GREAT VALUE at $139.95, checked Dec 21, 2026. The contents bought as separate kits run $191.72, so the box saves $51.77 (27.0% under buying the contents separately).
 
 | Measure | Value |
 |---|---|

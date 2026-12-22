@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Astra Militarum box to start with?
 
-The best-value Astra Militarum box GreyHoard tracks right now is Kill Team: Ratlings, rated GREAT VALUE at $49.46, checked Dec 21, 2026. It contains 11 models.
+The best-value Astra Militarum box GreyHoard tracks right now is Kill Team: Ratlings, rated GREAT VALUE at $49.46, checked Dec 21, 2026. It contains 11 models. After that first box, the next best-value Astra Militarum box is Kill Team: Spectre Squad, rated GOOD VALUE at $61.20, checked Dec 21, 2026.
 
 24 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 

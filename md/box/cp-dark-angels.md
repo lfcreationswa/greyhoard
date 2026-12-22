@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GOOD VALUE: 3.22 points per dollar at $139.95, 20.9% under MSRP, and 29.4% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
-Combat Patrol: Dark Angels is 450 points from 19 models, rated GOOD VALUE at $139.95, checked Dec 21, 2026.
+Combat Patrol: Dark Angels is 450 points from 19 models, rated GOOD VALUE at $139.95, checked Dec 21, 2026. The contents bought as separate kits run $198.25, so the box saves $58.30 (29.4% under buying the contents separately).
 
 | Measure | Value |
 |---|---|

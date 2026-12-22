@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GOOD VALUE: 3.39 points per dollar at $147.51, 16.7% under MSRP, and 25.1% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
-Combat Patrol: Space Wolves is 500 points from 21 models, rated GOOD VALUE at $147.51, checked Dec 21, 2026.
+Combat Patrol: Space Wolves is 500 points from 21 models, rated GOOD VALUE at $147.51, checked Dec 21, 2026. The contents bought as separate kits run $196.88, so the box saves $49.37 (25.1% under buying the contents separately). The best-value next Space Wolves box after this one is Battleforce: Champions of Fenris, rated GREAT VALUE at $216.75, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

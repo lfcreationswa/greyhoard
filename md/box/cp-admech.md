@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 POOR VALUE: only 1.83 points per dollar at $150.45, 15% under MSRP, and 20.8% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
-Combat Patrol: Adeptus Mechanicus is 275 points from 19 models, rated POOR VALUE at $150.45, checked Dec 21, 2026.
+Combat Patrol: Adeptus Mechanicus is 275 points from 19 models, rated POOR VALUE at $150.45, checked Dec 21, 2026. The contents bought as separate kits run $189.85, so the box saves $39.40 (20.8% under buying the contents separately). The best-value next Adeptus Mechanicus box after this one is Kill Team: Battleclade, rated GOOD VALUE at $62.48, checked Dec 20, 2026.
 
 | Measure | Value |
 |---|---|

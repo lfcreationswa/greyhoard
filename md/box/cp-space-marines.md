@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 FAIR VALUE: 2.68 points per dollar at $170.00, at MSRP, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Space Marines — Strike Force Octavius is 455 points from 12 models, rated FAIR VALUE at $170.00, checked Dec 20, 2026.
+Combat Patrol: Space Marines — Strike Force Octavius is 455 points from 12 models, rated FAIR VALUE at $170.00, checked Dec 20, 2026. The best-value next Space Marines box after this one is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

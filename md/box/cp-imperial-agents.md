@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 POOR VALUE: only 2.19 points per dollar at $150.45, 15% under MSRP, and 34.1% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
-Combat Patrol: Imperial Agents is 330 points from 28 models, rated POOR VALUE at $150.45, checked Dec 14, 2026.
+Combat Patrol: Imperial Agents is 330 points from 28 models, rated POOR VALUE at $150.45, checked Dec 14, 2026. The contents bought as separate kits run $228.23, so the box saves $77.78 (34.1% under buying the contents separately). The best-value next Imperial Agents box after this one is Kill Team: Inquisitorial Agents, rated GOOD VALUE at $51.00, checked Dec 22, 2026.
 
 | Measure | Value |
 |---|---|

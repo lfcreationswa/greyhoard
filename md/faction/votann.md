@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Leagues of Votann box to start with?
 
-The best-value Leagues of Votann box GreyHoard tracks right now is Kill Team: Hernkyn Yaegirs, rated GOOD VALUE at $59.95, checked Dec 22, 2026. It contains 10 models.
+The best-value Leagues of Votann box GreyHoard tracks right now is Kill Team: Hernkyn Yaegirs, rated GOOD VALUE at $59.95, checked Dec 22, 2026. It contains 10 models. After that first box, the next best-value Leagues of Votann box is Combat Patrol: Leagues of Votann, rated POOR VALUE at $144.51, checked Dec 21, 2026.
 
 11 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 

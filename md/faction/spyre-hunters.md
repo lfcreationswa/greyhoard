@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Spyre Hunters box to start with?
 
-The best-value Spyre Hunters box GreyHoard tracks right now is Necromunda: Orrus Spyre Hunters, rated GOOD VALUE at $46.75, checked Dec 21, 2026. It contains 3 models.
+The best-value Spyre Hunters box GreyHoard tracks right now is Necromunda: Orrus Spyre Hunters, rated GOOD VALUE at $46.75, checked Dec 21, 2026. It contains 3 models. After that first box, the next best-value Spyre Hunters box is Necromunda: Malcadon, Yeld & Jakara Spyre Hunters, rated FAIR VALUE at $47.31, checked Dec 21, 2026.
 
 2 decoded boxes across Necromunda. 2 with a tracked best price.
 

@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Sons of Behemat box to start with?
 
-The best-value Sons of Behemat box GreyHoard tracks right now is Stomper Tribe, rated GOOD VALUE at $238.00, checked Dec 18, 2026. It contains 4 models.
+The best-value Sons of Behemat box GreyHoard tracks right now is Stomper Tribe, rated GOOD VALUE at $238.00, checked Dec 18, 2026. It contains 4 models. After that first box, the next best-value Sons of Behemat box is Brawlers of Behemat, rated FAIR VALUE at $267.75, checked Dec 21, 2026.
 
 3 decoded boxes across Warhammer Age of Sigmar. 2 with a tracked best price.
 

@@ -8,7 +8,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 GOOD VALUE: 3.00 points per dollar at $139.95, 20.9% under MSRP, and 24.7% under buying the contents separately. Solid math without needing every model in the box to earn its place.
 
-Combat Patrol: Necrons is 420 points from 19 models, rated GOOD VALUE at $139.95, checked Dec 21, 2026.
+Combat Patrol: Necrons is 420 points from 19 models, rated GOOD VALUE at $139.95, checked Dec 21, 2026. The contents bought as separate kits run $185.78, so the box saves $45.83 (24.7% under buying the contents separately). The best-value next Necrons box after this one is Battleforce: Disciples of the Nekrosor, rated GREAT VALUE at $216.75, checked Dec 21, 2026.
 
 | Measure | Value |
 |---|---|

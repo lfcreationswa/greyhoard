@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Rohan box to start with?
 
-The best-value Rohan box GreyHoard tracks right now is Rohan Battlehost (Théoden), rated GREAT VALUE at $85.00, checked Dec 21, 2026. It contains 32 models and 386 points.
+The best-value Rohan box GreyHoard tracks right now is Rohan Battlehost (Théoden), rated GREAT VALUE at $85.00, checked Dec 21, 2026. It contains 32 models and 386 points. After that first box, the next best-value Rohan box is The Lord of the Rings: The War of the Rohirrim — Battle of Edoras, rated GREAT VALUE at $204.00, checked Dec 21, 2026.
 
 4 decoded boxes across Middle-earth Strategy Battle Game. 2 with a tracked best price.
 

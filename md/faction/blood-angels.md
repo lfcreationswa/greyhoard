@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Blood Angels box to start with?
 
-The best-value Blood Angels box GreyHoard tracks right now is Combat Patrol: Blood Angels, rated GREAT VALUE at $139.95, checked Dec 21, 2026. It contains 17 models and 540 points.
+The best-value Blood Angels box GreyHoard tracks right now is Combat Patrol: Blood Angels, rated GREAT VALUE at $139.95, checked Dec 21, 2026. It contains 17 models and 540 points. After that first box, the next best-value Blood Angels box is Battleforce: Angelus Assault Force, rated GREAT VALUE at $178.50, checked Dec 21, 2026.
 
 6 decoded boxes across Warhammer 40,000. 2 with a tracked best price.
 

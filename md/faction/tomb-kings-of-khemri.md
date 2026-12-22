@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Tomb Kings of Khemri box to start with?
 
-The best-value Tomb Kings of Khemri box GreyHoard tracks right now is Tomb Kings of Khemri: Battle March Army, rated GREAT VALUE at $161.50, checked Dec 21, 2026. It contains 46 models and 600 points.
+The best-value Tomb Kings of Khemri box GreyHoard tracks right now is Tomb Kings of Khemri: Battle March Army, rated GREAT VALUE at $161.50, checked Dec 21, 2026. It contains 46 models and 600 points. After that first box, the next best-value Tomb Kings of Khemri box is Host of Nehekhara Army Reinforcement Set, rated FAIR VALUE at $193.38, checked Dec 21, 2026.
 
 3 decoded boxes across Warhammer: The Old World. 2 with a tracked best price.
 

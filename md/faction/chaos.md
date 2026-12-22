@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Chaos Space Marines box to start with?
 
-The best-value Chaos Space Marines box GreyHoard tracks right now is Battleforce: Cult of Destruction, rated GREAT VALUE at $216.99, checked Dec 21, 2026. It contains 13 models and 925 points. The cheapest current Chaos Space Marines box is Combat Patrol: Chaos Space Marines at $150.45.
+The best-value Chaos Space Marines box GreyHoard tracks right now is Battleforce: Cult of Destruction, rated GREAT VALUE at $216.99, checked Dec 21, 2026. It contains 13 models and 925 points. The cheapest current Chaos Space Marines box is Combat Patrol: Chaos Space Marines at $150.45. After that first box, the next best-value Chaos Space Marines box is Battleforce: Chaos Space Marines Warband, rated GOOD VALUE at $225.25, checked Dec 21, 2026.
 
 18 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 

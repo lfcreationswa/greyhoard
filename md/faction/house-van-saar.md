@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best House Van Saar box to start with?
 
-The best-value House Van Saar box GreyHoard tracks right now is Necromunda: Van Saar Archeoteks & Grav-cutters, rated GOOD VALUE at $45.05, checked Dec 21, 2026. It contains 6 models.
+The best-value House Van Saar box GreyHoard tracks right now is Necromunda: Van Saar Archeoteks & Grav-cutters, rated GOOD VALUE at $45.05, checked Dec 21, 2026. It contains 6 models. After that first box, the next best-value House Van Saar box is Necromunda: Van Saar Tek-hunters, rated GOOD VALUE at $45.95, checked Dec 20, 2026.
 
 6 decoded boxes across Necromunda. 5 with a tracked best price.
 

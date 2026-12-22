@@ -6,7 +6,7 @@ Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. 
 
 ## What is the best Aeldari box to start with?
 
-The best-value Aeldari box GreyHoard tracks right now is Kill Team: Blades of Khaine, rated GOOD VALUE at $71.40, checked Dec 22, 2026. It contains 10 models.
+The best-value Aeldari box GreyHoard tracks right now is Kill Team: Blades of Khaine, rated GOOD VALUE at $71.40, checked Dec 22, 2026. It contains 10 models. After that first box, the next best-value Aeldari box is Combat Patrol: Aeldari, rated FAIR VALUE at $144.50, checked Dec 21, 2026.
 
 10 decoded boxes across Warhammer 40,000, Kill Team. 2 with a tracked best price.
 
