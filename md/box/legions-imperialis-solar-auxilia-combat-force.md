@@ -2,7 +2,7 @@
 
 Solar Auxilia · Legions Imperialis · Combat Force · 2025 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-solar-auxilia-combat-force
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-solar-auxilia-combat-force
 
 ## Verdict: GREAT VALUE
 
@@ -53,8 +53,8 @@ GREAT VALUE: 8.61 points per dollar at $145.95, 14.1% under MSRP. Numbers this s
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $170.00 | US MSRP, Evergreen Combat Force (epic scale, no rules). MSRP is the metric basis because no in-stock retail price is used in the best-price figure. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/legions-imperialis-solar-auxilia-combat-force-2025) |
-| Miniature Market | $150.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Legions-Imperialis-Solar-Auxilia-Combat-Force/GW-03-98) |
-| Noble Knight Games | $145.95 | In stock, product page checked Dec 20, 2026 [Listing](https://ca.nobleknight.com/P/2148356745/Legions-Imperialis---Solar-Auxilia-Combat-Force) |
+| Miniature Market | $150.99 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/Legions-Imperialis-Solar-Auxilia-Combat-Force/GW-03-98) |
+| Noble Knight Games | $145.95 | In stock, product page checked Dec 23, 2026 [Listing](https://ca.nobleknight.com/P/2148356745/Legions-Imperialis---Solar-Auxilia-Combat-Force) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; GBP snippet-only, not verified/linked |
 | Walmart | - | No genuine exact listing surfaced, ZIP 98446, checked Dec 10, 2026 (near misses only, incl. the 28mm box) |
 

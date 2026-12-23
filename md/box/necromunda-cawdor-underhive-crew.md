@@ -2,7 +2,7 @@
 
 House Cawdor · Necromunda · Gang Box · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-cawdor-underhive-crew
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-cawdor-underhive-crew
 
 ## Verdict: FAIR VALUE
 
@@ -43,7 +43,7 @@ FAIR VALUE: 27.4% under buying the contents separately ($79.90 against $110.00 i
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $97.50 | Last-verified MSRP, Gang Box. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/necromunda-cawdor-underhive-crew-2026) |
-| Miniature Market | $82.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Necromunda-Cawdor-Underhive-Crew-New-Arrival/GW-301-69-2026) |
+| Miniature Market | $82.99 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/Necromunda-Cawdor-Underhive-Crew-New-Arrival/GW-301-69-2026) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $79.90 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20785066052) |

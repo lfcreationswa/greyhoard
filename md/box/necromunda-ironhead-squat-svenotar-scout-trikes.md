@@ -2,7 +2,7 @@
 
 Ironhead Squat Prospectors · Necromunda · Vehicle Box · 2025 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ironhead-squat-svenotar-scout-trikes
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ironhead-squat-svenotar-scout-trikes
 
 ## Verdict: GOOD VALUE
 
@@ -41,8 +41,8 @@ GOOD VALUE: $45.95 is 16.5% under MSRP ($55.00). Solid math without needing ever
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Vehicle Box. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/ironhead-squat-svenotar-scout-trikes-2024) |
-| Miniature Market | $47.99 | In stock, product page checked Dec 17, 2026 [Listing](https://www.miniaturemarket.com/necromunda-ironhead-squat-prospectors-svenotar-scout-trikes-gw-301-54.html) |
-| Noble Knight Games | $45.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148250124/Ironhead-Squat-Svenotar-Scout-Trikes) |
+| Miniature Market | $47.99 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/necromunda-ironhead-squat-prospectors-svenotar-scout-trikes-gw-301-54.html) |
+| Noble Knight Games | $45.95 | In stock, product page checked Dec 23, 2026 [Listing](https://www.nobleknight.com/P/2148250124/Ironhead-Squat-Svenotar-Scout-Trikes) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (two searches; only unrelated trikes/tricycles surfaced, held; not proven unlisted) |
 

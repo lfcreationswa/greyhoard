@@ -2,7 +2,7 @@
 
 Older sculpts mixed with superb new kits define the Aeldari range: fast, specialised Aspect Warriors where each unit has one job. Twelve boxes are catalogued across Warhammer 40,000 and Kill Team, including Combat Patrols, Battleboxes and Start Collecting sets. Check exactly which generation of kit is inside before trusting the points math. Specialisation cuts both ways, because a box of mismatched Aspects fields poorly.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/aeldari
 
 ## What is the best Aeldari box to start with?
 

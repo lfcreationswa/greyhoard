@@ -2,7 +2,7 @@
 
 The Kara Temple Harpies Amazon team, Eagle Warrior Linewomen with Python Warrior Throwers, Piranha Warrior Blitzers and Jaguar Warrior Blockers. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kara-temple-harpies
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kara-temple-harpies
 
 ## What is the best Kara Temple Harpies (Amazon) box to start with?
 

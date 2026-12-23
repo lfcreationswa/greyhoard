@@ -2,7 +2,7 @@
 
 Daughters of Khaine · Warhammer Age of Sigmar · Regiment of Renown · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/the-crimson-lash
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/the-crimson-lash
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 Heavily armoured orruks who settle every argument head-on. The Bigmob is a wall of Ardboyz and Brutes behind a Megaboss, Spearhead has no points, so it is judged on cost per model and separate-kit saving.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ironjawz
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ironjawz
 
 ## What is the best Ironjawz box to start with?
 

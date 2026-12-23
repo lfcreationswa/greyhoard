@@ -2,7 +2,7 @@
 
 Ogor Mawtribes · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ogor-scrapglutt
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ogor-scrapglutt
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 The Emperor's daemon-hunters are the most elite Marine faction in the catalogue: Terminator-armoured psykers in very small numbers. Five boxes are catalogued, including two Combat Patrols, a Battleforce and a Boarding Patrol. Tiny model counts make cost per model look alarming, so points per dollar is the honest headline. Their patrol has historically posted some of the strongest points efficiency in its line.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/grey-knights
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/grey-knights
 
 ## What is the best Grey Knights box to start with?
 

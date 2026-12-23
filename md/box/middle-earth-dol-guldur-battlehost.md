@@ -2,7 +2,7 @@
 
 Dol Guldur · Middle-earth Strategy Battle Game · Battlehost · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/middle-earth-dol-guldur-battlehost
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/middle-earth-dol-guldur-battlehost
 
 ## Verdict: GREAT VALUE
 
@@ -45,7 +45,7 @@ GREAT VALUE: 5.82 points per dollar at $85.00, 15% under MSRP. Numbers this stro
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $100.00 | Last-verified MSRP, Battlehost. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/dol-guldur-battlehost-2026) |
-| Miniature Market | $85.00 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/Middle-Earth-SBG-The-Hobbit-Dol-Guldur-Battlehost/GW-30-112-2026) |
+| Miniature Market | $85.00 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/Middle-Earth-SBG-The-Hobbit-Dol-Guldur-Battlehost/GW-30-112-2026) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (site-scoped + targeted search); not proven unlisted. |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026 (site-scoped + targeted search); not proven unlisted. |
 | Walmart | $85.00 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/21076372924) |

@@ -2,7 +2,7 @@
 
 The College of Life team from Dungeon Bowl: Death Match, Halflings and Wood Elves against the College of Death, with the neutral Wandering Werewolf loose on its lair tile. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/college-of-life
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/college-of-life
 
 1 decoded boxes across Blood Bowl. 0 with a tracked best price.
 

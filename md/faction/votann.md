@@ -2,7 +2,7 @@
 
 The Kin are a compact, durable shooting army built around Hearthkyn infantry, exo-armour elites and sturdy vehicles. Eleven boxes are catalogued across Warhammer 40,000 and Kill Team, including Combat Patrols, Battleforces and a Boarding Patrol. Model counts run lower than most armies, so cost per model can look steep while points per dollar tells a fairer story. Kill Team boxes here double as a cheap way to sample the range.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/votann
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/votann
 
 ## What is the best Leagues of Votann box to start with?
 

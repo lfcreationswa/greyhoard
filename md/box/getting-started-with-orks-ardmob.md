@@ -2,7 +2,7 @@
 
 Orks · Warhammer 40,000 · Starter Set · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/getting-started-with-orks-ardmob
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/getting-started-with-orks-ardmob
 
 ## Verdict: FAIR VALUE
 

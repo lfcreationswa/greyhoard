@@ -2,11 +2,11 @@
 
 The traitor Legions in generic form offer the widest Chaos toolbox: Legionaries, Terminators, Daemon engines and cultists in almost any combination. Twenty boxes are catalogued across Warhammer 40,000 and Kill Team, with eight Battleforces alone. That depth means older boxes compete with newer ones on value, not just availability. Battleforces tend to anchor the strong verdicts, while character-heavy boxes need a cohesion check.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/chaos
 
 ## What is the best Chaos Space Marines box to start with?
 
-The best-value Chaos Space Marines box GreyHoard tracks right now is Battleforce: Cult of Destruction, rated GREAT VALUE at $216.99, checked Dec 21, 2026. It contains 13 models and 925 points. The cheapest current Chaos Space Marines box is Combat Patrol: Chaos Space Marines at $150.45. After that first box, the next best-value Chaos Space Marines box is Battleforce: Chaos Space Marines Warband, rated GOOD VALUE at $225.25, checked Dec 21, 2026.
+The best-value Chaos Space Marines box GreyHoard tracks right now is Battleforce: Cult of Destruction, rated GREAT VALUE at $216.99, checked Dec 23, 2026. It contains 13 models and 925 points. The cheapest current Chaos Space Marines box is Combat Patrol: Chaos Space Marines at $150.45. After that first box, the next best-value Chaos Space Marines box is Battleforce: Chaos Space Marines Warband, rated GOOD VALUE at $225.25, checked Dec 21, 2026.
 
 18 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 

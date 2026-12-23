@@ -2,7 +2,7 @@
 
 Sylvaneth · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-sylvaneth-spitewing
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-sylvaneth-spitewing
 
 ## Verdict: GREAT VALUE
 

@@ -2,7 +2,7 @@
 
 Nagash's bone-tithe empire: disciplined constructs harvested from the dead, Mortek phalanxes, Kavalos cavalry and towering elite war-goliaths, each legion a perfectly ordered machine of bone. Spearhead has no points, so its boxes are judged on cost per model and separate-kit saving.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ossiarch-bonereapers
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/ossiarch-bonereapers
 
 ## What is the best Ossiarch Bonereapers box to start with?
 

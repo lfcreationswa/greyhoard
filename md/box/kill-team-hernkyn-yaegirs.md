@@ -2,7 +2,7 @@
 
 Leagues of Votann · Kill Team · Kill Team · 2024 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-hernkyn-yaegirs
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-hernkyn-yaegirs
 
 ## Verdict: GOOD VALUE
 

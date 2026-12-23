@@ -2,7 +2,7 @@
 
 Night Lords · Kill Team · Kill Team · 2024 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-nemesis-claw
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-nemesis-claw
 
 ## Verdict: GOOD VALUE
 
@@ -40,9 +40,9 @@ GOOD VALUE: $65.95 is 18.6% under MSRP ($81.00). Solid math without needing ever
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $81.00 | US MSRP baseline, no affiliate program (MSRP via Miniature Market retail line) [Listing](https://www.warhammer.com/en-WW/shop/kill-team-nemesis-claw-2024) |
-| Miniature Market | $68.99 | Out of stock, product page checked Dec 16, 2026; last-seen price, not a live price [Listing](https://www.miniaturemarket.com/warhammer-40k-kill-team-chaos-space-marines-nemesis-claw-gw-103-43.html) |
-| Noble Knight Games | $65.95 | In stock, product page checked Dec 20, 2026. This is the best price used for the value math. [Listing](https://www.nobleknight.com/P/2148198382/Nemesis-Claw) |
-| Element Games (UK) | £41.65 | In stock (10+ in stock at check), UK price in GBP (RRP £49.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/seasonal/starting-kill-team/kill-team-nemesis-claw-2024) |
+| Miniature Market | $68.99 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/warhammer-40k-kill-team-chaos-space-marines-nemesis-claw-gw-103-43.html) |
+| Noble Knight Games | $65.95 | In stock, product page checked Dec 23, 2026. This is the best price used for the value math. [Listing](https://www.nobleknight.com/P/2148198382/Nemesis-Claw) |
+| Element Games (UK) | £41.65 | In stock (10+ in stock at check), UK price in GBP (RRP £49.00), checked Dec 23, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/seasonal/starting-kill-team/kill-team-nemesis-claw-2024) |
 | Walmart | $68.85 | In stock (Walmart Marketplace Seller): Flipside Gaming, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/12148073700) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DH4WPSSJ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

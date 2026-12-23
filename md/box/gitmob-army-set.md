@@ -2,7 +2,7 @@
 
 Gloomspite Gitz · Warhammer Age of Sigmar · Army Box · 2025 · Discontinued
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/gitmob-army-set
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/gitmob-army-set
 
 ## Verdict: POOR VALUE
 

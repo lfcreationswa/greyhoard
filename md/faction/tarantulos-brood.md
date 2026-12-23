@@ -2,7 +2,7 @@
 
 The Tarantulos Brood, spider-worshipping Chaos cultists with broodkin and spider swarms, a Warcry warband first released in Red Harvest. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tarantulos-brood
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tarantulos-brood
 
 2 decoded boxes across Warcry. 0 with a tracked best price.
 

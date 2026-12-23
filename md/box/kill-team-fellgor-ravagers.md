@@ -2,7 +2,7 @@
 
 Chaos Space Marines · Kill Team · Kill Team · 2023 · Discontinued
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-fellgor-ravagers
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-fellgor-ravagers
 
 ## Verdict: GOOD VALUE
 

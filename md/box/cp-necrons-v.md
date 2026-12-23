@@ -2,7 +2,7 @@
 
 Necrons · Warhammer 40,000 · Combat Patrol · 2023 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-necrons-v
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-necrons-v
 
 ## Verdict: GOOD VALUE
 

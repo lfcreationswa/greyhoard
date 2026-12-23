@@ -2,7 +2,7 @@
 
 House Orlock · Necromunda · Reinforcement Box · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-road-sergeants-cyber-mastiffs
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-orlock-road-sergeants-cyber-mastiffs
 
 ## Verdict: FAIR VALUE
 
@@ -42,8 +42,8 @@ FAIR VALUE: $46.99 is 14.6% under MSRP ($55.00), priced about where its contents
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Reinforcement Box. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/orlock-road-sergeants-and-cyber-mastiffs-2026) |
-| Miniature Market | $46.99 | In stock, product page checked Dec 17, 2026 [Listing](https://www.miniaturemarket.com/Necromunda-Skirmish-Orlock-Road-Sergeants-Cyber-Mastiffs-New-Arrival/GW-301-87-2026) |
-| Noble Knight Games | $49.95 | In stock, product page checked Dec 20, 2026 [Listing](https://ca.nobleknight.com/P/2148552455/Orlock-Road-Sergeants-and-Cyber-Mastiffs) |
+| Miniature Market | $46.99 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/Necromunda-Skirmish-Orlock-Road-Sergeants-Cyber-Mastiffs-New-Arrival/GW-301-87-2026) |
+| Noble Knight Games | $49.95 | In stock, product page checked Dec 23, 2026 [Listing](https://ca.nobleknight.com/P/2148552455/Orlock-Road-Sergeants-and-Cyber-Mastiffs) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (two searches incl. 301-87; only Orlock Gang, Arms Masters & Wreckers, Outrider Quads and other wrong SKUs surfaced, held; not proven unlisted) |
 

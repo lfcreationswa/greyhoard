@@ -2,7 +2,7 @@
 
 Seraphon · Warhammer Age of Sigmar · Spearhead · 2023 · Discontinued
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-seraphon-starscale-warhost
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-seraphon-starscale-warhost
 
 ## Verdict: POOR VALUE
 

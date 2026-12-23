@@ -2,7 +2,7 @@
 
 Tomb Kings of Khemri · Warhammer: The Old World · Army Reinforcement Set · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/host-of-nehekhara-army-reinforcement-set
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/host-of-nehekhara-army-reinforcement-set
 
 ## Verdict: FAIR VALUE
 

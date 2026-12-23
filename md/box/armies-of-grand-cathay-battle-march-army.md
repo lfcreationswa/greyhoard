@@ -2,7 +2,7 @@
 
 Grand Cathay · Warhammer: The Old World · Battle March Army · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armies-of-grand-cathay-battle-march-army
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armies-of-grand-cathay-battle-march-army
 
 ## Verdict: GREAT VALUE
 

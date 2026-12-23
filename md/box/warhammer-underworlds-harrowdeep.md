@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Underworlds · Core Set · 2021 · Discontinued
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-harrowdeep
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-harrowdeep
 
 ## Verdict: GREAT VALUE
 

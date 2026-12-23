@@ -2,7 +2,7 @@
 
 Ash Waste Nomads · Necromunda · Gang Box · 2022 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ash-waste-nomads-war-party
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ash-waste-nomads-war-party
 
 ## Verdict: GOOD VALUE
 

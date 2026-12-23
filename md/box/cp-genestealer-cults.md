@@ -2,7 +2,7 @@
 
 Genestealer Cults · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-genestealer-cults
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-genestealer-cults
 
 ## Verdict: FAIR VALUE
 

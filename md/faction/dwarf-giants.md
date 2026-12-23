@@ -2,7 +2,7 @@
 
 The Dwarf Blood Bowl team is slow, armoured and stubborn: Blockers, Runners, Blitzers and Troll Slayers who win by removing the opposition. One box is catalogued, the Team Box, which makes the verdict a straight read on that single purchase. Blood Bowl value is hiring fees in gold pieces, never mixed into other games' points rankings. Dwarfs reward coaches who plan several turns ahead.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dwarf-giants
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dwarf-giants
 
 ## What is the best Dwarf Giants (Dwarf) box to start with?
 

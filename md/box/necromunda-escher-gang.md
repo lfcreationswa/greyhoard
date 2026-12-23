@@ -2,7 +2,7 @@
 
 House Escher · Necromunda · Gang Box · 2017 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-gang
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-gang
 
 ## Verdict: GOOD VALUE
 
@@ -41,7 +41,7 @@ GOOD VALUE: $46.13 is 16.1% under MSRP ($55.00). Solid math without needing ever
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Gang Box. No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/Necromunda-Escher-Gang-2017) |
-| Miniature Market | $47.99 | In stock, product page checked Dec 17, 2026 [Listing](https://www.miniaturemarket.com/gw-300-11.html) |
+| Miniature Market | $47.99 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/gw-300-11.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $46.13 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Steelspire Trading, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/506176053) |

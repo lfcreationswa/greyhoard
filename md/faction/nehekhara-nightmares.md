@@ -2,7 +2,7 @@
 
 The Tomb Kings team of Blood Bowl's Third Season, Skeleton Linemen and four Tomb Guardians. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/nehekhara-nightmares
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/nehekhara-nightmares
 
 ## What is the best Nehekhara Nightmares (Tomb Kings) box to start with?
 

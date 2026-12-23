@@ -2,7 +2,7 @@
 
 House Cawdor · Necromunda · Reinforcement Box · 2021 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-cawdor-redemptionists
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-cawdor-redemptionists
 
 ## Verdict: GOOD VALUE
 
@@ -44,7 +44,7 @@ GOOD VALUE: $45.99 is 16.4% under MSRP ($55.00). Solid math without needing ever
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Reinforcement Box. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/Necromunda-Cawdor-Redemptionists-2021) |
-| Miniature Market | $45.99 | In stock, product page checked Dec 16, 2026 [Listing](https://www.miniaturemarket.com/gw-300-76.html) |
+| Miniature Market | $45.99 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/gw-300-76.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $53.00 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Little Shop of Magic, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/797236539) |

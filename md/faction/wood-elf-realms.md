@@ -2,7 +2,7 @@
 
 The Asrai of Athel Loren, Glade Guard, Eternal Guard, Wild Riders and Sisters of the Thorn under Araloth. Their boxes are judged on true army points, cost per model and separate-kit saving; Old World points are never mixed into 40K rankings.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/wood-elf-realms
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/wood-elf-realms
 
 ## What is the best Wood Elf Realms box to start with?
 

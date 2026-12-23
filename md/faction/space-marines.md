@@ -2,7 +2,7 @@
 
 The Imperium's poster army has the deepest catalogue here: forty boxes across Warhammer 40,000, Kill Team and Aeronautica Imperialis, including twelve starter sets and seven Battleforces. It is the easiest faction to start and the easiest to overbuy, because every edition launches with new bundles. Launch boxes are usually strong, older Combat Patrols less so. Compare across eras before assuming the newest box is the best value.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
 
 ## What is the best Space Marines box to start with?
 

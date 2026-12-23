@@ -2,7 +2,7 @@
 
 The Middenheim Maulers Old World Alliance team, Human, Dwarf and Halfling players in one box on Second Season fees. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/middenheim-maulers
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/middenheim-maulers
 
 ## What is the best Middenheim Maulers (Old World Alliance) box to start with?
 

@@ -2,7 +2,7 @@
 
 House Escher · Necromunda · Gang Box · 2026 · Current
 
-Data as of December 22, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-blades-of-the-matriarch
+Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-escher-blades-of-the-matriarch
 
 ## Verdict: GOOD VALUE
 
