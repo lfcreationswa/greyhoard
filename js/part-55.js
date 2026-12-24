@@ -222,3 +222,15 @@ GH_WAVE1215.used.forEach(function(u){
     b.contents=kept;
   });
 })();
+
+/* Content-change date (Dec 23, 2026): the Introductory Set page gained its
+   starter-range intro sentence on Dec 23, 2026 (commit b2a4918), a content
+   change no price sweep records. The Dec 15 wave above stamps this box
+   updated="Dec 15, 2026" at load, which left its sitemap lastmod deriving
+   from retailer checked dates only (Dec 22). Record the real content-change
+   date here, after every wave, scoped to this one box, so the per-box
+   lastmod (newest of updated + checked dates) is honest. */
+(function(){
+  var b=BOXES.filter(function(x){return x.id==="intro-set-11e"})[0];
+  if(b) b.updated="Dec 23, 2026";
+})();
