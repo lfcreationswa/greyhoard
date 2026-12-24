@@ -2,11 +2,11 @@
 
 The classic Orc Blood Bowl team, Linemen, Throwers, Blitzers and Black Orc Blockers. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/gouged-eye
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/gouged-eye
 
 ## What is the best Gouged Eye (Orc) box to start with?
 
-The best-value Gouged Eye (Orc) box GreyHoard tracks right now is Orc Team — Gouged Eye, rated FAIR VALUE at $52.20, checked Dec 20, 2026. It contains 12 models and 760,000 points.
+The best-value Gouged Eye (Orc) box GreyHoard tracks right now is Orc Team — Gouged Eye, rated FAIR VALUE at $52.20, checked Dec 24, 2026. It contains 12 models and 760,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

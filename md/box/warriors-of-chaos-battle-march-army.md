@@ -2,7 +2,7 @@
 
 Warriors of Chaos · Warhammer: The Old World · Battle March Army · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warriors-of-chaos-battle-march-army
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warriors-of-chaos-battle-march-army
 
 ## Verdict: GREAT VALUE
 
@@ -49,7 +49,7 @@ GREAT VALUE: 3.72 points per dollar at $161.50, 15% under MSRP, and 39.9% under 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $187.20 | Out of stock, Steelspire Trading (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/20891465674) |
+| Walmart | $187.20 | Out of stock, Steelspire Trading (Walmart Marketplace Seller), checked Dec 24, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/20891465674) |
 | Brookhurst Hobbies | $161.50 | In stock, product page checked Dec 20, 2026 [Listing](https://brookhursthobbies.com/preorder-gw08-23-the-old-world-warriors-of-chaos-battle-march-army/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HCQKQDFJ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

@@ -2,7 +2,7 @@
 
 Slaanesh's Legion is the newest of the cult Legions in the catalogue, built around fast, precise melee units and sonic weaponry. Four boxes are catalogued so far, including a Combat Patrol, an Army Box and two Battleforces, so the range is still taking shape. Early boxes in a new range often carry the core units every list wants. Judge them on separate-kit savings and whether the contents form a legal, coherent force.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/emperors-children
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/emperors-children
 
 ## What is the best Emperor's Children box to start with?
 

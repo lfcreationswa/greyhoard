@@ -2,7 +2,7 @@
 
 Fyreslayers · Warhammer Age of Sigmar · Regiment of Renown · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/fjoris-vengeance
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/fjoris-vengeance
 
 ## Verdict: GREAT VALUE
 

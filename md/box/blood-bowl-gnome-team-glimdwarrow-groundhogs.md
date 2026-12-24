@@ -2,7 +2,7 @@
 
 Glimdwarrow Groundhogs (Gnome) · Blood Bowl · Team Box · 2024 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-gnome-team-glimdwarrow-groundhogs
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-gnome-team-glimdwarrow-groundhogs
 
 ## Verdict: GOOD VALUE
 
@@ -45,9 +45,9 @@ GOOD VALUE: $49.30 is 15% under MSRP ($58.00). Solid math without needing every 
 |---|---|---|
 | Games Workshop | $58.00 | Last-verified MSRP, Team Box. No affiliate program |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $52.95 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nobleknight.com/P/2148142244/Gnome-Blood-Bowl-Team---The-Glimdarrow-Groundhogs) |
+| Noble Knight Games | $52.95 | In stock, product page checked Dec 24, 2026 [Listing](https://www.nobleknight.com/P/2148142244/Gnome-Blood-Bowl-Team---The-Glimdarrow-Groundhogs) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $49.30 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5444098572) |
+| Walmart | $49.30 | In stock Dec 24, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5444098572) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CZP2YN7M?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

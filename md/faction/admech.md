@@ -2,7 +2,7 @@
 
 The Tech-Priests of Mars field a toolbox army of Skitarii infantry, Kataphron servitors, walkers and dual-build kits that can be assembled two ways. Fifteen boxes are catalogued across Warhammer 40,000 and Kill Team, one of the deeper back catalogues on the site. Points efficiency has historically been this faction's weak spot, so read points per dollar before cost per model. Flexible kits only pay off if you build the variant your list needs.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/admech
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/admech
 
 ## What is the best Adeptus Mechanicus box to start with?
 
@@ -15,7 +15,7 @@ The best-value Adeptus Mechanicus box GreyHoard tracks right now is Kill Team: B
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Eye of Terror Battalion: Adeptus Mechanicus](https://greyhoard.com/box/eye-of-terror-battalion-adeptus-mechanicus.md) | Battalion | Current | 3 | 415 | $170.00 | $144.50 | FAIR VALUE |
-| [Combat Patrol: Adeptus Mechanicus](https://greyhoard.com/box/cp-admech.md) | Combat Patrol | Current | 19 | 275 | $177.00 | $150.45 | POOR VALUE |
+| [Combat Patrol: Adeptus Mechanicus](https://greyhoard.com/box/cp-admech.md) | Combat Patrol | Current | 19 | 275 | $177.00 | $145.94 | POOR VALUE |
 | [Adeptus Mechanicus Vanguard Detachment](https://greyhoard.com/box/adeptus-mechanicus-vanguard-detachment) | Apocalypse Detachment | Discontinued | 10 | 570 | $170.00 | not tracked | NOT SCORED |
 | [Battleforce: Elimination Maniple](https://greyhoard.com/box/battleforce-elimination-maniple) | Battleforce | Discontinued | 20 | 700 | $210.00 | not tracked | NOT SCORED |
 | [Battleforce: Fist of the Omnissiah](https://greyhoard.com/box/battleforce-fist-of-the-omnissiah) | Battleforce | Discontinued | 20 | 555 | $170.00 | not tracked | NOT SCORED |

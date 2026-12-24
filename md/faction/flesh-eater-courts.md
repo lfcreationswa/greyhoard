@@ -2,11 +2,11 @@
 
 Deluded ghoul kings and their courts field fast, hard-hitting monsters and infantry that believe they are noble knights. Ten boxes are catalogued across Age of Sigmar, Warcry and Warhammer Underworlds, including Spearheads, Regiments of Renown and warbands. Big centrepiece models swing cost per model sharply, so compare Spearhead boxes on discount and contents. Warband boxes are the low-cost entry point for painters and skirmish players.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/flesh-eater-courts
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/flesh-eater-courts
 
 ## What is the best Flesh-eater Courts box to start with?
 
-The best-value Flesh-eater Courts box GreyHoard tracks right now is Spearhead: Flesh-eater Courts — Charnel Watch, rated GOOD VALUE at $132.60, checked Dec 21, 2026. It contains 17 models.
+The best-value Flesh-eater Courts box GreyHoard tracks right now is Spearhead: Flesh-eater Courts — Charnel Watch, rated GOOD VALUE at $132.60, checked Dec 24, 2026. It contains 17 models.
 
 10 decoded boxes across Warhammer Age of Sigmar, Warcry, Warhammer Underworlds. 1 with a tracked best price.
 

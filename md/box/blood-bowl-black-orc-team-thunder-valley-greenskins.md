@@ -2,7 +2,7 @@
 
 Thunder Valley Greenskins (Black Orc) · Blood Bowl · Team Box · 2021 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-black-orc-team-thunder-valley-greenskins
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-black-orc-team-thunder-valley-greenskins
 
 ## Verdict: GOOD VALUE
 
@@ -46,8 +46,8 @@ GOOD VALUE: $49.30 is 15% under MSRP ($58.00). Solid math without needing every 
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts as price) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted); no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact listing surfaced via connector search, ZIP 98446, checked Dec 10, 2026 |
-| Cardhaus Games | $49.30 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/blood-bowl-black-orc-team-the-thunder-valley-greenskins/) |
-| Unplugged Game Store | $55.50 | In stock, product page checked Dec 20, 2026 [Listing](https://unpluggedgamestore.com/products/warhammer-black-orc-blood-bowl-team-the-thunder-valley-greenskins) |
+| Cardhaus Games | $49.30 | In stock, product page checked Dec 24, 2026 [Listing](https://www.cardhaus.com/blood-bowl-black-orc-team-the-thunder-valley-greenskins/) |
+| Unplugged Game Store | $55.50 | In stock, product page checked Dec 24, 2026 [Listing](https://unpluggedgamestore.com/products/warhammer-black-orc-blood-bowl-team-the-thunder-valley-greenskins) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0924TGX67?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

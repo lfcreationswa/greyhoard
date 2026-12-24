@@ -2,11 +2,11 @@
 
 Celestial lizardmen, Saurus muscle backed by skink ambushers and beasts of the jungle. The Sunblooded Prowlers pack 31 models into one Spearhead; judged on cost per model, because Spearhead has no points.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/seraphon
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/seraphon
 
 ## What is the best Seraphon box to start with?
 
-The best-value Seraphon box GreyHoard tracks right now is Spearhead: Seraphon — Claws of Tepok, rated GOOD VALUE at $132.99, checked Dec 23, 2026. It contains 21 models. The cheapest current Seraphon box is Warhammer Underworlds: Jaws of Itzl at $41.65, checked Dec 21, 2026. After that first box, the next best-value Seraphon box is Spearhead: Seraphon — Sunblooded Prowlers, rated GOOD VALUE at $132.99, checked Dec 22, 2026.
+The best-value Seraphon box GreyHoard tracks right now is Spearhead: Seraphon — Claws of Tepok, rated GOOD VALUE at $132.99, checked Dec 23, 2026. It contains 21 models. The cheapest current Seraphon box is Warhammer Underworlds: Jaws of Itzl at $41.65, checked Dec 24, 2026. After that first box, the next best-value Seraphon box is Spearhead: Seraphon — Sunblooded Prowlers, rated GOOD VALUE at $132.99, checked Dec 22, 2026.
 
 10 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 5 with a tracked best price.
 

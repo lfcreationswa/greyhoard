@@ -2,7 +2,7 @@
 
 Ossiarch Bonereapers · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ossiarch-bonereapers-kavalos-vanguard
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ossiarch-bonereapers-kavalos-vanguard
 
 ## Verdict: GREAT VALUE
 
@@ -45,7 +45,7 @@ GREAT VALUE: 48.0% under buying the contents separately ($132.60 against $255.00
 | Miniature Market | $132.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Ossiarch-Bonereapers-Spearhead-Kavalos-Vanguard/GW-70-943-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026, no GBP price published. Not used in USD value math. |
-| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/19700263967) |
+| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Sportsamerica Sports Cards, Walmart Marketplace listing checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/19700263967) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GNNBQQ8K?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

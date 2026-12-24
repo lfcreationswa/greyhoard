@@ -2,11 +2,11 @@
 
 The stubborn clans of the World's Edge Mountains, Dwarf Warriors, Quarrellers and Gyrocopters holding the line. Their battalion is judged on true army points, cost per model and separate-kit saving; Old World points are their own system.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dwarfen-mountain-holds
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/dwarfen-mountain-holds
 
 ## What is the best Dwarfen Mountain Holds box to start with?
 
-The best-value Dwarfen Mountain Holds box GreyHoard tracks right now is Battalion: Dwarfen Mountain Holds, rated GOOD VALUE at $170.00, checked Dec 21, 2026. It contains 66 models and 664 points.
+The best-value Dwarfen Mountain Holds box GreyHoard tracks right now is Battalion: Dwarfen Mountain Holds, rated GOOD VALUE at $170.00, checked Dec 24, 2026. It contains 66 models and 664 points.
 
 1 decoded boxes across Warhammer: The Old World. 1 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Wood Elf Realms · Warhammer: The Old World · Battalion · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-wood-elf-realms
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-wood-elf-realms
 
 ## Verdict: GREAT VALUE
 
@@ -46,7 +46,7 @@ GREAT VALUE: 5.73 points per dollar at $150.00, 25% under MSRP, and 46.8% under 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $170.01 | Out of stock, Flipside Gaming (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/16515201919) |
+| Walmart | $170.01 | Out of stock, Flipside Gaming (Walmart Marketplace Seller), checked Dec 24, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/16515201919) |
 | Rogue Traders Gaming | $150.00 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/battalion-wood-elf-realms) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F8BT1GBW?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

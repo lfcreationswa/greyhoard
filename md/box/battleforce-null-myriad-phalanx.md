@@ -2,7 +2,7 @@
 
 Ossiarch Bonereapers · Warhammer Age of Sigmar · Battleforce · 2026 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-null-myriad-phalanx
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-null-myriad-phalanx
 
 ## Verdict: GREAT VALUE
 
@@ -47,7 +47,7 @@ GREAT VALUE: 5.84 points per dollar at $212.50, 15% under MSRP, and 39.2% under 
 | Miniature Market | - | Not listed, no exact product page found in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
-| Walmart | $212.50 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Sportsamerica Sports Cards, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20115964653) |
+| Walmart | $212.50 | In stock Dec 24, 2026 (Walmart Marketplace Seller) Sportsamerica Sports Cards, checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20115964653) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GX2QB7B2?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

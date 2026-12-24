@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Age of Sigmar · Starter Set · 2021 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/extremis-starter-set
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/extremis-starter-set
 
 ## Verdict: GREAT VALUE
 
@@ -50,7 +50,7 @@ GREAT VALUE: 3.87 points per dollar at $170.49, 12.6% under MSRP. Numbers this s
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | Exact page opened Dec 10, 2026 but the only copies are used (Fair/NM, Out of Print), used copies are never priced, so no price is published |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $170.49 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 21, 2026. Walmart connector ZIP 98446 Dec 21, 2026, details verified genuine (title carries GWS 80-01; 32-model contents match): marketplace seller Steelspire Trading (third-party), $170.49, in stock, free shipping [Listing](https://www.walmart.com/ip/133126007) |
+| Walmart | $170.49 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 24, 2026. Walmart connector ZIP 98446 Dec 24, 2026, details verified genuine (title carries GWS 80-01; 32-model contents match): marketplace seller Steelspire Trading (third-party), $170.49, in stock, free shipping [Listing](https://www.walmart.com/ip/133126007) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B09B48GKBB?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

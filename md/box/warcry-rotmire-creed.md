@@ -2,7 +2,7 @@
 
 Rotmire Creed · Warcry · Warband Box · 2022 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-rotmire-creed
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-rotmire-creed
 
 ## Verdict: GREAT VALUE
 
@@ -48,6 +48,6 @@ GREAT VALUE: 22.72 points per dollar at $41.60, 33.4% under MSRP. Numbers this s
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $41.60 | Out of stock Dec 21, 2026 (Walmart Marketplace Seller) YOUNGEVER Wal, checked Dec 21, 2026, ZIP 98446; seller name as returned by connector; exact 111-93 listing, details-verified. Flag: price sits well under the $62.50 MSRP and the listing's was-price is $52, so seller pricing may not hold. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/2648769182) |
+| Walmart | $41.60 | Out of stock Dec 24, 2026 (Walmart Marketplace Seller) YOUNGEVER Wal, checked Dec 24, 2026, ZIP 98446; seller name as returned by connector; exact 111-93 listing, details-verified. Flag: price sits well under the $62.50 MSRP and the listing's was-price is $52, so seller pricing may not hold. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/2648769182) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

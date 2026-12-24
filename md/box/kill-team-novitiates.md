@@ -2,7 +2,7 @@
 
 Adepta Sororitas · Kill Team · Kill Team · 2022 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-novitiates
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-novitiates
 
 ## Verdict: GOOD VALUE
 
@@ -45,6 +45,6 @@ GOOD VALUE: $54.50 is 22.1% under MSRP ($70.00). Solid math without needing ever
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Walmart | $54.50 | In stock, KAB Sports Cards (Walmart Marketplace Seller), checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/480159918) |
+| Walmart | $54.50 | In stock, KAB Sports Cards (Walmart Marketplace Seller), checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/480159918) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

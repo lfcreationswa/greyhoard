@@ -2,11 +2,11 @@
 
 The Daughters of the Emperor field faith-driven infantry in power armour, backed by flamers, melta weapons and penitent engines. Sixteen boxes are catalogued across Warhammer 40,000 and Kill Team, including four Battleforces and six Kill Team boxes. Infantry-heavy contents make cost per model a fair test alongside points. Character duplicates are the usual waste in this range, so check the hero count.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sororitas
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sororitas
 
 ## What is the best Adepta Sororitas box to start with?
 
-The best-value Adepta Sororitas box GreyHoard tracks right now is Kill Team: Sanctifiers, rated GOOD VALUE at $58.65, checked Dec 21, 2026. It contains 11 models. After that first box, the next best-value Adepta Sororitas box is Kill Team: Celestian Insidiants, rated FAIR VALUE at $61.87, checked Dec 21, 2026.
+The best-value Adepta Sororitas box GreyHoard tracks right now is Kill Team: Sanctifiers, rated GOOD VALUE at $58.65, checked Dec 24, 2026. It contains 11 models. After that first box, the next best-value Adepta Sororitas box is Kill Team: Celestian Insidiants, rated FAIR VALUE at $64.95, checked Dec 20, 2026.
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 5 with a tracked best price.
 
@@ -21,7 +21,7 @@ The best-value Adepta Sororitas box GreyHoard tracks right now is Kill Team: San
 | [Battleforce: Sanctorum Guard](https://greyhoard.com/box/battleforce-sanctorum-guard) | Battleforce | Discontinued | 23 | 790 | $210.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Adepta Sororitas](https://greyhoard.com/box/boarding-patrol-adepta-sororitas) | Boarding Patrol | Discontinued | 27 | 385 | $140.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Adepta Sororitas (2021)](https://greyhoard.com/box/combat-patrol-adepta-sororitas-2021) | Combat Patrol | Discontinued | 26 | 500 | $140.00 | not tracked | NOT SCORED |
-| [Kill Team: Celestian Insidiants](https://greyhoard.com/box/kill-team-celestian-insidiants.md) | Kill Team | Current | 10 | n/a | $72.00 | $61.87 | FAIR VALUE |
+| [Kill Team: Celestian Insidiants](https://greyhoard.com/box/kill-team-celestian-insidiants.md) | Kill Team | Current | 10 | n/a | $72.00 | $64.95 | FAIR VALUE |
 | [Kill Team: Chalnath](https://greyhoard.com/box/kill-team-chalnath) | Kill Team | Discontinued | 23 | n/a | $170.00 | not tracked | NOT SCORED |
 | [Kill Team: Novitiates (Adepta Sororitas Aspirants)](https://greyhoard.com/box/kill-team-novitiates.md) | Kill Team | Discontinued | 10 | n/a | $70.00 | $54.50 | GOOD VALUE |
 | [Kill Team: Shadowhunt](https://greyhoard.com/box/kill-team-shadowhunt) | Kill Team | Discontinued | 16 | n/a | $145.00 | not tracked | NOT SCORED |

@@ -2,7 +2,7 @@
 
 The Woodland Realm in the Middle-earth Strategy Battle Game, Legolas, Tauriel, Palace Guards and Mirkwood Rangers. Middle-earth points are true army points in their own system, never mixed into other games' rankings.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mirkwood
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/mirkwood
 
 ## What is the best Mirkwood box to start with?
 

@@ -2,11 +2,11 @@
 
 Chaos pirates of the Maelstrom, the Red Corsairs are a recent addition with just two catalogued boxes, a Combat Patrol and a Battleforce, both from 2026. A two-box range leaves nowhere to hide: each verdict is effectively a verdict on starting the faction. New-range boxes can price above what their contents justify once discounts settle. Compare both boxes carefully before committing to either.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/red-corsairs
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/red-corsairs
 
 ## What is the best Red Corsairs box to start with?
 
-The best-value Red Corsairs box GreyHoard tracks right now is Combat Patrol: Red Corsairs, rated POOR VALUE at $145.95, checked Dec 21, 2026. It contains 17 models and 310 points.
+The best-value Red Corsairs box GreyHoard tracks right now is Combat Patrol: Red Corsairs, rated POOR VALUE at $145.95, checked Dec 24, 2026. It contains 17 models and 310 points.
 
 2 decoded boxes across Warhammer 40,000. 2 with a tracked best price.
 

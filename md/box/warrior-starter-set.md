@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Age of Sigmar · Starter Set · 2021 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warrior-starter-set
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warrior-starter-set
 
 ## Verdict: POOR VALUE
 
@@ -45,7 +45,7 @@ POOR VALUE: the best tracked price, $58.65, is 12.8% over the $52.00 MSRP, and e
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $58.65 | Out of stock (Walmart Marketplace Seller): Game Nerdz, Walmart Marketplace listing checked Dec 21, 2026. Walmart connector ZIP 98446 Dec 21, 2026, details verified genuine (18 models, 6 Stormcast/12 Kruleboyz): marketplace seller Griffons Lair Game Shop (third-party), $58.65, in stock, free shipping. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/900859838) |
+| Walmart | $58.65 | Out of stock (Walmart Marketplace Seller): Game Nerdz, Walmart Marketplace listing checked Dec 24, 2026. Walmart connector ZIP 98446 Dec 24, 2026, details verified genuine (18 models, 6 Stormcast/12 Kruleboyz): marketplace seller Griffons Lair Game Shop (third-party), $58.65, in stock, free shipping. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/900859838) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B09B48MGJW?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

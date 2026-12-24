@@ -2,7 +2,7 @@
 
 Astra Militarum · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kt-ratlings
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kt-ratlings
 
 ## Verdict: GREAT VALUE
 
@@ -43,7 +43,7 @@ GREAT VALUE: $49.46 is 31.3% under MSRP ($72.00). Numbers this strong are rare; 
 | Miniature Market | $61.99 | In stock, product page checked Dec 21, 2026 [Listing](https://www.miniaturemarket.com/kill-team-ratlings-astra-militarum-abhuman-sharpshooters-gw-103-86.html) |
 | Noble Knight Games | - | Not verified from an opened page, a search result showed $59.95 (1 left) but the product page was not opened, so it is not counted |
 | Element Games (UK) | £37.39 | In stock (8 in stock at check), UK price in GBP (RRP £44.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/kill-team/kill-team-ratlings) |
-| Walmart | $49.46 | In stock (Walmart Marketplace Seller): Heart & Sole Inc., Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/15750055502) |
+| Walmart | $49.46 | In stock (Walmart Marketplace Seller): Heart & Sole Inc., Walmart Marketplace listing checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/15750055502) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F1NZDM7L?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

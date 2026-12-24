@@ -2,7 +2,7 @@
 
 Seraphon · Warhammer Age of Sigmar · Spearhead · 2023 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-seraphon-starscale-warhost
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-seraphon-starscale-warhost
 
 ## Verdict: POOR VALUE
 
@@ -44,7 +44,7 @@ POOR VALUE: the best tracked price, $156.00, is 4% over the $150.00 MSRP. Do not
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $156.00 | In stock (Walmart Marketplace Seller): Blick Art Materials, Walmart Marketplace listing checked Dec 21, 2026. Walmart ZIP 98446 Dec 21, 2026: genuine exact, details-verified 14 units (10 Saurus Warriors, 3 Kroxigor, Saurus Oldblood on Carnosaur), marketplace seller Blick Art Materials, $156.00, above $150 MSRP, not ~2x, excluded from best [Listing](https://www.walmart.com/ip/20901218980) |
+| Walmart | $156.00 | In stock (Walmart Marketplace Seller): Blick Art Materials, Walmart Marketplace listing checked Dec 24, 2026. Walmart ZIP 98446 Dec 24, 2026: genuine exact, details-verified 14 units (10 Saurus Warriors, 3 Kroxigor, Saurus Oldblood on Carnosaur), marketplace seller Blick Art Materials, $156.00, above $150 MSRP, not ~2x, excluded from best [Listing](https://www.walmart.com/ip/20901218980) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0D54XMW7J?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

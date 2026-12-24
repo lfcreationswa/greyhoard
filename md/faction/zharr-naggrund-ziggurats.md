@@ -2,11 +2,11 @@
 
 The Chaos Dwarf Blood Bowl team, Chaos Dwarf Blockers and Flamesmiths screened by Hobgoblins. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/zharr-naggrund-ziggurats
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/zharr-naggrund-ziggurats
 
 ## What is the best Zharr-Naggrund Ziggurats (Chaos Dwarf) box to start with?
 
-The best-value Zharr-Naggrund Ziggurats (Chaos Dwarf) box GreyHoard tracks right now is Chaos Dwarf Team — Zharr-Naggrund Ziggurats, rated GOOD VALUE at $47.18, checked Dec 21, 2026. It contains 14 models and 820,000 points.
+The best-value Zharr-Naggrund Ziggurats (Chaos Dwarf) box GreyHoard tracks right now is Chaos Dwarf Team — Zharr-Naggrund Ziggurats, rated GOOD VALUE at $47.18, checked Dec 24, 2026. It contains 14 models and 820,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

@@ -2,11 +2,11 @@
 
 The Skull-tribe Slaughterers Khorne team, Bloodborn Marauder Linemen, all four Bloodseekers and Khorngors; the Bloodspawn is a separate purchase. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skull-tribe-slaughterers
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/skull-tribe-slaughterers
 
 ## What is the best Skull-tribe Slaughterers (Khorne) box to start with?
 
-The best-value Skull-tribe Slaughterers (Khorne) box GreyHoard tracks right now is Khorne Team — Skull-tribe Slaughterers, rated GOOD VALUE at $49.30, checked Dec 21, 2026. It contains 12 models and 880,000 points.
+The best-value Skull-tribe Slaughterers (Khorne) box GreyHoard tracks right now is Khorne Team — Skull-tribe Slaughterers, rated GOOD VALUE at $49.30, checked Dec 24, 2026. It contains 12 models and 880,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

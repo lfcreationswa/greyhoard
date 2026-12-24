@@ -2,7 +2,7 @@
 
 The Grimmdron's duardin, now mustered under the Khazalite Holds banner, the Magmic Fyrd box is Khazalite Holds branded and built around a Runefather on a fire-breathing Magmadroth. Spearhead has no points, so it is judged on cost per model and discount.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fyreslayers
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/fyreslayers
 
 ## What is the best Fyreslayers box to start with?
 
@@ -16,7 +16,7 @@ The best-value Fyreslayers box GreyHoard tracks right now is Fjori's Vengeance, 
 |---|---|---|---|---|---|---|---|
 | [Fjori's Vengeance](https://greyhoard.com/box/fjoris-vengeance.md) | Regiment of Renown | Current | 7 | 310 | $105.00 | $89.25 | GREAT VALUE |
 | [Spearhead: Fyreslayers - Magmic Fyrd](https://greyhoard.com/box/aos-spearhead-fyreslayers-magmic-fyrd.md) | Spearhead | Current | 16 | n/a | $156.00 | $132.99 | GREAT VALUE |
-| [Spearhead: Fyreslayers - Saga Axeband](https://greyhoard.com/box/aos-spearhead-fyreslayers-saga-axeband.md) | Spearhead | Current | 26 | n/a | $156.00 | $127.50 | GOOD VALUE |
+| [Spearhead: Fyreslayers - Saga Axeband](https://greyhoard.com/box/aos-spearhead-fyreslayers-saga-axeband.md) | Spearhead | Current | 26 | n/a | $156.00 | $130.79 | GOOD VALUE |
 | [Fjori's Flamebearers](https://greyhoard.com/box/fjoris-flamebearers) | Regiment of Renown | Discontinued | 21 | 420 | $130.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: The Chosen Axes](https://greyhoard.com/box/warhammer-underworlds-the-chosen-axes) | Warband Box | Discontinued | 4 | n/a | $30.00 | not tracked | NOT SCORED |
 

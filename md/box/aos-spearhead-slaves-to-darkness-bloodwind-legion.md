@@ -2,7 +2,7 @@
 
 Slaves to Darkness · Warhammer Age of Sigmar · Spearhead · 2023 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-slaves-to-darkness-bloodwind-legion
 
 ## Verdict: GOOD VALUE
 
@@ -45,7 +45,7 @@ GOOD VALUE: 35.4% under buying the contents separately ($132.60 against $205.25 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 21, 2026. Walmart ZIP 98446 Dec 21, 2026: genuine exact, details-verified contents (1 Chaos Lord, 1 Chaos Chariot, 10 Chaos Warriors, 5 Chaos Knights), marketplace seller Steelspire Trading, $132.60, above $145 MSRP, not ~2x, excluded from best [Listing](https://www.walmart.com/ip/9959959874) |
+| Walmart | $132.60 | In stock (Walmart Marketplace Seller): Steelspire Trading, Walmart Marketplace listing checked Dec 24, 2026. Walmart ZIP 98446 Dec 24, 2026: genuine exact, details-verified contents (1 Chaos Lord, 1 Chaos Chariot, 10 Chaos Warriors, 5 Chaos Knights), marketplace seller Steelspire Trading, $132.60, above $145 MSRP, not ~2x, excluded from best [Listing](https://www.walmart.com/ip/9959959874) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0BRY4PN92?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

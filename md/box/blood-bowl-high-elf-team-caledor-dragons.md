@@ -2,7 +2,7 @@
 
 Caledor Dragons (High Elf) · Blood Bowl · Team Box · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-high-elf-team-caledor-dragons
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-high-elf-team-caledor-dragons
 
 ## Verdict: GOOD VALUE
 
@@ -45,10 +45,10 @@ GOOD VALUE: $47.95 is 17.3% under MSRP ($58.00). Solid math without needing ever
 |---|---|---|
 | Games Workshop | $58.00 | Last-verified MSRP, Team Box. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/blood-bowl-high-elf-blood-bowl-team-2026) |
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $47.95 | In stock, product page checked Dec 20, 2026 [Listing](https://eu.nobleknight.com/P/2148426738/Caledor-Dragons-The) |
+| Noble Knight Games | $47.95 | In stock, product page checked Dec 24, 2026 [Listing](https://eu.nobleknight.com/P/2148426738/Caledor-Dragons-The) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact listing surfaced Dec 10, 2026, ZIP 98446 (adjacent team/accessory listings only; not proven unlisted) |
-| BattlePub Games | $55.00 | In stock, product page checked Dec 20, 2026 [Listing](https://battlepub.com/collections/blood-bowl/products/blood-bowl-the-caledor-dragons-high-elf-team) |
+| BattlePub Games | $55.00 | In stock, product page checked Dec 24, 2026 [Listing](https://battlepub.com/collections/blood-bowl/products/blood-bowl-the-caledor-dragons-high-elf-team) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GRWBM78C?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

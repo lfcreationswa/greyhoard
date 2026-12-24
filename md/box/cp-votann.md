@@ -2,23 +2,23 @@
 
 Leagues of Votann · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-votann
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-votann
 
-## Verdict: POOR VALUE
+## Verdict: FAIR VALUE
 
-POOR VALUE: only 2.53 points per dollar at $144.51, 18.4% under MSRP, and 23.1% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
+FAIR VALUE: 2.81 points per dollar at $130.00, 26.6% under MSRP, and 30.8% under buying the contents separately, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
-Combat Patrol: Leagues of Votann is 365 points from 19 models, rated POOR VALUE at $144.51, checked Dec 21, 2026. The contents bought as separate kits run $187.95, so the box saves $43.44 (23.1% under buying the contents separately). The best-value next Leagues of Votann box after this one is Kill Team: Hernkyn Yaegirs, rated GOOD VALUE at $59.95, checked Dec 22, 2026.
+Combat Patrol: Leagues of Votann is 365 points from 19 models, rated FAIR VALUE at $130.00, checked Dec 24, 2026. The contents bought as separate kits run $187.95, so the box saves $57.95 (30.8% under buying the contents separately). The best-value next Leagues of Votann box after this one is Kill Team: Hernkyn Yaegirs, rated GOOD VALUE at $59.95, checked Dec 22, 2026.
 
 | Measure | Value |
 |---|---|
 | Models | 19 |
 | Points | 365 |
 | Games Workshop MSRP | $177.00 |
-| Best tracked price | $144.51 |
-| Discount vs MSRP | 18.4% |
-| Points per dollar | 2.53 |
-| Cost per model | $7.61 |
+| Best tracked price | $130.00 |
+| Discount vs MSRP | 26.6% |
+| Points per dollar | 2.81 |
+| Cost per model | $6.84 |
 | Buying contents separately | $187.95 |
 | Faction | [Leagues of Votann](https://greyhoard.com/faction/votann.md) |
 
@@ -49,7 +49,7 @@ Combat Patrol: Leagues of Votann is 365 points from 19 models, rated POOR VALUE 
 | Miniature Market | $150.99 | Out of stock right now, last-seen price, product page checked Dec 21, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Combat-Patrol-Leagues-of-Votann/GW-73-692-2026) |
 | Noble Knight Games | - | The Noble Knight listing found was a different Votann box, not verified for this box |
 | Element Games (UK) | £92.65 | In stock (10+ in stock at check), UK price in GBP (RRP £109.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-leagues-of-votann) |
-| Walmart | $144.51 | In stock (Walmart Marketplace Seller): Zentra, LLC, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/17585008224) |
+| Walmart | $130.00 | In stock (Walmart Marketplace Seller): Paper or Plastic, Walmart Marketplace listing checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/17585008224) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FL37XSL6?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

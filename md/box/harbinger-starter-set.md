@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Age of Sigmar · Starter Set · 2021 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/harbinger-starter-set
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/harbinger-starter-set
 
 ## Verdict: GOOD VALUE
 
@@ -50,7 +50,7 @@ GOOD VALUE: 6.81 points per dollar at $96.90, 7.7% under MSRP. Solid math withou
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $96.90 | Out of stock (Walmart Marketplace Seller): UnbeatableSale, Walmart Marketplace listing checked Dec 21, 2026. Walmart connector ZIP 98446 Dec 21, 2026, details verified genuine (10 Stormcast/22 Kruleboyz contents match): marketplace seller Griffons Lair Game Shop (third-party), $96.90, in stock, free shipping. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/377653700) |
+| Walmart | $96.90 | Out of stock (Walmart Marketplace Seller): UnbeatableSale, Walmart Marketplace listing checked Dec 24, 2026. Walmart connector ZIP 98446 Dec 24, 2026, details verified genuine (10 Stormcast/22 Kruleboyz contents match): marketplace seller Griffons Lair Game Shop (third-party), $96.90, in stock, free shipping. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/377653700) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B09B49TL1D?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

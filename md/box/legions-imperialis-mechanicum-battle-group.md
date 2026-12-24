@@ -2,7 +2,7 @@
 
 Mechanicum · Legions Imperialis · Battle Group · 2024 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-battle-group
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-battle-group
 
 ## Verdict: GOOD VALUE
 
@@ -58,7 +58,7 @@ GOOD VALUE: 7.99 points per dollar at $160.00, at MSRP. Solid math without needi
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet-only figures not published) |
-| Walmart | $160.00 | In stock, Kryptonite Kollectibles (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/13409650117) |
+| Walmart | $160.00 | In stock, Kryptonite Kollectibles (Walmart Marketplace Seller), checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/13409650117) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DK3TZ6RV?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

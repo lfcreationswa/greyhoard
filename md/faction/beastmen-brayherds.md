@@ -2,11 +2,11 @@
 
 The Brayherds of the World That Was, Gor and Ungor herds, Bestigors, Warhounds and Cygor monsters. Battalion and Battle March boxes are judged on true army points, cost per model and separate-kit saving.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/beastmen-brayherds
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/beastmen-brayherds
 
 ## What is the best Beastmen Brayherds box to start with?
 
-The best-value Beastmen Brayherds box GreyHoard tracks right now is Beastmen Brayherds: Battle March Army, rated GREAT VALUE at $144.50, checked Dec 21, 2026. It contains 52 models and 600 points.
+The best-value Beastmen Brayherds box GreyHoard tracks right now is Beastmen Brayherds: Battle March Army, rated GREAT VALUE at $144.50, checked Dec 24, 2026. It contains 52 models and 600 points.
 
 2 decoded boxes across Warhammer: The Old World. 1 with a tracked best price.
 

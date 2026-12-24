@@ -2,11 +2,11 @@
 
 The classic Human Blood Bowl team: Linemen, Throwers, Catchers and Blitzers, balanced in every department and specialised in none. Two boxes are catalogued, a Team Box and the boxed game itself. Blood Bowl value is measured in hiring fees, gold pieces, and is never mixed into other games' points rankings. For a new coach, the team box is the whole decision; the boxed game adds the pitch and rules.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/reikland-reavers
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/reikland-reavers
 
 ## What is the best Reikland Reavers (Human) box to start with?
 
-The best-value Reikland Reavers (Human) box GreyHoard tracks right now is Human Team — Reikland Reavers, rated GOOD VALUE at $49.30, checked Dec 20, 2026. It contains 12 models and 760,000 points.
+The best-value Reikland Reavers (Human) box GreyHoard tracks right now is Human Team — Reikland Reavers, rated GOOD VALUE at $49.30, checked Dec 24, 2026. It contains 12 models and 760,000 points.
 
 2 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

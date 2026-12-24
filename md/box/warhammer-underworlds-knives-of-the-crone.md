@@ -2,7 +2,7 @@
 
 Daughters of Khaine · Warhammer Underworlds · Warband Box · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-knives-of-the-crone
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-knives-of-the-crone
 
 ## Verdict: FAIR VALUE
 
@@ -47,7 +47,7 @@ FAIR VALUE: $41.99 is 4.6% under MSRP ($44.00), priced about where its contents 
 | Miniature Market | $41.99 | In stock, product page checked Dec 21, 2026 [Listing](https://www.miniaturemarket.com/warhammer-underworlds-knives-crone-gw-109-38.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $45.30 | In stock, War Battle Games (Walmart Marketplace Seller), ZIP 98446, checked Dec 21, 2026; exact listing [Listing](https://www.walmart.com/ip/16416122900) |
+| Walmart | $45.30 | In stock, War Battle Games (Walmart Marketplace Seller), ZIP 98446, checked Dec 24, 2026; exact listing [Listing](https://www.walmart.com/ip/16416122900) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0F7RWRDGB?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

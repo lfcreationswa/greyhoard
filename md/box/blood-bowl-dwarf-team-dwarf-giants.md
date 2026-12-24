@@ -2,7 +2,7 @@
 
 Dwarf Giants (Dwarf) · Blood Bowl · Team Box · 2017 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-dwarf-team-dwarf-giants
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-dwarf-team-dwarf-giants
 
 ## Verdict: FAIR VALUE
 
@@ -47,7 +47,7 @@ FAIR VALUE: $49.99 is 13.8% under MSRP ($58.00), priced about where its contents
 | Miniature Market | $49.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/gw-200-17.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category evidence not published) |
-| Walmart | $58.00 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Little Shop of Magic, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/268069960) |
+| Walmart | $58.00 | In stock Dec 24, 2026 (Walmart Marketplace Seller) Little Shop of Magic, checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/268069960) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B01NAYFWHN?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

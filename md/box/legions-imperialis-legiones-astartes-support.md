@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Formation · 2024 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-support
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-support
 
 ## Verdict: GREAT VALUE
 
@@ -48,7 +48,7 @@ GREAT VALUE: 7.60 points per dollar at $35.00, 34% under MSRP. Numbers this stro
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $47.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148118469/Legiones-Astartes-Support) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
-| Walmart | $35.00 | In stock, Rapid Productz (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5417270172) |
+| Walmart | $35.00 | In stock, Rapid Productz (Walmart Marketplace Seller), checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5417270172) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CVS8HHZV?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

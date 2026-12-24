@@ -2,7 +2,7 @@
 
 Empire of Man · Warhammer: The Old World · Battalion · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/empire-of-man-battalion
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/empire-of-man-battalion
 
 ## Verdict: GOOD VALUE
 

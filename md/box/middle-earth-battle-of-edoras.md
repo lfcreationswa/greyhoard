@@ -2,7 +2,7 @@
 
 Rohan · Middle-earth Strategy Battle Game · Starter Set · 2024 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/middle-earth-battle-of-edoras
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/middle-earth-battle-of-edoras
 
 ## Verdict: GREAT VALUE
 
@@ -54,7 +54,7 @@ GREAT VALUE: 3.79 points per dollar at $204.00, 11.3% under MSRP. Numbers this s
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; a Dec 2024 deal article's $187 pre-order price is not a current verified page) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified |
-| Walmart | $204.00 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/14494650555) |
+| Walmart | $204.00 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/14494650555) |
 | Cardhaus Games | $204.00 | In stock, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/the-lord-of-the-rings-the-war-of-the-rohirrim-battle-of-edoras/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DP36KQCC?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

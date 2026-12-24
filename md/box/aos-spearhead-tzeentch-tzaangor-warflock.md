@@ -2,18 +2,18 @@
 
 Disciples of Tzeentch · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-tzeentch-tzaangor-warflock
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-tzeentch-tzaangor-warflock
 
 ## Verdict: GOOD VALUE
 
-GOOD VALUE: 40.6% under buying the contents separately ($130.12 against $219.00 in separate kits), 16.6% under MSRP. Solid math without needing every model in the box to earn its place.
+GOOD VALUE: 40.6% under buying the contents separately ($130.06 against $219.00 in separate kits), 16.6% under MSRP. Solid math without needing every model in the box to earn its place.
 
 | Measure | Value |
 |---|---|
 | Models | 17 |
 | Points | n/a for this game or mode |
 | Games Workshop MSRP | $156.00 |
-| Best tracked price | $130.12 |
+| Best tracked price | $130.06 |
 | Discount vs MSRP | 16.6% |
 | Cost per model | $7.65 |
 | Buying contents separately | $219.00 |
@@ -47,7 +47,7 @@ GOOD VALUE: 40.6% under buying the contents separately ($130.12 against $219.00 
 | Miniature Market | $132.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-Age-of-Sigmar-Disciples-of-Tzeentch-Spearhead-Tzaangor-Warflock-Preorder/GW-70-839-2026) |
 | Noble Knight Games | $135.95 | In stock, product page checked Dec 22, 2026 [Listing](https://jp.nobleknight.com/P/2148411024/Spearhead---Tzaangor-Warflock?SS=JPY) |
 | Element Games (UK) | £80.75 | In stock (10+ at check), UK price in GBP (RRP £95.00), checked Dec 10, 2026. Not used in USD value math. |
-| Walmart | $130.12 | In stock (Walmart Marketplace Seller): Izzi's Gym, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/19624417899) |
+| Walmart | $130.06 | In stock (Walmart Marketplace Seller): Izzi's Gym, Walmart Marketplace listing checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/19624417899) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GL42K396?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -2,11 +2,11 @@
 
 The Underhive Hangers-on of Necromunda, Ammo-jacks, Sloppers, Rogue Docs and other hired specialists any gang can take. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underhive-hangers-on
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/underhive-hangers-on
 
 ## What is the best Underhive Hangers-on box to start with?
 
-The best-value Underhive Hangers-on box GreyHoard tracks right now is Necromunda: Underhive Hangers-on, rated GOOD VALUE at $38.25, checked Dec 21, 2026. It contains 6 models.
+The best-value Underhive Hangers-on box GreyHoard tracks right now is Necromunda: Underhive Hangers-on, rated GOOD VALUE at $38.25, checked Dec 24, 2026. It contains 6 models.
 
 1 decoded boxes across Necromunda. 1 with a tracked best price.
 

@@ -2,7 +2,7 @@
 
 Scarcrag Snivellers (Goblin) · Blood Bowl · Team Box · 2017 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-goblin-team-scarcrag-snivellers
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-goblin-team-scarcrag-snivellers
 
 ## Verdict: GOOD VALUE
 
@@ -44,8 +44,8 @@ GOOD VALUE: $49.30 is 15% under MSRP ($58.00). Solid math without needing every 
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $53.94 | Out of stock Dec 21, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 21, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/307032098) |
-| Rogue Traders Gaming | $49.30 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/blood-bowl-goblin-team-scarbag-snivellers) |
+| Walmart | $53.94 | Out of stock Dec 24, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 24, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/307032098) |
+| Rogue Traders Gaming | $49.30 | In stock, product page checked Dec 24, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/blood-bowl-goblin-team-scarbag-snivellers) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0719GX4Z3?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

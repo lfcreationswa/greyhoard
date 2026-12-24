@@ -2,7 +2,7 @@
 
 Brionne Barons (Bretonnian) · Blood Bowl · Boxed Game · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-third-season-edition
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-third-season-edition
 
 ## Verdict: FAIR VALUE
 

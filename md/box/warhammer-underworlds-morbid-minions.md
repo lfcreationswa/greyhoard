@@ -2,7 +2,7 @@
 
 Soulblight Gravelords · Warhammer Underworlds · Warband Bundle · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-morbid-minions
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-morbid-minions
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 Deathwatch · Warhammer 40,000 · Battalion · 2026 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-deathwatch
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-deathwatch
 
 ## Verdict: FAIR VALUE
 
@@ -45,7 +45,7 @@ FAIR VALUE: 2.66 points per dollar at $150.45, 11.5% under MSRP, and 35.7% under
 | Miniature Market | $150.99 | Out of stock, category-page evidence only, no exact product URL captured; last-seen price, checked Dec 10, 2026, never the best price |
 | Noble Knight Games | $153.95 | Out of stock, last stocked Dec 12, 2026, not a live price; product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148457424/Armageddon-Battalion---Deathwatch?SS=AUD) |
 | Element Games (UK) | £92.65 | In stock (10+ in stock at check), UK price in GBP (RRP £109.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/season-christmasbargains/warhammer-40k-bf/armageddon-battalion-deathwatch) |
-| Walmart | $150.45 | In stock (Walmart Marketplace Seller): Little Big Wars LLC, Walmart Marketplace listing checked Dec 21, 2026 [Listing](https://www.walmart.com/ip/20164263154) |
+| Walmart | $150.45 | In stock (Walmart Marketplace Seller): Little Big Wars LLC, Walmart Marketplace listing checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/20164263154) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GXX3NQ1V?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

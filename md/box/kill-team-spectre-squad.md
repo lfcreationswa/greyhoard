@@ -2,7 +2,7 @@
 
 Astra Militarum · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-spectre-squad
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-spectre-squad
 
 ## Verdict: GOOD VALUE
 
@@ -42,7 +42,7 @@ GOOD VALUE: $61.20 is 15% under MSRP ($72.00). Solid math without needing every 
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $62.95 | Exact product page opened Dec 20, 2026 (GAW102-12), in stock $62.95; condition not stated in extracted page text (page titled New & Used), verify new condition at ingest; not best [Listing](https://www.nobleknight.com/P/2148503839/Spectre-Squad) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Walmart | $61.20 | Seller Avidity International LLC (Walmart Marketplace Seller), checked Dec 21, 2026, genuine exact listing, in stock at ZIP 98446 Dec 21, 2026 (connector search + get_product_details; search card named a different seller, details page seller used) [Listing](https://www.walmart.com/ip/20776474750) |
+| Walmart | $61.20 | Seller Avidity International LLC (Walmart Marketplace Seller), checked Dec 24, 2026, genuine exact listing, in stock at ZIP 98446 Dec 24, 2026 (connector search + get_product_details; search card named a different seller, details page seller used) [Listing](https://www.walmart.com/ip/20776474750) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H9MDRRTX?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

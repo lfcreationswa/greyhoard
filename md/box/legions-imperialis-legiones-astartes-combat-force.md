@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Combat Force · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-combat-force
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-combat-force
 
 ## Verdict: GREAT VALUE
 

@@ -2,7 +2,7 @@
 
 The Pyregheists, Nighthaunt flame-wraiths who burn the living, a Warcry warband that doubles as a Nighthaunt unit in Age of Sigmar. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/pyregheists
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/pyregheists
 
 2 decoded boxes across Warcry. 1 with a tracked best price.
 

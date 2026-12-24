@@ -2,11 +2,11 @@
 
 The Space Marine Legions of the Horus Heresy, at 28mm and at epic Legions Imperialis scale. Saturnine, the Battle Groups and the epic Combat Forces live here, Heresy and Legions Imperialis points are their own systems and are never mixed into 40K rankings.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/legiones-astartes
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/legiones-astartes
 
 ## What is the best Legiones Astartes box to start with?
 
-The best-value Legiones Astartes box GreyHoard tracks right now is Legiones Astartes Combined Arms Battle Group, rated GREAT VALUE at $182.75, checked Dec 21, 2026. It contains 58 models and 1,743 points. The cheapest current Legiones Astartes box is Legiones Astartes Support at $35.00, checked Dec 21, 2026. After that first box, the next best-value Legiones Astartes box is Warhammer: The Horus Heresy – Legions Imperialis, rated GREAT VALUE at $187.00, checked Dec 21, 2026.
+The best-value Legiones Astartes box GreyHoard tracks right now is Legiones Astartes Combined Arms Battle Group, rated GREAT VALUE at $182.75, checked Dec 24, 2026. It contains 58 models and 1,743 points. The cheapest current Legiones Astartes box is Legiones Astartes Support at $35.00, checked Dec 24, 2026. After that first box, the next best-value Legiones Astartes box is Warhammer: The Horus Heresy – Legions Imperialis, rated GREAT VALUE at $187.00, checked Dec 24, 2026.
 
 19 decoded boxes across Legions Imperialis, Warhammer: The Horus Heresy. 13 with a tracked best price.
 
@@ -31,7 +31,7 @@ The best-value Legiones Astartes box GreyHoard tracks right now is Legiones Asta
 | [Legiones Astartes: Vanguard Assault Battle Group](https://greyhoard.com/box/hh-vanguard-assault.md) | Battle Group | Current | 34 | n/a | $255.00 | $229.95 | GOOD VALUE |
 | [Warhammer: The Horus Heresy - Age of Darkness](https://greyhoard.com/box/horus-heresy-age-of-darkness) | Launch Box | Discontinued | 54 | n/a | $299.00 | not tracked | NOT SCORED |
 | [Legiones Astartes Battle Group](https://greyhoard.com/box/legiones-astartes-battle-group) | Battle Group | Discontinued | 32 | n/a | $210.00 | not tracked | NOT SCORED |
-| [Legiones Astartes: Maximus Battle Group](https://greyhoard.com/box/legiones-astartes-maximus-battle-group.md) | Battle Group | Current | 32 | n/a | $230.00 | $189.00 | GOOD VALUE |
+| [Legiones Astartes: Maximus Battle Group](https://greyhoard.com/box/legiones-astartes-maximus-battle-group.md) | Battle Group | Current | 32 | n/a | $230.00 | $195.50 | GOOD VALUE |
 | [Legiones Astartes Battle Group](https://greyhoard.com/box/legions-imperialis-legiones-astartes-battle-group) | Battle Group | Discontinued | 70 | 1143 | $178.50 | not tracked | NOT SCORED |
 
 Verdicts weigh points per dollar where applicable, cost per model, discount versus MSRP, separate-kit savings, and force cohesion. Method: https://greyhoard.com/methodology

@@ -2,7 +2,7 @@
 
 Grand Cathay · Warhammer: The Old World · Battle March Army · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armies-of-grand-cathay-battle-march-army
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armies-of-grand-cathay-battle-march-army
 
 ## Verdict: GREAT VALUE
 
@@ -49,7 +49,7 @@ GREAT VALUE: 3.69 points per dollar at $161.99, 14.7% under MSRP, and 36.6% unde
 | Miniature Market | $161.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Warhammer-The-Old-World-Grand-Cathay-Battle-March-Army/GW-06-217-2026) |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
-| Walmart | $190.00 | Out of stock, Zentra, LLC (Walmart Marketplace Seller), checked Dec 21, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/20906907929) |
+| Walmart | $190.00 | Out of stock, Discount Games Inc (Walmart Marketplace Seller), checked Dec 24, 2026, ZIP 98446. Out of stock at check; last in-stock price shown. [Listing](https://www.walmart.com/ip/20906907929) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HCQN97W3?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

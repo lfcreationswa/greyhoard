@@ -2,7 +2,7 @@
 
 Elite, low model counts and high points per model define the Death Guard: plague infantry and daemon engines that advance and refuse to move. Twelve boxes are catalogued across Warhammer 40,000 and Kill Team, including five Battleforces and two Combat Patrols. Points per dollar can look great while cost per model looks rough, so read both. Slow armies need their transports, and boxes without them ask hard questions.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/death-guard
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/death-guard
 
 ## What is the best Death Guard box to start with?
 

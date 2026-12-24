@@ -2,7 +2,7 @@
 
 T'au Empire · Kill Team · Kill Team · 2023 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-farstalker-kinband
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-farstalker-kinband
 
 ## Verdict: GOOD VALUE
 

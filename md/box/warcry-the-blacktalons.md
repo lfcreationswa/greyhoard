@@ -2,21 +2,21 @@
 
 The Blacktalons · Warcry · Warband Box · 2023 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-the-blacktalons
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-the-blacktalons
 
 ## Verdict: GREAT VALUE
 
-GREAT VALUE: 14.06 points per dollar at $69.70, 15% under MSRP. Numbers this strong are rare; buy it before the price moves.
+GREAT VALUE: 13.73 points per dollar at $71.40, 12.9% under MSRP. Numbers this strong are rare; buy it before the price moves.
 
 | Measure | Value |
 |---|---|
 | Models | 5 |
 | Points | 980 |
 | Games Workshop MSRP | $82.00 |
-| Best tracked price | $69.70 |
-| Discount vs MSRP | 15.0% |
-| Points per dollar | 14.06 |
-| Cost per model | $13.94 |
+| Best tracked price | $71.40 |
+| Discount vs MSRP | 12.9% |
+| Points per dollar | 13.73 |
+| Cost per model | $14.28 |
 | Faction | [The Blacktalons](https://greyhoard.com/faction/the-blacktalons.md) |
 
 ## Contents
@@ -33,7 +33,7 @@ GREAT VALUE: 14.06 points per dollar at $69.70, 15% under MSRP. Numbers this str
 
 - Five named heroes totalling 980 Warcry points, a full warband with no filler
 - Also an AoS Regiment of Renown for Order armies (Dawnbringers: Book III)
-- Best verified $69.70 sits under the $82 last-verified MSRP
+- Best verified $71.40 sits under the $82 last-verified MSRP
 
 ## Watch out
 
@@ -49,6 +49,6 @@ GREAT VALUE: 14.06 points per dollar at $69.70, 15% under MSRP. Numbers this str
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $69.70 | In stock, Steelspire Trading (Walmart Marketplace Seller), ZIP 98446, checked Dec 21, 2026; exact listing, details-verified (contents list names all five models) [Listing](https://www.walmart.com/ip/5134139781) |
+| Walmart | $71.40 | In stock, War Battle Games (Walmart Marketplace Seller), ZIP 98446, checked Dec 24, 2026; exact listing, details-verified (contents list names all five models) [Listing](https://www.walmart.com/ip/5134139781) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

@@ -2,11 +2,11 @@
 
 Khorne in the Mortal Realms mixes mortal Bloodbound infantry with daemonic hounds and Bloodthirsters. Ten boxes are catalogued across Age of Sigmar and Warhammer Underworlds, including two Spearheads, an Army Box and four warbands. Melee delivery decides games, so boxes that add speed or summoning support outvalue raw model count. Warband boxes are the budget entry, judged on their own format's terms.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blades-of-khorne
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/blades-of-khorne
 
 ## What is the best Blades of Khorne box to start with?
 
-The best-value Blades of Khorne box GreyHoard tracks right now is Warhammer Underworlds: Kamandora's Blades, rated GOOD VALUE at $39.95, checked Dec 23, 2026. It contains 5 models. After that first box, the next best-value Blades of Khorne box is Spearhead: Blades of Khorne — Fangs of the Blood God, rated GOOD VALUE at $127.51, checked Dec 21, 2026.
+The best-value Blades of Khorne box GreyHoard tracks right now is Warhammer Underworlds: Kamandora's Blades, rated GOOD VALUE at $39.95, checked Dec 24, 2026. It contains 5 models. After that first box, the next best-value Blades of Khorne box is Spearhead: Blades of Khorne — Fangs of the Blood God, rated GOOD VALUE at $128.95, checked Dec 22, 2026.
 
 10 decoded boxes across Warhammer Age of Sigmar, Warhammer Underworlds. 4 with a tracked best price.
 
@@ -18,7 +18,7 @@ The best-value Blades of Khorne box GreyHoard tracks right now is Warhammer Unde
 | [Spearhead: Blades of Khorne - Bloodbound Gore Pilgrims](https://greyhoard.com/box/bloodbound-gore-pilgrims) | Spearhead | Discontinued | 24 | n/a | $145.00 | not tracked | NOT SCORED |
 | [Goreblade Warband](https://greyhoard.com/box/goreblade-warband-2025.md) | Army Box | Current | 19 | n/a | $105.00 | $105.00 | FAIR VALUE |
 | [Realm of Chaos: Wrath and Rapture](https://greyhoard.com/box/realm-of-chaos-wrath-and-rapture) | Battlebox | Discontinued | 38 | 970 | $160.00 | not tracked | NOT SCORED |
-| [Spearhead: Blades of Khorne - Fangs of the Blood God](https://greyhoard.com/box/sp-khorne-fangs.md) | Spearhead | Current | 19 | n/a | $156.00 | $127.51 | GOOD VALUE |
+| [Spearhead: Blades of Khorne - Fangs of the Blood God](https://greyhoard.com/box/sp-khorne-fangs.md) | Spearhead | Current | 19 | n/a | $156.00 | $128.95 | GOOD VALUE |
 | [Start Collecting! Goreblade Warband](https://greyhoard.com/box/start-collecting-goreblade-warband) | Start Collecting! | Discontinued | 19 | n/a | $95.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Garrek's Reavers](https://greyhoard.com/box/warhammer-underworlds-garreks-reavers) | Warband Box | Discontinued | 5 | n/a | $30.00 | not tracked | NOT SCORED |
 | [Warhammer Underworlds: Gorechosen of Dromm](https://greyhoard.com/box/warhammer-underworlds-gorechosen-of-dromm) | Warband Box | Discontinued | 3 | n/a | $42.00 | not tracked | NOT SCORED |

@@ -2,11 +2,11 @@
 
 The Elfheim Eagles Elven Union team, Linemen, Throwers, Catchers and Blitzers on the box's own 2016-edition hiring fees. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/elfheim-eagles
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/elfheim-eagles
 
 ## What is the best Elfheim Eagles (Elven Union) box to start with?
 
-The best-value Elfheim Eagles (Elven Union) box GreyHoard tracks right now is Elven Union Team — Elfheim Eagles, rated FAIR VALUE at $49.95, checked Dec 20, 2026. It contains 12 models and 920,000 points.
+The best-value Elfheim Eagles (Elven Union) box GreyHoard tracks right now is Elven Union Team — Elfheim Eagles, rated FAIR VALUE at $49.95, checked Dec 24, 2026. It contains 12 models and 920,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

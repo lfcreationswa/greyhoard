@@ -2,7 +2,7 @@
 
 Brionne Barons (Bretonnian) · Blood Bowl · Team Box · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-bretonnian-team-brionne-barons
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-bretonnian-team-brionne-barons
 
 ## Verdict: GOOD VALUE
 
@@ -47,7 +47,7 @@ GOOD VALUE: $49.29 is 15% under MSRP ($58.00). Solid math without needing every 
 | Miniature Market | $49.99 | In stock, product page checked Dec 22, 2026 [Listing](https://www.miniaturemarket.com/Blood-Bowl-Bretonnian-Team-The-Brionne-Barons/GW-202-51) |
 | Noble Knight Games | - | Exact product page surfaced Dec 10, 2026, but it is titled New & Used and the new-copy price could not be verified, no price published or used in best [Listing](https://uk.nobleknight.com/P/2148370522/Bretonnian-Team---The-Brionne-Barons?SS=GBP) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category evidence not published) |
-| Walmart | $49.29 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Izzi's Gym, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/18593062860) |
+| Walmart | $49.29 | In stock Dec 24, 2026 (Walmart Marketplace Seller) Izzi's Gym, checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/18593062860) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FXY83KK5?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

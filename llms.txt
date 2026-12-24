@@ -10,7 +10,7 @@
 - Retailer comparisons use tracked listings from independent hobby retailers and marketplaces. Marketplace sellers are labelled as such, non-USD prices are not folded into USD value math, and Games Workshop is shown only as the MSRP baseline.
 - Prices and stock are snapshots, not offers to sell, and both change. Check the live GreyHoard page and the retailer before relying on a price or buying a box.
 - The method is published at [How We Calculate Value](https://greyhoard.com/methodology), and data mistakes are corrected in a public [Corrections Log](https://greyhoard.com/corrections).
-- GreyHoard uses clean paths. Individual box pages live at `https://greyhoard.com/box/<box-id>`, faction pages at `https://greyhoard.com/faction/<faction-id>`, and game pages at `https://greyhoard.com/game/<game-id>`. The full catalog is 816 boxes across 171 factions, plus 879 books and guides. Current verdict spread: 80 GREAT VALUE, 145 GOOD VALUE, 58 FAIR VALUE, 23 POOR VALUE, and 510 NOT SCORED. The sitemap at https://greyhoard.com/sitemap.xml lists 1,028 URLs.
+- GreyHoard uses clean paths. Individual box pages live at `https://greyhoard.com/box/<box-id>`, faction pages at `https://greyhoard.com/faction/<faction-id>`, and game pages at `https://greyhoard.com/game/<game-id>`. The full catalog is 816 boxes across 171 factions, plus 879 books and guides. Current verdict spread: 78 GREAT VALUE, 143 GOOD VALUE, 63 FAIR VALUE, 22 POOR VALUE, and 510 NOT SCORED. The sitemap at https://greyhoard.com/sitemap.xml lists 1,028 URLs.
 
 ## Main sections
 
@@ -44,5 +44,5 @@ Head pages are also published as plain markdown, regenerated with every data upd
 
 - [Homepage markdown](https://greyhoard.com/index.md): catalog summary, verdict spread, best value boxes, and every faction.
 - Faction markdown at `https://greyhoard.com/faction/<faction-id>.md` for all 171 factions, for example [Space Marines](https://greyhoard.com/faction/space-marines.md).
-- Box markdown at `https://greyhoard.com/box/<box-id>.md` for all 306 boxes with a tracked price, for example [Battleforce: Cult of Destruction](https://greyhoard.com/box/bf-cult-of-destruction.md).
+- Box markdown at `https://greyhoard.com/box/<box-id>.md` for all 306 boxes with a tracked price, for example [Warcry: Rotmire Creed](https://greyhoard.com/box/warcry-rotmire-creed.md).
 - Prices in markdown are the same tracked snapshots as the HTML pages. Amazon appears only as a check-price link, never with a price.

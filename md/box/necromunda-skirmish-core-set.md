@@ -2,20 +2,20 @@
 
 House Escher · Necromunda · Boxed Game · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-skirmish-core-set
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-skirmish-core-set
 
 ## Verdict: FAIR VALUE
 
-FAIR VALUE: $144.50 is 12.4% under MSRP ($165.00), priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
+FAIR VALUE: $152.83 is 7.4% under MSRP ($165.00), priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
 | Measure | Value |
 |---|---|
 | Models | 16 |
 | Points | n/a for this game or mode |
 | Games Workshop MSRP | $165.00 |
-| Best tracked price | $144.50 |
-| Discount vs MSRP | 12.4% |
-| Cost per model | $9.03 |
+| Best tracked price | $152.83 |
+| Discount vs MSRP | 7.4% |
+| Cost per model | $9.55 |
 | Buying contents separately | $110.00 |
 | Faction | [House Escher](https://greyhoard.com/faction/house-escher.md) |
 
@@ -46,7 +46,7 @@ FAIR VALUE: $144.50 is 12.4% under MSRP ($165.00), priced about where its conten
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $153.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148506125/Necromunda-Skirmish---Core-Set) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $144.50 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Little Big Wars LLC, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20822953525) |
+| Walmart | $152.83 | In stock Dec 24, 2026 (Walmart Marketplace Seller) Collectors Expedition, checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20822953525) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HBRQW31S?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

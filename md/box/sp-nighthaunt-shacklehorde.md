@@ -2,7 +2,7 @@
 
 Nighthaunt · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-nighthaunt-shacklehorde
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-nighthaunt-shacklehorde
 
 ## Verdict: GOOD VALUE
 

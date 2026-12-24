@@ -2,11 +2,11 @@
 
 House Orlock of Necromunda, road-gang miners and Outrider Quad crews. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-orlock
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-orlock
 
 ## What is the best House Orlock box to start with?
 
-The best-value House Orlock box GreyHoard tracks right now is Necromunda: Orlock Arms Masters & Wreckers, rated GOOD VALUE at $45.05, checked Dec 20, 2026. It contains 8 models. The cheapest current House Orlock box is Necromunda: Orlock Ogryn Minders at $40.46, checked Dec 20, 2026. After that first box, the next best-value House Orlock box is Necromunda: Orlock Outrider Quads, rated GOOD VALUE at $45.05, checked Dec 21, 2026.
+The best-value House Orlock box GreyHoard tracks right now is Necromunda: Orlock Arms Masters & Wreckers, rated GOOD VALUE at $45.05, checked Dec 20, 2026. It contains 8 models. The cheapest current House Orlock box is Necromunda: Orlock Ogryn Minders at $40.46, checked Dec 20, 2026. After that first box, the next best-value House Orlock box is Necromunda: Orlock Outrider Quads, rated GOOD VALUE at $45.05, checked Dec 24, 2026.
 
 7 decoded boxes across Necromunda. 7 with a tracked best price.
 

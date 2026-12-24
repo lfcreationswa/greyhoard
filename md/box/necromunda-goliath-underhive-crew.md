@@ -2,20 +2,20 @@
 
 House Goliath · Necromunda · Gang Box · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-underhive-crew
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-goliath-underhive-crew
 
 ## Verdict: FAIR VALUE
 
-FAIR VALUE: 27.4% under buying the contents separately ($79.90 against $110.00 in separate kits), 18.1% under MSRP, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
+FAIR VALUE: 24.7% under buying the contents separately ($82.88 against $110.00 in separate kits), 15% under MSRP, priced about where its contents say it should be. Worth it if you want these units; not a bargain if you don't.
 
 | Measure | Value |
 |---|---|
 | Models | 16 |
 | Points | n/a for this game or mode |
 | Games Workshop MSRP | $97.50 |
-| Best tracked price | $79.90 |
-| Discount vs MSRP | 18.1% |
-| Cost per model | $4.99 |
+| Best tracked price | $82.88 |
+| Discount vs MSRP | 15.0% |
+| Cost per model | $5.18 |
 | Buying contents separately | $110.00 |
 | Faction | [House Goliath](https://greyhoard.com/faction/house-goliath.md) |
 
@@ -31,7 +31,7 @@ FAIR VALUE: 27.4% under buying the contents separately ($79.90 against $110.00 i
 
 - Full gang plus 2 Stimmers and 4 Forge-Born specialists in one box
 - Weapons & Upgrades set included for loadout variety without a separate purchase
-- Best verified price $79.90 sits under both the $94 launch and $97.50 current MSRP
+- Best verified price $82.88 sits under both the $94 launch and $97.50 current MSRP
 
 ## Watch out
 
@@ -47,7 +47,7 @@ FAIR VALUE: 27.4% under buying the contents separately ($79.90 against $110.00 i
 | Miniature Market | $82.99 | In stock, product page checked Dec 23, 2026 [Listing](https://www.miniaturemarket.com/Necromunda-Goliath-Underhive-Crew/GW-301-72-2026) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $79.90 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 21, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20882260848) |
+| Walmart | $82.88 | In stock Dec 24, 2026 (Walmart Marketplace Seller) Zentra, LLC, checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/20882260848) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HBRF38YH?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

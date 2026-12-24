@@ -2,7 +2,7 @@
 
 Palanite Enforcers · Necromunda · Reinforcement Box · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-palanite-justicars
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-palanite-justicars
 
 ## Verdict: GOOD VALUE
 
@@ -46,7 +46,7 @@ GOOD VALUE: $37.95 is 15.7% under MSRP ($45.00). Solid math without needing ever
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | $37.95 | In stock, product page checked Dec 20, 2026 [Listing](https://au.nobleknight.com/P/2148383648/Palanite-Justicars) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $38.25 | In stock Dec 21, 2026 (Walmart Marketplace Seller) Champion Card Collector, checked Dec 21, 2026, ZIP 98446; crossed-out $45.00 corroborates last-verified MSRP [Listing](https://www.walmart.com/ip/19185166150) |
+| Walmart | $38.25 | In stock Dec 24, 2026 (Walmart Marketplace Seller) Flipside Gaming, checked Dec 24, 2026, ZIP 98446; crossed-out $45.00 corroborates last-verified MSRP [Listing](https://www.walmart.com/ip/19185166150) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0G4XJSM4Q?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

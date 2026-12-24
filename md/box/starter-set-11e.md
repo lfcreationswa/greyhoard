@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Starter Set · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/starter-set-11e
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/starter-set-11e
 
 ## Verdict: GREAT VALUE
 
@@ -50,9 +50,9 @@ GREAT VALUE: 4.17 points per dollar at $216.99, 14.9% under MSRP, and 61.6% unde
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $255.00 | US MSRP baseline, no affiliate program (MSRP via Miniature Market retail line) [Listing](https://www.warhammer.com/en-US/shop/40k-starter-set-2026-eng) |
-| Miniature Market | $216.99 | Appears in stock right now (listed on MM's in-stock-filtered page), price used for the value math. Checked Dec 20, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Starter-Set-2026/GW-40-05-2026) |
-| Noble Knight Games | $229.95 | In stock, product page checked Dec 19, 2026 [Listing](https://www.nobleknight.com/P/2148496162/Warhammer-40000---Starter-Set) |
-| Element Games (UK) | £128.00 | In stock (10+ In Stock. Dispatch due: Today; 7 more on the way, due 8 Jan at check), UK price in GBP (RRP £160.00), checked Dec 18, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/warhammer-40000-armageddon/warhammer-40000-starter-set-eng-) |
+| Miniature Market | $216.99 | Appears in stock right now (listed on MM's in-stock-filtered page), price used for the value math. Checked Dec 24, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Starter-Set-2026/GW-40-05-2026) |
+| Noble Knight Games | $229.95 | In stock, product page checked Dec 24, 2026 [Listing](https://www.nobleknight.com/P/2148496162/Warhammer-40000---Starter-Set) |
+| Element Games (UK) | £128.00 | In stock (10+ in stock at check), UK price in GBP (RRP £160.00), checked Dec 24, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/warhammer-40000-armageddon/warhammer-40000-starter-set-eng-) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H7S4ZXZ8?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

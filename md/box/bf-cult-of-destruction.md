@@ -2,7 +2,7 @@
 
 Chaos Space Marines · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-cult-of-destruction
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-cult-of-destruction
 
 ## Verdict: GREAT VALUE
 

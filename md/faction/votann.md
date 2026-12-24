@@ -2,11 +2,11 @@
 
 The Kin are a compact, durable shooting army built around Hearthkyn infantry, exo-armour elites and sturdy vehicles. Eleven boxes are catalogued across Warhammer 40,000 and Kill Team, including Combat Patrols, Battleforces and a Boarding Patrol. Model counts run lower than most armies, so cost per model can look steep while points per dollar tells a fairer story. Kill Team boxes here double as a cheap way to sample the range.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/votann
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/votann
 
 ## What is the best Leagues of Votann box to start with?
 
-The best-value Leagues of Votann box GreyHoard tracks right now is Kill Team: Hernkyn Yaegirs, rated GOOD VALUE at $59.95, checked Dec 22, 2026. It contains 10 models. After that first box, the next best-value Leagues of Votann box is Combat Patrol: Leagues of Votann, rated POOR VALUE at $144.51, checked Dec 21, 2026.
+The best-value Leagues of Votann box GreyHoard tracks right now is Kill Team: Hernkyn Yaegirs, rated GOOD VALUE at $59.95, checked Dec 22, 2026. It contains 10 models. After that first box, the next best-value Leagues of Votann box is Combat Patrol: Leagues of Votann, rated FAIR VALUE at $130.00, checked Dec 24, 2026.
 
 11 decoded boxes across Warhammer 40,000, Kill Team. 3 with a tracked best price.
 
@@ -14,7 +14,7 @@ The best-value Leagues of Votann box GreyHoard tracks right now is Kill Team: He
 
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
-| [Combat Patrol: Leagues of Votann](https://greyhoard.com/box/cp-votann.md) | Combat Patrol | Current | 19 | 365 | $177.00 | $144.51 | POOR VALUE |
+| [Combat Patrol: Leagues of Votann](https://greyhoard.com/box/cp-votann.md) | Combat Patrol | Current | 19 | 365 | $177.00 | $130.00 | FAIR VALUE |
 | [Battleforce: Cthonian Prospect](https://greyhoard.com/box/cthonian-prospect.md) | Battleforce | Discontinued | 21 | 505 | $250.00 | $209.99 | POOR VALUE |
 | [Battleforce: Defenders of the Ancestors](https://greyhoard.com/box/battleforce-defenders-of-the-ancestors) | Battleforce | Discontinued | 16 | 735 | $230.00 | not tracked | NOT SCORED |
 | [Boarding Patrol: Leagues of Votann](https://greyhoard.com/box/boarding-patrol-leagues-of-votann) | Boarding Patrol | Discontinued | 21 | 375 | $140.00 | not tracked | NOT SCORED |

@@ -2,11 +2,11 @@
 
 The eternal crusade fields close-combat Marines in tabards: Sword Brethren, Crusader Squads and character-led charges rather than gunlines. Only three boxes are catalogued, two Combat Patrols and an Army Box, so choice is narrow and each verdict carries weight. Melee armies live or die on delivery, so check what transport or deep-strike support a box includes. A cheap box of footslogging crusaders can be poor value in practice.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/black-templars
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/black-templars
 
 ## What is the best Black Templars box to start with?
 
-The best-value Black Templars box GreyHoard tracks right now is Combat Patrol: Black Templars, rated GREAT VALUE at $139.95, checked Dec 21, 2026. It contains 19 models and 485 points.
+The best-value Black Templars box GreyHoard tracks right now is Combat Patrol: Black Templars, rated GREAT VALUE at $139.95, checked Dec 24, 2026. It contains 19 models and 485 points.
 
 3 decoded boxes across Warhammer 40,000. 1 with a tracked best price.
 

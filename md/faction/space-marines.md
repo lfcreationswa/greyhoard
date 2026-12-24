@@ -2,11 +2,11 @@
 
 The Imperium's poster army has the deepest catalogue here: forty boxes across Warhammer 40,000, Kill Team and Aeronautica Imperialis, including twelve starter sets and seven Battleforces. It is the easiest faction to start and the easiest to overbuy, because every edition launches with new bundles. Launch boxes are usually strong, older Combat Patrols less so. Compare across eras before assuming the newest box is the best value.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-marines
 
 ## What is the best Space Marines box to start with?
 
-The best-value Space Marines box GreyHoard tracks right now is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 21, 2026. It contains 61 models and 1,475 points. The cheapest current Space Marines box is Warhammer 40,000: Introductory Set (11th Edition) at $68.99, checked Dec 22, 2026. After that first box, the next best-value Space Marines box is Warhammer 40,000: Starter Set (11th Edition), rated GREAT VALUE at $216.99, checked Dec 20, 2026.
+The best-value Space Marines box GreyHoard tracks right now is Warhammer 40,000: Armageddon (11th Edition Launch Box), rated GREAT VALUE at $250.75, checked Dec 24, 2026. It contains 61 models and 1,475 points. The cheapest current Space Marines box is Warhammer 40,000: Introductory Set (11th Edition) at $68.99, checked Dec 22, 2026. After that first box, the next best-value Space Marines box is Warhammer 40,000: Starter Set (11th Edition), rated GREAT VALUE at $216.99, checked Dec 24, 2026.
 
 40 decoded boxes across Warhammer 40,000, Aeronautica Imperialis, Kill Team. 10 with a tracked best price.
 
@@ -39,7 +39,7 @@ The best-value Space Marines box GreyHoard tracks right now is Warhammer 40,000:
 | [Kill Team: Salvation](https://greyhoard.com/box/kill-team-salvation) | Kill Team | Discontinued | 20 | n/a | $130.00 | not tracked | NOT SCORED |
 | [Kill Team: Scout Squad](https://greyhoard.com/box/kill-team-scout-squad.md) | Kill Team | Current | 10 | n/a | $84.00 | $71.40 | GOOD VALUE |
 | [Know No Fear](https://greyhoard.com/box/know-no-fear) | Starter Set | Discontinued | 31 | 790 | $80.00 | not tracked | NOT SCORED |
-| [Kill Team: Starter Set (2024)](https://greyhoard.com/box/kt-starter-set.md) | Kill Team | Current | 14 | n/a | $118.00 | $97.87 | GOOD VALUE |
+| [Kill Team: Starter Set (2024)](https://greyhoard.com/box/kt-starter-set.md) | Kill Team | Current | 14 | n/a | $118.00 | $97.95 | GOOD VALUE |
 | [Leviathan - Space Marine Half (split)](https://greyhoard.com/box/leviathan-space-marines) | Launch Box | Discontinued | 25 | 950 | $125.00 | not tracked | NOT SCORED |
 | [Warhammer 40,000 Recruit Edition](https://greyhoard.com/box/recruit-edition) | Starter Set | Discontinued | 20 | 300 | $50.00 | not tracked | NOT SCORED |
 | [Warhammer 40,000: Shadowspear](https://greyhoard.com/box/shadowspear) | Battlebox | Discontinued | 35 | 935 | $175.00 | not tracked | NOT SCORED |

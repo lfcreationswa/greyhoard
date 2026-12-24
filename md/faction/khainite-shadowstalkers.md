@@ -2,7 +2,7 @@
 
 The Khainite Shadowstalkers, Daughters of Khaine assassins in the catacombs, a Warcry warband first released in Catacombs. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/khainite-shadowstalkers
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/khainite-shadowstalkers
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

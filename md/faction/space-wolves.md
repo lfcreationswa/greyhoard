@@ -2,11 +2,11 @@
 
 The Rout is a saga-flavoured Marine Chapter that mixes conventional Space Marine units with Wulfen, Wolf Guard Terminators and cavalry. Twelve boxes are catalogued across Warhammer 40,000 and Kill Team, from Start Collecting sets to recent Battleforces. That spread means value varies wildly by era and box type. Chapter-specific units drive the savings, so a box full of generic Marines deserves extra scrutiny.
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-wolves
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/space-wolves
 
 ## What is the best Space Wolves box to start with?
 
-The best-value Space Wolves box GreyHoard tracks right now is Battleforce: Champions of Fenris, rated GREAT VALUE at $216.75, checked Dec 21, 2026. It contains 17 models and 840 points. The cheapest current Space Wolves box is Kill Team: Wolf Scouts at $61.20, checked Dec 21, 2026. After that first box, the next best-value Space Wolves box is Combat Patrol: Space Wolves, rated GOOD VALUE at $147.51, checked Dec 21, 2026.
+The best-value Space Wolves box GreyHoard tracks right now is Battleforce: Champions of Fenris, rated GREAT VALUE at $216.75, checked Dec 24, 2026. It contains 17 models and 840 points. The cheapest current Space Wolves box is Kill Team: Wolf Scouts at $61.20, checked Dec 24, 2026. After that first box, the next best-value Space Wolves box is Combat Patrol: Space Wolves, rated GOOD VALUE at $150.45, checked Dec 24, 2026.
 
 12 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 
@@ -15,7 +15,7 @@ The best-value Space Wolves box GreyHoard tracks right now is Battleforce: Champ
 | Box | Type | Status | Models | Points | MSRP | Best tracked | Verdict |
 |---|---|---|---|---|---|---|---|
 | [Battleforce: Champions of Fenris](https://greyhoard.com/box/bf-champions-of-fenris.md) | Battleforce | Current | 17 | 840 | $255.00 | $216.75 | GREAT VALUE |
-| [Combat Patrol: Space Wolves](https://greyhoard.com/box/cp-space-wolves.md) | Combat Patrol | Current | 21 | 500 | $177.00 | $147.51 | GOOD VALUE |
+| [Combat Patrol: Space Wolves](https://greyhoard.com/box/cp-space-wolves.md) | Combat Patrol | Current | 21 | 500 | $177.00 | $150.45 | GOOD VALUE |
 | [Space Wolves Army Set](https://greyhoard.com/box/sw-army-set.md) | Army Box | Discontinued | 28 | 600 | $230.00 | $325.00 | POOR VALUE |
 | [Battleforce: Talons of Morkai](https://greyhoard.com/box/battleforce-talons-of-morkai) | Battleforce | Discontinued | 17 | 550 | $170.00 | not tracked | NOT SCORED |
 | [Combat Patrol: Space Wolves (2020)](https://greyhoard.com/box/combat-patrol-space-wolves-2020) | Combat Patrol | Discontinued | 17 | 430 | $140.00 | not tracked | NOT SCORED |

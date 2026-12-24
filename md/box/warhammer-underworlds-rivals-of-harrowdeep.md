@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Underworlds · Warband Bundle · 2022 · Discontinued
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-rivals-of-harrowdeep
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-rivals-of-harrowdeep
 
 ## Verdict: GOOD VALUE
 
@@ -52,7 +52,7 @@ GOOD VALUE: $68.00 is 15% under MSRP ($80.00). Solid math without needing every 
 | Miniature Market | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
-| Walmart | $68.00 | In stock, Sportsamerica Sports Cards (Walmart Marketplace Seller), ZIP 98446, checked Dec 21, 2026; exact listing [Listing](https://www.walmart.com/ip/326768201) |
+| Walmart | $68.00 | In stock, Sportsamerica Sports Cards (Walmart Marketplace Seller), ZIP 98446, checked Dec 24, 2026; exact listing [Listing](https://www.walmart.com/ip/326768201) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B09Y92MB1S?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

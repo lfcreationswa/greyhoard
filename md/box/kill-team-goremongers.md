@@ -2,7 +2,7 @@
 
 World Eaters · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 23, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-goremongers
+Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-goremongers
 
 ## Verdict: FAIR VALUE
 
