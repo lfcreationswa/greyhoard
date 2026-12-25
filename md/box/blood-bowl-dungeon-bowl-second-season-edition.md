@@ -2,7 +2,7 @@
 
 College of Fire (Dungeon Bowl) · Blood Bowl · Boxed Game · 2021 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-dungeon-bowl-second-season-edition
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-dungeon-bowl-second-season-edition
 
 ## Verdict: FAIR VALUE
 

@@ -2,7 +2,7 @@
 
 Nighthaunt · Warhammer Underworlds · Warband Bundle · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-revenants-of-the-realms
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-revenants-of-the-realms
 
 ## Verdict: GOOD VALUE
 

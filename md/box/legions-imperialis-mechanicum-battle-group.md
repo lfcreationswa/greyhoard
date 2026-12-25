@@ -2,7 +2,7 @@
 
 Mechanicum · Legions Imperialis · Battle Group · 2024 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-battle-group
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-mechanicum-battle-group
 
 ## Verdict: GOOD VALUE
 

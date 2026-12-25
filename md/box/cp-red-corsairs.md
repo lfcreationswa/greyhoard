@@ -2,7 +2,7 @@
 
 Red Corsairs · Warhammer 40,000 · Combat Patrol · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-red-corsairs
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-red-corsairs
 
 ## Verdict: POOR VALUE
 

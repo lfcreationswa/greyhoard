@@ -2,11 +2,11 @@
 
 The Doom Lords Chaos Chosen team, four Chaos Blockers screened by eight Beastmen, a bash-first roster with no dedicated ball-handler. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/doom-lords
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/doom-lords
 
 ## What is the best Doom Lords (Chaos Chosen) box to start with?
 
-The best-value Doom Lords (Chaos Chosen) box GreyHoard tracks right now is Chaos Chosen Team — Doom Lords, rated GOOD VALUE at $44.95, checked Dec 20, 2026. It contains 12 models and 880,000 points.
+The best-value Doom Lords (Chaos Chosen) box GreyHoard tracks right now is Chaos Chosen Team — Doom Lords, rated GOOD VALUE at $44.95, checked Dec 25, 2026. It contains 12 models and 880,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

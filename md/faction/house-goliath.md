@@ -2,7 +2,7 @@
 
 House Goliath of Necromunda, vat-grown furnace gangs built for brute force. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-goliath
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/house-goliath
 
 ## What is the best House Goliath box to start with?
 

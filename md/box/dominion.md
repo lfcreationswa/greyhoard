@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Age of Sigmar · Launch Box · 2021 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/dominion
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/dominion
 
 ## Verdict: GOOD VALUE
 

@@ -2,7 +2,7 @@
 
 Legiones Astartes · Legions Imperialis · Formation · 2023 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-infantry
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-legiones-astartes-infantry
 
 ## Verdict: GREAT VALUE
 

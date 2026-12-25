@@ -2,7 +2,7 @@
 
 The Twistweald · Warcry · Warband Box · 2024 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-twistweald
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-twistweald
 
 ## Verdict: POOR VALUE
 

@@ -2,7 +2,7 @@
 
 Slaves to Darkness · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-slaves-darkoath
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/sp-slaves-darkoath
 
 ## Verdict: GREAT VALUE
 

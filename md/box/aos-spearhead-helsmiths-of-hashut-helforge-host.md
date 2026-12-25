@@ -2,7 +2,7 @@
 
 Helsmiths of Hashut · Warhammer Age of Sigmar · Spearhead · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-helsmiths-of-hashut-helforge-host
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-helsmiths-of-hashut-helforge-host
 
 ## Verdict: GREAT VALUE
 
@@ -43,7 +43,7 @@ GREAT VALUE: 46.0% under buying the contents separately ($128.95 against $239.00
 |---|---|---|
 | Games Workshop | $156.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-GB/shop/spearhead-hellsmiths-of-hashut-helforge-host-2026) |
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026, not counted as a price |
-| Noble Knight Games | $128.95 | In stock, product page checked Dec 20, 2026 [Listing](https://jp.nobleknight.com/P/2148395196/Spearhead---Helforge-Host) |
+| Noble Knight Games | $128.95 | In stock, product page checked Dec 25, 2026 [Listing](https://jp.nobleknight.com/P/2148395196/Spearhead---Helforge-Host) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026, no GBP price published. Not used in USD value math. |
 | Walmart | $132.60 | In stock (Walmart Marketplace Seller): Collectors Expedition, Walmart Marketplace listing checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/19191524063) |
 

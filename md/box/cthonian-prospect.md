@@ -2,7 +2,7 @@
 
 Leagues of Votann · Warhammer 40,000 · Battleforce · 2025 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cthonian-prospect
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cthonian-prospect
 
 ## Verdict: POOR VALUE
 

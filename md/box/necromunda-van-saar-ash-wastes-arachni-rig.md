@@ -2,7 +2,7 @@
 
 House Van Saar · Necromunda · Vehicle Box · 2023 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-ash-wastes-arachni-rig
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-ash-wastes-arachni-rig
 
 ## Verdict: FAIR VALUE
 
@@ -40,8 +40,8 @@ FAIR VALUE: $47.95 is 12.8% under MSRP ($55.00), priced about where its contents
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Vehicle Box. No affiliate program |
-| Miniature Market | $47.99 | In stock, product page checked Dec 24, 2026 [Listing](https://www.miniaturemarket.com/necromunda-van-saar-ash-wastes-arachni-rig-gw-301-22.html) |
-| Noble Knight Games | $47.95 | In stock, product page checked Dec 19, 2026 [Listing](https://www.nobleknight.com/P/2148090329/Van-Saar-Ash-Wastes-Arachni-Rig) |
+| Miniature Market | $47.99 | In stock, product page checked Dec 25, 2026 [Listing](https://www.miniaturemarket.com/necromunda-van-saar-ash-wastes-arachni-rig-gw-301-22.html) |
+| Noble Knight Games | $47.95 | In stock, product page checked Dec 25, 2026 [Listing](https://www.nobleknight.com/P/2148090329/Van-Saar-Ash-Wastes-Arachni-Rig) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | - | No exact Walmart listing surfaced Dec 10, 2026, ZIP 98446 (two searches; only Van Saar Underhive Crew/Gang/Archeoteks/Weapons & Upgrades surfaced, held; not proven unlisted) |
 

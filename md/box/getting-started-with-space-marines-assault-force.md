@@ -2,7 +2,7 @@
 
 Space Marines · Warhammer 40,000 · Starter Set · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/getting-started-with-space-marines-assault-force
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/getting-started-with-space-marines-assault-force
 
 ## Verdict: GOOD VALUE
 

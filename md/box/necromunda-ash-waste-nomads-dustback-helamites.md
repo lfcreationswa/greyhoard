@@ -2,7 +2,7 @@
 
 Ash Waste Nomads · Necromunda · Vehicle Box · 2022 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ash-waste-nomads-dustback-helamites
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-ash-waste-nomads-dustback-helamites
 
 ## Verdict: FAIR VALUE
 

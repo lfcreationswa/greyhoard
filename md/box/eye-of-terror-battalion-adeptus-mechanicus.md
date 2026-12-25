@@ -2,7 +2,7 @@
 
 Adeptus Mechanicus · Warhammer 40,000 · Battalion · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/eye-of-terror-battalion-adeptus-mechanicus
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/eye-of-terror-battalion-adeptus-mechanicus
 
 ## Verdict: FAIR VALUE
 
@@ -47,8 +47,8 @@ FAIR VALUE: 2.87 points per dollar at $144.50, 15% under MSRP, and 38.0% under b
 | Noble Knight Games | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified. Not used in USD value math. |
 | Walmart | - | No exact listing surfaced Dec 10, 2026, ZIP 98446 (15 results inspected; Armageddon launch box, Combat Patrol: Adeptus Mechanicus 2026 and component kits excluded; not proven unlisted) |
-| Loot Card Shop | $144.50 | In stock, product page checked Dec 20, 2026 [Listing](https://lootcardshop.com/products/eye-of-terror-battalion-adeptus-mechanicus) |
-| Gamers N Geeks | $144.50 | In stock, product page checked Dec 20, 2026 [Listing](https://gamersngeeks.com/products/warhammer-40k-eye-of-terror-battalion-adeptus-mechanicus) |
+| Loot Card Shop | $144.50 | In stock, product page checked Dec 25, 2026 [Listing](https://lootcardshop.com/products/eye-of-terror-battalion-adeptus-mechanicus) |
+| Gamers N Geeks | $144.50 | In stock, product page checked Dec 25, 2026 [Listing](https://gamersngeeks.com/products/warhammer-40k-eye-of-terror-battalion-adeptus-mechanicus) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GVGL9KQZ?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

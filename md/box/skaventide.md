@@ -2,7 +2,7 @@
 
 Stormcast Eternals · Warhammer Age of Sigmar · Launch Box · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/skaventide
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/skaventide
 
 ## Verdict: GOOD VALUE
 

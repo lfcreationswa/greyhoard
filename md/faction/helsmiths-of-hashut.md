@@ -2,11 +2,11 @@
 
 The Zharrdron, Chaos duardin of the ziggurats, who bind daemons into engines of war for Hashut, Father of Darkness, Infernal Cohort infantry backed by Dominator Engines and daemonfire artillery. A new faction, launched in autumn 2025; Spearhead has no points, so its boxes are judged on cost per model.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/helsmiths-of-hashut
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/helsmiths-of-hashut
 
 ## What is the best Helsmiths of Hashut box to start with?
 
-The best-value Helsmiths of Hashut box GreyHoard tracks right now is Spearhead: Helsmiths of Hashut — Helforge Host, rated GREAT VALUE at $128.95, checked Dec 20, 2026. It contains 14 models.
+The best-value Helsmiths of Hashut box GreyHoard tracks right now is Spearhead: Helsmiths of Hashut — Helforge Host, rated GREAT VALUE at $128.95, checked Dec 25, 2026. It contains 14 models.
 
 2 decoded boxes across Warhammer Age of Sigmar. 1 with a tracked best price.
 

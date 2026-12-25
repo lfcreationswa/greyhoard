@@ -2,7 +2,7 @@
 
 Ironjawz · Warhammer Age of Sigmar · Spearhead · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ironjawz-bigmob
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-ironjawz-bigmob
 
 ## Verdict: GOOD VALUE
 

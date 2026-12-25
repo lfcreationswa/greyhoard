@@ -2,7 +2,7 @@
 
 Orc & Goblin Tribes · Warhammer: The Old World · Battalion · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-orc-and-goblin-tribes
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battalion-orc-and-goblin-tribes
 
 ## Verdict: FAIR VALUE
 
@@ -49,7 +49,7 @@ FAIR VALUE: 2.75 points per dollar at $165.75, 2.5% under MSRP, and 30.9% under 
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | $165.75 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/5522373086) |
-| Rogue Traders Gaming | $170.00 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/battalion-orc-goblin-tribes) |
+| Rogue Traders Gaming | $170.00 | In stock, product page checked Dec 25, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/battalion-orc-goblin-tribes) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0CYCTRH8B?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

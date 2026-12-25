@@ -2,7 +2,7 @@
 
 Moon-mad grots on snarling wolves and ramshackle chariots. Small model counts, big character, the Snarlpack Huntaz is all cavalry, so cost per model runs high and the separate-kit saving carries the verdict.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/gloomspite-gitz
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/gloomspite-gitz
 
 ## What is the best Gloomspite Gitz box to start with?
 

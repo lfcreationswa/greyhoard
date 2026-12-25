@@ -2,7 +2,7 @@
 
 Nighthaunt · Warhammer Age of Sigmar · Battleforce · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-court-of-the-undying-king
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-court-of-the-undying-king
 
 ## Verdict: GREAT VALUE
 

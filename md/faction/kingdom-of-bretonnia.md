@@ -2,7 +2,7 @@
 
 Knights, peasants and Pegasus Knights in service to the Lady. The 2024 core box is a full 1,250-point muster with the rulebook, judged on Old World points, cost per model and what the kits cost separately.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kingdom-of-bretonnia
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kingdom-of-bretonnia
 
 1 decoded boxes across Warhammer: The Old World. 0 with a tracked best price.
 

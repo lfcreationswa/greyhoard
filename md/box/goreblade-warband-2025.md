@@ -2,7 +2,7 @@
 
 Blades of Khorne · Warhammer Age of Sigmar · Army Box · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/goreblade-warband-2025
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/goreblade-warband-2025
 
 ## Verdict: FAIR VALUE
 
@@ -48,6 +48,6 @@ FAIR VALUE: $105.00 is at MSRP, priced about where its contents say it should be
 | Noble Knight Games | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); GW-direct-only at launch |
 | Element Games (UK) | - | No exact product page surfaced in targeted/site search Dec 10, 2026 (not proven unlisted); snippet GBP figures not published as verified. Not used in USD value math. |
 | Walmart | $105.00 | In stock (Walmart Marketplace Seller): War Battle Games, Walmart Marketplace listing checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/20242722026) |
-| Beach RC | $105.99 | In stock, product page checked Dec 20, 2026 [Listing](https://beachrc.com/warhammer-age-of-sigmar-goreblade-warband-blades-of-khorne/) |
+| Beach RC | $105.99 | In stock, product page checked Dec 25, 2026 [Listing](https://beachrc.com/warhammer-age-of-sigmar-goreblade-warband-blades-of-khorne/) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

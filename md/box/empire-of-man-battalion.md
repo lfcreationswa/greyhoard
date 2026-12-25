@@ -2,7 +2,7 @@
 
 Empire of Man · Warhammer: The Old World · Battalion · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/empire-of-man-battalion
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/empire-of-man-battalion
 
 ## Verdict: GOOD VALUE
 
@@ -48,7 +48,7 @@ GOOD VALUE: 3.38 points per dollar at $184.99, 5.1% under MSRP, and 26.0% under 
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | - | No genuine exact Battalion listing surfaced via Walmart connector at ZIP 98446, checked Dec 10, 2026 (results were Battle March Army / separate kits / other) |
-| Hard Knox Games | $184.99 | In stock, product page checked Dec 20, 2026 [Listing](https://www.hardknoxgames.com/old-world-empire-of-man-empire-of-man-battalion.html) |
-| Shuffle and Cut Games | $195.00 | In stock, product page checked Dec 20, 2026 [Listing](https://retail.shuffleandcut.com/warhammer-old-world-empire-of-man-battalion/) |
+| Hard Knox Games | $184.99 | In stock, product page checked Dec 25, 2026 [Listing](https://www.hardknoxgames.com/old-world-empire-of-man-empire-of-man-battalion.html) |
+| Shuffle and Cut Games | $195.00 | In stock, product page checked Dec 25, 2026 [Listing](https://retail.shuffleandcut.com/warhammer-old-world-empire-of-man-battalion/) |
 
 As an Amazon Associate I earn from qualifying purchases. Prices and stock change; check the retailer before buying. Method: https://greyhoard.com/methodology · Corrections: https://greyhoard.com/corrections

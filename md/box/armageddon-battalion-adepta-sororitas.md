@@ -2,7 +2,7 @@
 
 Adepta Sororitas · Warhammer 40,000 · Battalion · 2026 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-adepta-sororitas
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/armageddon-battalion-adepta-sororitas
 
 ## Verdict: GOOD VALUE
 

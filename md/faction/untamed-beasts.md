@@ -2,7 +2,7 @@
 
 The Untamed Beasts, beast-worshipping Chaos hunters with a Rocktusk Prowler, a Warcry warband first released in the 2019 Starter Set. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/untamed-beasts
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/untamed-beasts
 
 1 decoded boxes across Warcry. 0 with a tracked best price.
 

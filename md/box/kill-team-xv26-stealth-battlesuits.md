@@ -2,7 +2,7 @@
 
 T'au Empire · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-xv26-stealth-battlesuits
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-xv26-stealth-battlesuits
 
 ## Verdict: FAIR VALUE
 

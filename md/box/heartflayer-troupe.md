@@ -2,7 +2,7 @@
 
 Daughters of Khaine · Warhammer Age of Sigmar · Spearhead · 2022 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/heartflayer-troupe
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/heartflayer-troupe
 
 ## Verdict: FAIR VALUE
 

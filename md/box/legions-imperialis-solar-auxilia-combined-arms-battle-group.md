@@ -2,7 +2,7 @@
 
 Solar Auxilia · Legions Imperialis · Battle Group · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-solar-auxilia-combined-arms-battle-group
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-solar-auxilia-combined-arms-battle-group
 
 ## Verdict: GREAT VALUE
 

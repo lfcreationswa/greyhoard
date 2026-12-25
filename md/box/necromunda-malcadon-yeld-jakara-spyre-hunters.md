@@ -2,7 +2,7 @@
 
 Spyre Hunters · Necromunda · Reinforcement Box · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-malcadon-yeld-jakara-spyre-hunters
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-malcadon-yeld-jakara-spyre-hunters
 
 ## Verdict: GOOD VALUE
 

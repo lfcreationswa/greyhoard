@@ -2,7 +2,7 @@
 
 Tomb Kings of Khemri · Warhammer: The Old World · Battle March Army · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/tomb-kings-of-khemri-battle-march-army
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/tomb-kings-of-khemri-battle-march-army
 
 ## Verdict: GREAT VALUE
 

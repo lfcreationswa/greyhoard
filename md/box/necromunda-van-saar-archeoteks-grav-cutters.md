@@ -2,7 +2,7 @@
 
 House Van Saar · Necromunda · Reinforcement Box · 2020 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-archeoteks-grav-cutters
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-van-saar-archeoteks-grav-cutters
 
 ## Verdict: GOOD VALUE
 

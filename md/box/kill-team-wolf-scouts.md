@@ -2,7 +2,7 @@
 
 Space Wolves · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-wolf-scouts
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-wolf-scouts
 
 ## Verdict: FAIR VALUE
 
@@ -41,7 +41,7 @@ FAIR VALUE: $61.20 is 11.3% under MSRP ($69.00), priced about where its contents
 |---|---|---|
 | Games Workshop | $69.00 | Current US MSRP (launch price in the notes), Standalone kill team. No affiliate program [Listing](https://www.warhammer.com/en-GB/shop/kill-team-wolf-scouts-2026) |
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
-| Noble Knight Games | $62.95 | In stock, product page checked Dec 20, 2026 [Listing](https://eu.nobleknight.com/P/2148404196/Wolf-Scouts?SS=EUR) |
+| Noble Knight Games | $62.95 | In stock, product page checked Dec 25, 2026 [Listing](https://eu.nobleknight.com/P/2148404196/Wolf-Scouts?SS=EUR) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | $61.20 | In stock, Flipside Gaming (Walmart Marketplace Seller), checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/19519055489) |
 

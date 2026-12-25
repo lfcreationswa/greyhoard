@@ -2,7 +2,7 @@
 
 The Elfheim Eagles Elven Union team, Linemen, Throwers, Catchers and Blitzers on the box's own 2016-edition hiring fees. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/elfheim-eagles
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/elfheim-eagles
 
 ## What is the best Elfheim Eagles (Elven Union) box to start with?
 

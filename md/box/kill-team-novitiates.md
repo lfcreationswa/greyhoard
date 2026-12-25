@@ -2,7 +2,7 @@
 
 Adepta Sororitas · Kill Team · Kill Team · 2022 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-novitiates
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-novitiates
 
 ## Verdict: GOOD VALUE
 

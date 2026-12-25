@@ -2,7 +2,7 @@
 
 Hedonites of Slaanesh · Warhammer Age of Sigmar · Battleforce · 2026 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-the-decadent-host
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-the-decadent-host
 
 ## Verdict: GREAT VALUE
 

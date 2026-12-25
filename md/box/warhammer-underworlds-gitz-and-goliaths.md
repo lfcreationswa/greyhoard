@@ -2,7 +2,7 @@
 
 Gloomspite Gitz · Warhammer Underworlds · Warband Bundle · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-gitz-and-goliaths
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-gitz-and-goliaths
 
 ## Verdict: GOOD VALUE
 

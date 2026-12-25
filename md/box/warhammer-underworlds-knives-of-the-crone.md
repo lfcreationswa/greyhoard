@@ -2,7 +2,7 @@
 
 Daughters of Khaine · Warhammer Underworlds · Warband Box · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-knives-of-the-crone
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warhammer-underworlds-knives-of-the-crone
 
 ## Verdict: FAIR VALUE
 

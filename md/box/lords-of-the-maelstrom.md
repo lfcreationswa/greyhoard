@@ -2,7 +2,7 @@
 
 Red Corsairs · Warhammer 40,000 · Battleforce · 2026 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/lords-of-the-maelstrom
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/lords-of-the-maelstrom
 
 ## Verdict: POOR VALUE
 

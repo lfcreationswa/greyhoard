@@ -2,7 +2,7 @@
 
 Leagues of Votann · Warhammer 40,000 · Combat Patrol · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-votann
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-votann
 
 ## Verdict: FAIR VALUE
 
@@ -46,9 +46,9 @@ Combat Patrol: Leagues of Votann is 365 points from 19 models, rated FAIR VALUE 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $177.00 | US MSRP baseline, no affiliate program [Listing](https://www.warhammer.com/en-US/shop/combat-patrol-leagues-of-votann-2025) |
-| Miniature Market | $150.99 | Out of stock right now, last-seen price, product page checked Dec 21, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Combat-Patrol-Leagues-of-Votann/GW-73-692-2026) |
+| Miniature Market | $150.99 | Out of stock right now, last-seen price, product page checked Dec 25, 2026. [Listing](https://www.miniaturemarket.com/Warhammer-40K-Combat-Patrol-Leagues-of-Votann/GW-73-692-2026) |
 | Noble Knight Games | - | The Noble Knight listing found was a different Votann box, not verified for this box |
-| Element Games (UK) | £92.65 | In stock (10+ in stock at check), UK price in GBP (RRP £109.00), checked Dec 20, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-leagues-of-votann) |
+| Element Games (UK) | £92.65 | In stock (10+ in stock at check), UK price in GBP (RRP £109.00), checked Dec 25, 2026. Not used in USD value math. [Listing](https://elementgames.co.uk/warhammer-40k/starting-warhammer-40k/starting-warhammer-40k-combat-patrol/combat-patrol-leagues-of-votann) |
 | Walmart | $130.00 | In stock (Walmart Marketplace Seller): Paper or Plastic, Walmart Marketplace listing checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/17585008224) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FL37XSL6?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.

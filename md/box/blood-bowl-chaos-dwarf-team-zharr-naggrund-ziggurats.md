@@ -2,7 +2,7 @@
 
 Zharr-Naggrund Ziggurats (Chaos Dwarf) · Blood Bowl · Team Box · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-chaos-dwarf-team-zharr-naggrund-ziggurats
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/blood-bowl-chaos-dwarf-team-zharr-naggrund-ziggurats
 
 ## Verdict: GOOD VALUE
 

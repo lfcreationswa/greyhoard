@@ -2,7 +2,7 @@
 
 Necrons · Kill Team · Kill Team · 2025 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-canoptek-circle
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-canoptek-circle
 
 ## Verdict: GOOD VALUE
 
@@ -45,8 +45,8 @@ GOOD VALUE: $67.76 is 16.3% under MSRP ($81.00). Solid math without needing ever
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | $68.85 | In stock, War Battle Games (Walmart Marketplace Seller), checked Dec 24, 2026 [Listing](https://www.walmart.com/ip/18740660878) |
-| Cardhaus Games | $68.85 | Out of stock right now, last-seen price, product page checked Dec 20, 2026 [Listing](https://www.cardhaus.com/warhammer-40k-kill-team-canoptek-circle/) |
-| Rogue Traders Gaming | $67.76 | In stock, product page checked Dec 20, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/kill-team-canoptek-circle) |
+| Cardhaus Games | $68.85 | Out of stock right now, last-seen price, product page checked Dec 25, 2026 [Listing](https://www.cardhaus.com/warhammer-40k-kill-team-canoptek-circle/) |
+| Rogue Traders Gaming | $67.76 | In stock, product page checked Dec 25, 2026 [Listing](https://www.theroguetradersgaming.com/product-page/kill-team-canoptek-circle) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0FZD49K3H?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

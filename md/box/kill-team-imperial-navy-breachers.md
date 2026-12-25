@@ -2,7 +2,7 @@
 
 Imperial Agents · Kill Team · Kill Team · 2023 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-imperial-navy-breachers
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-imperial-navy-breachers
 
 ## Verdict: FAIR VALUE
 
@@ -45,8 +45,8 @@ FAIR VALUE: $60.00 is 13% under MSRP ($69.00), priced about where its contents s
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | - | No genuine exact Kill Team listing at ZIP 98446 Dec 10, 2026, the $64.54 result is the Imperial Agents 40K box (10 models, no C.A.T./Gheistskull), excluded; datacards also excluded |
-| Level One Game Shop | $69.00 | In stock, product page checked Dec 20, 2026 [Listing](https://levelonegameshop.com/products/games-workshop-kill-team-imperial-navy-breachers-103-07?variant=46922214047976) |
-| Collectible Squids | $60.00 | In stock, product page checked Dec 20, 2026 [Listing](https://www.collectiblesquids.com/shop/p/murdersquad-navy-blasters) |
+| Level One Game Shop | $69.00 | In stock, product page checked Dec 25, 2026 [Listing](https://levelonegameshop.com/products/games-workshop-kill-team-imperial-navy-breachers-103-07?variant=46922214047976) |
+| Collectible Squids | $60.00 | In stock, product page checked Dec 25, 2026 [Listing](https://www.collectiblesquids.com/shop/p/murdersquad-navy-blasters) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0DPMX5NG4?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

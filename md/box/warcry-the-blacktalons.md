@@ -2,7 +2,7 @@
 
 The Blacktalons · Warcry · Warband Box · 2023 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-the-blacktalons
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-the-blacktalons
 
 ## Verdict: GREAT VALUE
 

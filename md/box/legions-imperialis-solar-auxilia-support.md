@@ -2,7 +2,7 @@
 
 Solar Auxilia · Legions Imperialis · Formation · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-solar-auxilia-support
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/legions-imperialis-solar-auxilia-support
 
 ## Verdict: GREAT VALUE
 

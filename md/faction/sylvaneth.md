@@ -2,7 +2,7 @@
 
 The Sylvaneth are Alarielle's tree-spirits of Ghyran: Dryads and Revenants beneath towering Treelords, spreading creeping overgrowth that makes them tougher and harder to pin down. A new battletome in April 2026 refreshed the range alongside the Grove Guardian, the Spitewing Flight Spearhead and the Strongroot Grove Battleforce. Spearhead boxes carry no points; Battleforces and Regiments of Renown are judged on matched-play points per dollar.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sylvaneth
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/sylvaneth
 
 ## What is the best Sylvaneth box to start with?
 

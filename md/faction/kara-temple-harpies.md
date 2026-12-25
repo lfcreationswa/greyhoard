@@ -2,11 +2,11 @@
 
 The Kara Temple Harpies Amazon team, Eagle Warrior Linewomen with Python Warrior Throwers, Piranha Warrior Blitzers and Jaguar Warrior Blockers. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kara-temple-harpies
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/kara-temple-harpies
 
 ## What is the best Kara Temple Harpies (Amazon) box to start with?
 
-The best-value Kara Temple Harpies (Amazon) box GreyHoard tracks right now is Amazon Team — Kara Temple Harpies, rated GOOD VALUE at $47.95, checked Dec 20, 2026. It contains 12 models and 860,000 points.
+The best-value Kara Temple Harpies (Amazon) box GreyHoard tracks right now is Amazon Team — Kara Temple Harpies, rated GOOD VALUE at $47.95, checked Dec 25, 2026. It contains 12 models and 860,000 points.
 
 1 decoded boxes across Blood Bowl. 1 with a tracked best price.
 

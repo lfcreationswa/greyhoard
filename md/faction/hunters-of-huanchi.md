@@ -2,7 +2,7 @@
 
 The Hunters of Huanchi, Chameleon Skinks and Terrawings ambushing for the Old Ones, a Warcry warband that doubles as a Seraphon unit in Age of Sigmar. Warcry warbands build to 1,000 fighter points, their own system, never mixed into other games' rankings.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/hunters-of-huanchi
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/hunters-of-huanchi
 
 2 decoded boxes across Warcry. 0 with a tracked best price.
 

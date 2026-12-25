@@ -2,7 +2,7 @@
 
 Orks · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-armoured-blitzmob
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/bf-armoured-blitzmob
 
 ## Verdict: FAIR VALUE
 

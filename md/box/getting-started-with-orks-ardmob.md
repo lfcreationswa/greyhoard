@@ -2,7 +2,7 @@
 
 Orks · Warhammer 40,000 · Starter Set · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/getting-started-with-orks-ardmob
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/getting-started-with-orks-ardmob
 
 ## Verdict: FAIR VALUE
 
@@ -49,8 +49,8 @@ FAIR VALUE: 2.96 points per dollar at $150.45, 15% under MSRP, and 61.8% under b
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, results were Getting Started with Space Marines and Ork component kits, excluded |
-| Armada Games | $150.45 | In stock, product page checked Dec 20, 2026 [Listing](https://shoparmada.com/products/warhammer-40k-getting-started-with-orks) |
-| Golden Rhino Games | $150.45 | In stock, product page checked Dec 20, 2026 [Listing](https://goldenrhinogames.com/products/getting-started-with-orks) |
+| Armada Games | $150.45 | In stock, product page checked Dec 25, 2026 [Listing](https://shoparmada.com/products/warhammer-40k-getting-started-with-orks) |
+| Golden Rhino Games | $150.45 | In stock, product page checked Dec 25, 2026 [Listing](https://goldenrhinogames.com/products/getting-started-with-orks) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0H7S3ZSCS?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

@@ -2,7 +2,7 @@
 
 Kruleboyz · Warhammer Age of Sigmar · Spearhead · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-orruk-warclans-kruleboyz
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/aos-spearhead-orruk-warclans-kruleboyz
 
 ## Verdict: GREAT VALUE
 

@@ -2,7 +2,7 @@
 
 Corax's sons strike from shadow: infiltrators, jump-pack assault and precision fire rather than frontal assault. Two boxes are catalogued, a Combat Patrol and a Battleforce, and neither currently carries a tracked price, so no verdict is published. Chapter-specific boxes like these live or die on whether the contents match the Chapter's style. Generic Marine boxes may serve Raven Guard players better on value.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/raven-guard
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/raven-guard
 
 2 decoded boxes across Warhammer 40,000. 0 with a tracked best price.
 

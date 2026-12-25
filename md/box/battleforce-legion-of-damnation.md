@@ -2,7 +2,7 @@
 
 Slaves to Darkness · Warhammer Age of Sigmar · Battleforce · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-legion-of-damnation
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/battleforce-legion-of-damnation
 
 ## Verdict: GREAT VALUE
 
@@ -48,8 +48,8 @@ GREAT VALUE: 5.03 points per dollar at $216.75, 15% under MSRP, and 43.2% under 
 | Miniature Market | - | Not listed, no exact product page found in targeted search Dec 10, 2026 (not proven unlisted); third-party $216.99 price-report snippets not published as verified |
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026; snippet GBP figures not published as verified |
-| Brookhurst Hobbies | $216.75 | In stock, product page checked Dec 20, 2026 [Listing](https://brookhursthobbies.com/gw71-832-slaves-to-darkness-battleforce-legion-of-damnation/) |
-| Sabre Games | $229.46 | In stock, product page checked Dec 24, 2026 [Listing](https://www.sabregamesandcards.com/product-page/warhammer-age-of-sigmar-slaves-to-darkness-battleforce-legion-of-damnation) |
+| Brookhurst Hobbies | $216.75 | In stock, product page checked Dec 25, 2026 [Listing](https://brookhursthobbies.com/gw71-832-slaves-to-darkness-battleforce-legion-of-damnation/) |
+| Sabre Games | $229.46 | In stock, product page checked Dec 25, 2026 [Listing](https://www.sabregamesandcards.com/product-page/warhammer-age-of-sigmar-slaves-to-darkness-battleforce-legion-of-damnation) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HR35H3ZT?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

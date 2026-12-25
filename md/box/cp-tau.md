@@ -2,13 +2,13 @@
 
 T'au Empire · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-tau
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-tau
 
 ## Verdict: POOR VALUE
 
 POOR VALUE: only 2.13 points per dollar at $150.45, 15% under MSRP, and 22.8% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
-Combat Patrol: T'au Empire is 320 points from 29 models, rated POOR VALUE at $150.45, checked Dec 24, 2026. The contents bought as separate kits run $194.84, so the box saves $44.39 (22.8% under buying the contents separately). The best-value next T'au Empire box after this one is Kill Team: Farstalker Kinband, rated GOOD VALUE at $58.65, checked Dec 20, 2026.
+Combat Patrol: T'au Empire is 320 points from 29 models, rated POOR VALUE at $150.45, checked Dec 24, 2026. The contents bought as separate kits run $194.84, so the box saves $44.39 (22.8% under buying the contents separately). The best-value next T'au Empire box after this one is Kill Team: Farstalker Kinband, rated GOOD VALUE at $58.65, checked Dec 25, 2026.
 
 | Measure | Value |
 |---|---|

@@ -2,7 +2,7 @@
 
 Claws of Karanak · Warcry · Warband Box · 2023 · Discontinued
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-claws-of-karanak
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/warcry-claws-of-karanak
 
 ## Verdict: GOOD VALUE
 

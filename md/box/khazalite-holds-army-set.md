@@ -2,7 +2,7 @@
 
 Khazalite Holds · Warhammer Age of Sigmar · Army Box · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/khazalite-holds-army-set
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/khazalite-holds-army-set
 
 ## Verdict: GOOD VALUE
 
@@ -44,10 +44,10 @@ GOOD VALUE: 3.31 points per dollar at $178.50, 15% under MSRP, and 42.4% under b
 |---|---|---|
 | Games Workshop | $210.00 | Launch/last-verified MSRP, Army Set (Khazalite Holds faction launch, builds Drakkblud's Clanguard Spearhead, 2026). No affiliate program [Listing](https://www.warhammer.com/en-WW/shop/khazalite-holds-army-set-2026-eng) |
 | Miniature Market | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); snippet-only $178.99 figure not published as verified |
-| Noble Knight Games | $189.95 | Out of stock, last stocked Dec 12, 2026, not a live price; product page checked Dec 20, 2026. [Listing](https://uk.nobleknight.com/P/2148542738/Army-Set---Khazalite-Holds) |
+| Noble Knight Games | $189.95 | Out of stock, last stocked Dec 12, 2026, not a live price; product page checked Dec 25, 2026. [Listing](https://uk.nobleknight.com/P/2148542738/Army-Set---Khazalite-Holds) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); snippet-only GBP figure not published as verified |
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, results were other Warhammer kits, excluded |
-| Brookhurst Hobbies | $178.50 | In stock, product page checked Dec 20, 2026 [Listing](https://brookhursthobbies.com/preorder-gw84-05-khazalite-holds-army-set/) |
+| Brookhurst Hobbies | $178.50 | In stock, product page checked Dec 25, 2026 [Listing](https://brookhursthobbies.com/preorder-gw84-05-khazalite-holds-army-set/) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0HMSC777J?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

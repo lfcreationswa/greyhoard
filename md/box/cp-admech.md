@@ -2,13 +2,13 @@
 
 Adeptus Mechanicus · Warhammer 40,000 · Combat Patrol · 2024 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-admech
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/cp-admech
 
 ## Verdict: POOR VALUE
 
 POOR VALUE: only 1.88 points per dollar at $145.94, 17.5% under MSRP, and 23.1% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
-Combat Patrol: Adeptus Mechanicus is 275 points from 19 models, rated POOR VALUE at $145.94, checked Dec 24, 2026. The contents bought as separate kits run $189.85, so the box saves $43.91 (23.1% under buying the contents separately). The best-value next Adeptus Mechanicus box after this one is Kill Team: Battleclade, rated GOOD VALUE at $62.48, checked Dec 20, 2026.
+Combat Patrol: Adeptus Mechanicus is 275 points from 19 models, rated POOR VALUE at $145.94, checked Dec 24, 2026. The contents bought as separate kits run $189.85, so the box saves $43.91 (23.1% under buying the contents separately). The best-value next Adeptus Mechanicus box after this one is Kill Team: Battleclade, rated GOOD VALUE at $62.48, checked Dec 25, 2026.
 
 | Measure | Value |
 |---|---|

@@ -2,7 +2,7 @@
 
 The Palanite Enforcers, Necromunda's hive law enforcement, with Subjugators as the heavy arm. Necromunda gangs are built to a credits budget that depends on fighter types and loadouts, so no box-intrinsic points total is published.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/palanite-enforcers
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/palanite-enforcers
 
 ## What is the best Palanite Enforcers box to start with?
 

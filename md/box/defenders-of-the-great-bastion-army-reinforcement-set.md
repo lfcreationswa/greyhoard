@@ -2,21 +2,21 @@
 
 Grand Cathay · Warhammer: The Old World · Army Reinforcement Set · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/defenders-of-the-great-bastion-army-reinforcement-set
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/defenders-of-the-great-bastion-army-reinforcement-set
 
 ## Verdict: POOR VALUE
 
-POOR VALUE: only 2.59 points per dollar at $182.75, 15% under MSRP, and 43.4% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
+POOR VALUE: only 2.20 points per dollar at $215.00, at MSRP, and 33.4% under buying the contents separately, the discount flatters a thin box. Buy it for love of the models, not for value.
 
 | Measure | Value |
 |---|---|
 | Models | 53 |
 | Points | 473 |
 | Games Workshop MSRP | $215.00 |
-| Best tracked price | $182.75 |
-| Discount vs MSRP | 15.0% |
-| Points per dollar | 2.59 |
-| Cost per model | $3.45 |
+| Best tracked price | $215.00 |
+| Discount vs MSRP | 0.0% |
+| Points per dollar | 2.20 |
+| Cost per model | $4.06 |
 | Buying contents separately | $323.00 |
 | Faction | [Grand Cathay](https://greyhoard.com/faction/grand-cathay.md) |
 
@@ -50,8 +50,8 @@ POOR VALUE: only 2.59 points per dollar at $182.75, 15% under MSRP, and 43.4% un
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted); no GBP figure published as verified |
 | Walmart | - | No genuine exact listing at ZIP 98446, checked Dec 10, 2026, no genuine exact listing surfaced |
-| Brookhurst Hobbies | $182.75 | In stock, product page checked Dec 20, 2026 [Listing](https://brookhursthobbies.com/preorder-gw06-213-the-old-world-grand-cathay-defenders-of-the-great-bastion-army-reinforcement-set/) |
-| Nexus Tabletop Games | $215.00 | In stock, product page checked Dec 20, 2026 [Listing](https://www.nexustabletopgames.com/products/warhammer-the-old-world-defender-of-the-great-bastion-army-reinforcement-set) |
+| Brookhurst Hobbies | $182.75 | Out of stock right now, last-seen price, product page checked Dec 25, 2026. [Listing](https://brookhursthobbies.com/preorder-gw06-213-the-old-world-grand-cathay-defenders-of-the-great-bastion-army-reinforcement-set/) |
+| Nexus Tabletop Games | $215.00 | In stock, product page checked Dec 25, 2026 [Listing](https://www.nexustabletopgames.com/products/warhammer-the-old-world-defender-of-the-great-bastion-army-reinforcement-set) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GPS6FLGF?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 

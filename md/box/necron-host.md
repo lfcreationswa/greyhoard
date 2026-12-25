@@ -2,7 +2,7 @@
 
 Necrons · Warhammer 40,000 · Battleforce · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necron-host
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necron-host
 
 ## Verdict: FAIR VALUE
 

@@ -2,7 +2,7 @@
 
 The Chaos Dwarf Blood Bowl team, Chaos Dwarf Blockers and Flamesmiths screened by Hobgoblins. Blood Bowl value is hiring fees in gold pieces (gp), never mixed into other games' points rankings.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/zharr-naggrund-ziggurats
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/zharr-naggrund-ziggurats
 
 ## What is the best Zharr-Naggrund Ziggurats (Chaos Dwarf) box to start with?
 

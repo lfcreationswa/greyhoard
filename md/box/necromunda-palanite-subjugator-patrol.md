@@ -2,7 +2,7 @@
 
 Palanite Enforcers · Necromunda · Gang Box · 2020 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-palanite-subjugator-patrol
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/necromunda-palanite-subjugator-patrol
 
 ## Verdict: GOOD VALUE
 
@@ -41,7 +41,7 @@ GOOD VALUE: $46.75 is 15% under MSRP ($55.00). Solid math without needing every 
 | Retailer | Price | Note |
 |---|---|---|
 | Games Workshop | $55.00 | Last-verified MSRP, Gang Box. No affiliate program [Listing](https://www.warhammer.com/en-US/shop/Necromunda-Palanite-Subjugator-Patrol-2020) |
-| Miniature Market | $47.99 | Out of stock right now, last-seen price, product page checked Dec 19, 2026 [Listing](https://www.miniaturemarket.com/necromunda-palanite-subjugator-patrol-gw-300-46.html) |
+| Miniature Market | $47.99 | In stock, product page checked Dec 25, 2026 [Listing](https://www.miniaturemarket.com/necromunda-palanite-subjugator-patrol-gw-300-46.html) |
 | Noble Knight Games | - | No exact product page surfaced Dec 10, 2026 (not proven unlisted; used never counts) |
 | Element Games (UK) | - | No exact product page surfaced Dec 10, 2026; no GBP figure verified (snippet/category figures not published) |
 | Walmart | $46.75 | In stock Dec 24, 2026 (Walmart Marketplace Seller) Sportsamerica Sports Cards, checked Dec 24, 2026, ZIP 98446 [Listing](https://www.walmart.com/ip/912814812) |

@@ -2,7 +2,7 @@
 
 Saruman's Uruk-hai in the Middle-earth Strategy Battle Game, Scouts and Warriors raised for the War of the Ring. Middle-earth points are true army points in their own system, never mixed into other games' rankings.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/isengard
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/isengard
 
 1 decoded boxes across Middle-earth Strategy Battle Game. 0 with a tracked best price.
 

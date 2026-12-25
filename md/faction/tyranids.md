@@ -2,11 +2,11 @@
 
 Swarms reward bulk buying. Tyranids range from gaunt hordes to monster-heavy lists, and fifteen boxes are catalogued across Warhammer 40,000 and Kill Team, including five Battleforces and three Combat Patrols. Cost per model is the headline metric for the swarm end, while monster boxes need points per dollar. Big boxes usually beat small kits here, but only when the contents match your chosen hive fleet style.
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tyranids
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/faction/tyranids
 
 ## What is the best Tyranids box to start with?
 
-The best-value Tyranids box GreyHoard tracks right now is Kill Team: Raveners, rated GOOD VALUE at $58.65, checked Dec 20, 2026. It contains 5 models. After that first box, the next best-value Tyranids box is Combat Patrol: Tyranid Assault Brood, rated FAIR VALUE at $150.99, checked Dec 21, 2026.
+The best-value Tyranids box GreyHoard tracks right now is Kill Team: Raveners, rated GOOD VALUE at $58.65, checked Dec 25, 2026. It contains 5 models. After that first box, the next best-value Tyranids box is Combat Patrol: Tyranid Assault Brood, rated FAIR VALUE at $150.99, checked Dec 25, 2026.
 
 15 decoded boxes across Warhammer 40,000, Kill Team. 4 with a tracked best price.
 

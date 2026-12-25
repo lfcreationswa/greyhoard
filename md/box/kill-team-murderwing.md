@@ -2,7 +2,7 @@
 
 Night Lords · Kill Team · Kill Team · 2026 · Current
 
-Data as of December 24, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-murderwing
+Data as of December 25, 2026. Prices are tracked snapshots, not offers to sell. Canonical page: https://greyhoard.com/box/kill-team-murderwing
 
 ## Verdict: GOOD VALUE
 
@@ -44,8 +44,8 @@ GOOD VALUE: $69.70 is 17% under MSRP ($84.00). Solid math without needing every 
 | Noble Knight Games | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Element Games (UK) | - | No exact product page surfaced in targeted search Dec 10, 2026 (not proven unlisted) |
 | Walmart | - | No genuine exact listing at ZIP 98446 Dec 10, 2026, results were other Kill Team boxes/books/media, excluded |
-| Loot Card Shop | $71.40 | Out of stock right now, last-seen price, product page checked Dec 20, 2026. [Listing](https://lootcardshop.com/products/kill-team-murderwing) |
-| Second City Games | $69.70 | In stock, product page checked Dec 20, 2026 [Listing](https://secondcitygames.com/products/kill-team-murderwing) |
+| Loot Card Shop | $71.40 | Out of stock right now, last-seen price, product page checked Dec 25, 2026. [Listing](https://lootcardshop.com/products/kill-team-murderwing) |
+| Second City Games | $69.70 | In stock, product page checked Dec 25, 2026 [Listing](https://secondcitygames.com/products/kill-team-murderwing) |
 
 Also listed on Amazon: [Check price on Amazon](https://www.amazon.com/dp/B0GZJ67439?tag=greyhoard-20). That listing is linked for price checking only and is never folded into the verdict or the best tracked price above.
 
