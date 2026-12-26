@@ -234,3 +234,17 @@ GH_WAVE1215.used.forEach(function(u){
   var b=BOXES.filter(function(x){return x.id==="intro-set-11e"})[0];
   if(b) b.updated="Dec 23, 2026";
 })();
+
+/* Content-change date (Dec 25, 2026): the Dec 25 price sweep's Miniature
+   Market kit stock flips changed what five parent box pages render in
+   their Buy the Units Separately sections (kit best prices, separate-buy
+   totals, top retailer rows and stock labels - verified per page from
+   the sweep's before/after kit data). Kit checked dates do not feed the
+   per-box sitemap lastmod (newest of box `updated` + box retailer
+   checked dates), which stayed at Dec 24 for these five. Record the
+   real content-change date here, after every wave, scoped to exactly
+   these five boxes. */
+(function(){
+  var ids={"cp-admech":1,"cp-tau":1,"sp-soulblight-tomb-host":1,"sp-stormcast-yndrasta":1,"cp-blood-angels":1};
+  BOXES.forEach(function(b){ if(ids[b.id]) b.updated="Dec 25, 2026"; });
+})();
